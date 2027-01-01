@@ -8,7 +8,11 @@ You are steering a Dugong when the hull springs a leak. Your mechanic has a repa
 
 EuropaMate helps solo captains check what the crew is actually doing, keep a gunner on station and send available bots to emergencies.
 
-**13.0.0-beta.1 private preview**　·　Windows x64　·　Barotrauma 1.15.41.0　·　Vanilla solo campaign　·　No DLC required
+**13.0.0-beta.1 pre-release**
+
+[Download the Windows portable ZIP and SHA-256 checksums](https://github.com/unravelss/EuropaMate/releases)
+
+　Windows x64　·　Barotrauma 1.15.41.0　·　Vanilla solo campaign　·　No DLC required
 
 ![Crew dashboard shown offline](art/en1.png)
 
