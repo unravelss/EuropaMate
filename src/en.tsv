@@ -285,9 +285,9 @@ m  ·  核对声呐方向，接近前减速	m · Check sonar and slow down
 ，确认继续？	. Proceed?
 刷新记录	Refresh log
 存档时间轴	Save history
-武器对比	Weapons
+武器对比	Weapon stats
 天赋培养	Talents
-培养路线	Career
+培养路线	Careers
 矿物指南	Minerals
 仅比较本次连接起点与当前数据，交易、生成、转移等都会改变统计结果。	Session delta includes trades, spawns and transfers.
 布局一 · 航行	1 · Sailing
@@ -786,7 +786,7 @@ Ctrl+Alt 热键冲突  ·	Ctrl+Alt conflict ·
 舰艇广角	Wide view
 稳定镜头	Steady cam
 远距声呐	Long sonar
-自动灭火	Auto fire aid
+自动灭火	Fire control
 主艇蓄电	Ship charge
 压载防护	Ballast guard
 自主供氧	Self O2
@@ -1665,3 +1665,8 @@ Ctrl+Alt   ·   J 查百科    H 隐藏    M 调整	Ctrl+Alt · J Guide   H Hide
 08   船员与经营	08   Crew & funds
 09   电路与任务	09   Circuits
 10   助手与成就	10   Assistant
+本机原版直接定义，未计技能、装甲和弹匣。容纳标签可能包含配件。	Direct vanilla values exclude skill, armor and magazine changes. Tags may include attachments.
+射击间隔与容纳标签	Reload time and accepted tags
+弹药效果	Projectile effects
+理论射速	Theoretical firing rate
+本机基础价格与分解物，实际交易和产量以游戏为准。	Local base prices and salvage. Verify actual prices and yields in game.

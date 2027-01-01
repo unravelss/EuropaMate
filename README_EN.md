@@ -8,7 +8,7 @@ You are steering a Dugong when the hull springs a leak. Your mechanic has a repa
 
 EuropaMate helps solo captains check what the crew is actually doing, keep a gunner on station and send available bots to emergencies.
 
-**13.0.0-beta.1 local preview**　·　Windows x64　·　Barotrauma 1.15.41.0　·　Vanilla solo campaign　·　No DLC required
+**13.0.0-beta.1 private preview**　·　Windows x64　·　Barotrauma 1.15.41.0　·　Vanilla solo campaign　·　No DLC required
 
 ![Crew dashboard shown offline](art/en1.png)
 
@@ -41,7 +41,7 @@ After building, double-click **English.cmd** to force English. Sign in to Steam,
 
 Follow the signal from the helm to the engine, then trace the power supply separately. The same coach includes a creature atlas, equipment list, crew diagnostics and a campaign checklist.
 
-Both language builds cover the main dashboard, expert panels, overlay tips, crew receipts and all 174 handbook topics. The English articles are condensed adaptations. Live names, mod descriptions and game text follow the data supplied by the game. Installation errors may be bilingual.
+Both language builds cover the main dashboard, expert panels, overlay tips, crew receipts and 157 handbook articles plus local weapon and mineral reference pages. The English articles are condensed adaptations. Live names, mod descriptions and game text follow the data supplied by the game. Installation errors may be bilingual.
 
 [How to contribute](CONTRIBUTING.md)
 
@@ -49,7 +49,6 @@ Both language builds cover the main dashboard, expert panels, overlay tips, crew
 
 This unofficial project includes optional single-player changes such as spawning items, repairing a hull and upgrading systems. It loads a local .NET startup hook when you launch the game. Read [how it works](SECURITY.md) before running it.
 
-Built locally on one Windows machine. Both languages passed offline checks on four dashboard pages and nine coach tabs, alongside simulated campaign tests. Real gameplay, achievements, mods and other PCs remain unverified. This source preview includes no game files or public downloads.
+Built locally on one Windows machine. Both languages passed offline checks on four dashboard pages and nine coach tabs, alongside simulated campaign tests. Real gameplay, achievements, mods and other PCs remain unverified. This build includes no game files.
 
 [Controls and order rules](docs/First-voyage.md)　 · 　[License](LICENSE)　 · 　[Asset notes](NOTICE.md)
-

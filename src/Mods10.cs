@@ -40,7 +40,7 @@ partial class Dive{
   }catch{configOk=false;errors10.Add("无法读取游戏配置，启用状态未知。");}
   var known=new Dictionary<string,Pack10>(StringComparer.OrdinalIgnoreCase);
   foreach(var root in roots){
-   string[] dirs;try{dirs=Directory.GetDirectories(root);}catch(DirectoryNotFoundException){continue;}catch{errors10.Add("不能读取 "+root);continue;}
+   string[] dirs;try{dirs=Directory.GetDirectories(root);}catch(DirectoryNotFoundException){continue;}catch{errors10.Add("不能读取 "+Path.GetFileName(root));continue;}
    foreach(string folder in dirs)try{
     if((File.GetAttributes(folder)&FileAttributes.ReparsePoint)!=0)continue;
     var file=Path.Combine(folder,"filelist.xml");if(!File.Exists(file))continue;
@@ -55,14 +55,14 @@ partial class Dive{
      if(!active||previous.enabled){if(previous.version!=Attr(doc,"modversion"))previous.warnings.Add("本机另有版本 "+Attr(doc,"modversion"));continue;}
      packs10.Remove(previous);
     }
-    var p=new Pack10{path=folder,id=id,title=title==""?leaf:title,target=Attr(doc,"gameversion"),version=Attr(doc,"modversion"),enabled=active,unknown=!configOk};known[unique]=p;
+    var p=new Pack10{path=leaf,id=id,title=title==""?leaf:title,target=Attr(doc,"gameversion"),version=Attr(doc,"modversion"),enabled=active,unknown=!configOk};known[unique]=p;
     packs10.Add(p);
     foreach(var entry in doc.Elements()){
      string type=entry.Name.LocalName.ToLowerInvariant(),rel=Attr(entry,"file");
      if(rel=="")continue;
      try{
       var path=Safe10(folder,rel);
-      if(path==null||!File.Exists(path)){p.warnings.Add("外部引用或缺失  "+rel);continue;}
+      if(path==null||!File.Exists(path)){p.warnings.Add("外部引用或缺失  "+Path.GetFileName(rel));continue;}
       if(type=="submarine"){p.rows.Add("潜艇文件    "+Path.GetFileName(path));continue;}
       if(type=="character")p.rows.Add("生物定义    "+rel);
       if(!path.EndsWith(".xml",StringComparison.OrdinalIgnoreCase)||type!="item"&&type!="text")continue;
@@ -79,7 +79,7 @@ partial class Dive{
      foreach(var recipe in Kids80(kv.Value,"Fabricate"))text+="\r\n    配方    "+string.Join("、",Kids80(recipe,"RequiredItem").Select(m=>p.Name(Attr(m,"identifier")!=""?Attr(m,"identifier"):Attr(m,"tag"))+" ×"+Math.Max(1,Num(Attr(m,"amount")))));
      p.rows.Add(text);
     }
-   }catch{errors10.Add("清单读取失败  "+folder);}
+   }catch{errors10.Add("清单读取失败  "+Path.GetFileName(folder));}
   }
   foreach(var g in packs10.SelectMany(p=>p.defs.Keys.Select(id=>new{p,id})).GroupBy(x=>x.id,StringComparer.OrdinalIgnoreCase).Where(g=>g.Count()>1))
     foreach(var entry in g)entry.p.warnings.Add("重复标识符 "+g.Key+"    "+string.Join(" / ",g.Select(x=>x.p.title)));
@@ -100,4 +100,5 @@ partial class Dive{
   refreshMods11=()=>{search.Clear();fill();};if(!scanned10)Scan10();fill();
  }
 }
+
 

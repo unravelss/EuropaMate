@@ -1,7 +1,7 @@
-﻿# 13.0.0-beta.1 · local review
+﻿# 13.0.0-beta.1 · Private review
 
-- English source catalog, handbook, circuit lessons, live coaching, inventory and advanced panels.
-- Separate language binaries and a shared Windows launcher. Local storage for favorites.
-- Human boarders trigger dispatch review. Protected orders and crew safety checks remain active.
-- Dual-language offline tests, privacy checks, portable bundle, setup guides and issue templates.
-- 本地审阅版。未上传，未在真实游戏及第二台电脑验证。
+- Read weapon and mineral statistics from the selected local vanilla installation. No static data tables in the package.
+- Check core assembly identity, language resources and empty files. Ignore stale translation build outputs.
+- Use short package names in mod diagnostics and correct English search labels.
+- Includes English and Chinese dashboards, handbook, overlay guidance, crew dispatch and diagnostics.
+- 原版单人战役测试版。使用前自行备份存档。仅完成离线检查和模拟测试。

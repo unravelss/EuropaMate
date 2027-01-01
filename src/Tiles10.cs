@@ -22,11 +22,7 @@ partial class Dive{
   }
  }
  Dictionary<string,string> oreNames10=new Dictionary<string,string>();
- void OreTable10(){
-  using(var r=new System.IO.StreamReader(typeof(Dive).Assembly.GetManifestResourceStream("ore"))){
-   while(!r.EndOfStream){string[] parts=r.ReadLine().Split('|');if(parts.Length!=3)continue;oreNames10[parts[0]]=parts[0]+" "+parts[1]+"MK"+(parts[2]==""?"":" · "+parts[2].Split('、')[0]);}
-  }
- }
+ void OreTable10(){oreNames10=LocalStats.From(dir).Ores;}
  string Ore10(string name){string label;return oreNames10.TryGetValue(name,out label)?label:name;}
  string Mini10(){
   if(mode12>=2&&curId!="")return Describe12(curId,hint90);if(defs.Count==0||curId=="")return hint90;
@@ -85,6 +81,7 @@ partial class Dive{
   }
  }
 }
+
 
 
 

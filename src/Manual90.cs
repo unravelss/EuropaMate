@@ -156,7 +156,7 @@ partial class Manual : Form {
     var p=line.Split('|');Add(p[0],p[1],p[2],p.Length>3?p[3]:"");
    }
   }
-  try{LoadIndex(dir);MakeWiki(dir);}catch(Exception e){Add("使用帮助","物品库未完整载入","请检查原版安装目录。~"+e.Message);}
+  try{LoadIndex(dir);foreach(var page in LocalStats.From(dir).Pages)Add(page[0],page[1],page[2]);MakeWiki(dir);}catch(Exception e){Add("使用帮助","物品库未完整载入","请检查原版安装目录。~"+e.Message);}
  }
  void Put(Control c,int x,int y,int w,int h,AnchorStyles extra=0){
   c.Bounds=new Rectangle(x,y,w,h);c.Anchor=AnchorStyles.Top|AnchorStyles.Left|extra;c.BackColor=panel;c.ForeColor=soft;Controls.Add(c);
@@ -228,6 +228,7 @@ partial class Manual : Form {
   body.SelectAll();body.SelectionIndent=14;body.SelectionRightIndent=14;body.Select(0,0);body.ScrollToCaret();
  }
 }
+
 
 
 

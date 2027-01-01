@@ -24,6 +24,13 @@ try {
  Copy-Item bin\zh\DiveBridge.dll "$fixture\Barotrauma.dll" -Force
  Assert-Install $false 'unsupported game version' $fixture
  Copy-Item -LiteralPath "$game\Barotrauma.dll" -Destination "$fixture\Barotrauma.dll" -Force
+ Assert-Install $false 'invalid core' $fixture
+ Copy-Item -LiteralPath "$game\BarotraumaCore.dll" -Destination "$fixture\BarotraumaCore.dll" -Force
+ Assert-Install $false 'empty game files' $fixture
+ 'test stub'|Set-Content "$fixture\Barotrauma.exe"
+ '<contentpackage />'|Set-Content "$fixture\Content\ContentPackages\Vanilla.xml"
+ Assert-Install $false 'missing language files' $fixture
+ foreach($lang in 'English','SimplifiedChinese'){'<infotexts />'|Set-Content "$fixture\Content\Texts\$lang\Vanilla.xml"}
  Assert-Install $true 'Unicode folder with spaces, metadata check only' $fixture
  $env:BAROTRAUMA_DIR=$fixture
  $mapped=& .\bin\Check.exe
@@ -36,9 +43,9 @@ try {
   }
   "PASS $lang module versions"
  }
- foreach($file in 'guide.en','ores.en'){
+ foreach($file in 'guide.en'){
   $lines=Get-Content "src/$file.txt"|Where-Object {$_.Trim()}
-  if(($lines|Where-Object {$_ -match '\p{IsCJKUnifiedIdeographs}'}) -or $lines.Count -ne $(if($file -eq 'guide.en'){174}else{33})){throw $file}
+  if(($lines|Where-Object {$_ -match '\p{IsCJKUnifiedIdeographs}'}) -or $lines.Count -ne 157){throw $file}
   "PASS $file $($lines.Count) entries"
  }
  foreach($file in Get-ChildItem bin/translated/*.cs|Where-Object BaseName -ne 'Install'){
@@ -55,3 +62,4 @@ try {
  }
  Pop-Location
 }
+

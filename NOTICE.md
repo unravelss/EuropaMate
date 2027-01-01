@@ -1,15 +1,14 @@
-﻿# 来源与许可范围 / Provenance and scope
+﻿# 资料来源与授权范围 / Provenance and scope
 
-**Local review draft · Not published.** EuropaMate is an independent project. It is not affiliated with or endorsed by Barotrauma's creators.
+EuropaMate is an independent community project. It is not affiliated with or endorsed by the game's developers or publishers.
 
-| 文件 / Files | 来源与处理 / Treatment |
+| 内容 / Material | 来源 / Source |
 | --- | --- |
-| src/*.cs, translate.ps1, tests | 项目源码和模拟测试。编译时引用用户本机程序集。没有在分发包复制这些依赖。 |
-| art/sonar.svg, src/Dive11.ico | 项目绘制的声呐横幅与程序图标。 |
-| art/*.png | 未连接游戏的程序界面，选用无私人存档、无玩家名、无生物贴图的页面。 |
-| src/guide90.txt, src/guide.en.txt | 中文攻略及按主题改写的精简英文版。涉及游戏名称、装备术语和本机版本资料。 |
-| src/ores*.txt, guide reference tables | 本机游戏版本的矿物、武器与命中数值表以及物品名称，可能随版本改变。需在公开前复核数据再分发授权。 |
+| 程序、翻译和模拟测试 / Code and tests | Project source. Build references resolve against the user's own game installation. |
+| 横幅和图标 / Banner and icon | Project artwork. Screenshots show the assistant offline without player data or game sprites. |
+| 攻略 / Handbook | Project-written Chinese notes and condensed English adaptations. Includes names, IDs and gameplay terminology for interoperability and guidance. |
+| 资料表 / Statistics | Weapon timing, projectile effects, mineral prices and yields are derived in memory from the selected installation. No generated tables are needed in this distribution. |
 
-The proposed MIT license applies only to original material that the contributors have the right to license. It does not grant rights to game assets, trademarks or third-party data. Game assemblies, art, audio, original XML and mod files are excluded. Runtime images, names and recipes use the player's installation. Reference tables contain game-derived facts, names and IDs. Their redistribution and contributor attribution still require review before public release.
+The MIT license covers project material only to the extent the contributors are entitled to license it. Game assets, trademarks, content packs and other third-party materials remain with their respective owners. No game binaries, original localization files, gameplay textures or audio are bundled in this snapshot. Users supply their own installation.
 
-MIT 为拟采用的许可文本。未取得额外的游戏内容授权，未完成法律层面的权属认定。若不能确认资料表授权，公开前应改为本机生成或移除相关表格。
+当前版本不打包官方程序集、游戏原始语言文件、游戏贴图或音频。MIT 仅覆盖贡献者有权许可的材料。游戏名称、商标与第三方内容的权利归相应权利人。早期私有提交含静态数据表，公开仓库前应另行检查历史及署名。

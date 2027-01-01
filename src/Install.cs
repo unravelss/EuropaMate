@@ -34,15 +34,20 @@ static class Install {
    foreach(string file in new[]{"Barotrauma.dll","BarotraumaCore.dll","Content/ContentPackages/Vanilla.xml"})
     if(!File.Exists(Path.Combine(path,file)))return "Missing / 缺少 "+file;
    foreach(var rel in new[]{"Content/Items","Content/Texts/"+(English?"English":"SimplifiedChinese")})if(!Directory.Exists(Path.Combine(path,rel)))return "Missing content / 缺少资料 "+rel;string version=AssemblyName.GetAssemblyName(Path.Combine(path,"Barotrauma.dll")).Version.ToString();
-   if(version!="1.15.41.0")return "Expected / 需要 1.15.41.0    Found / 当前 "+version;
+   if(AssemblyName.GetAssemblyName(Path.Combine(path,"Barotrauma.dll")).Name!="Barotrauma" || version!="1.15.41.0")return "Expected / 需要 1.15.41.0    Found / 当前 "+version;
+   if(AssemblyName.GetAssemblyName(Path.Combine(path,"BarotraumaCore.dll")).Name!="BarotraumaCore")return "Invalid core / 核心组件不匹配";
+   if(new FileInfo(Path.Combine(path,"Barotrauma.exe")).Length==0 || new FileInfo(Path.Combine(path,"Content/ContentPackages/Vanilla.xml")).Length==0)return "Incomplete game files / 游戏文件不完整";
+   string lang=Path.Combine(path,"Content","Texts",English?"English":"SimplifiedChinese");
+   if(!Directory.EnumerateFiles(lang,"*Vanilla*.xml").Any())return "Missing vanilla text / 缺少原版语言资料";
    return "";
-  }catch(Exception ex){return ex.Message;}
+  }catch(Exception){return "Inaccessible or invalid game files / 无法读取有效的游戏文件";}
  }
  internal static bool Check(string path){
   string msg=Problem(path);if(msg=="")return true;
   MessageBox.Show(msg+"\r\nSet BAROTRAUMA_DIR to the game folder. See README.\r\n请设置 BAROTRAUMA_DIR 指向游戏目录。","EuropaMate");return false;
  }
 }
+
 
 
 

@@ -1,4 +1,4 @@
-﻿param([string]$GameDir=$env:BAROTRAUMA_DIR,[switch]$Mock,[ValidateSet("zh","en")][string]$MockLanguage="zh")
+param([string]$GameDir=$env:BAROTRAUMA_DIR,[switch]$Mock,[ValidateSet("zh","en")][string]$MockLanguage="zh")
 $ErrorActionPreference='Stop'
 if(!$IsWindows -or $PSVersionTable.PSVersion.Major -lt 7){throw 'Windows + PowerShell 7 required'}
 Push-Location $PSScriptRoot
@@ -25,11 +25,11 @@ try {
   $dest="bin\$lang"
   New-Item -ItemType Directory $dest -Force|Out-Null
   $guide=if($lang -eq 'en'){'guide.en'}else{'guide90'}
-  $ore=if($lang -eq 'en'){'ores.en'}else{'ores'}
-  $main=Get-ChildItem "$folder\*.cs"|Where-Object BaseName -notin 'Bridge90','Guide90'|ForEach-Object FullName
+
+  $main=Get-ChildItem src\*.cs|Where-Object BaseName -notin 'Bridge90','Guide90'|ForEach-Object {Join-Path $folder $_.Name}
   $shared=@('/target:winexe','/win32icon:src\Dive11.ico','/resource:src\Dive11.ico,dive.ico',"/resource:src\$guide.txt,guide")
-  Compile-App @shared "/out:$dest\EuropaMate.exe" "/resource:src\$ore.txt,ore" @main
-  $manual='Install','Guide90','Guide11','Manual90','Fleet','Wiki','WindowFit'|ForEach-Object {"$folder\$_.cs"}
+  Compile-App @shared "/out:$dest\EuropaMate.exe" @main
+  $manual='Install','LocalStats','Guide90','Guide11','Manual90','Fleet','Wiki','WindowFit'|ForEach-Object {"$folder\$_.cs"}
   Compile-App @shared "/out:$dest\Guide.exe" @manual
  }
 function Build-DiveModule($name,$src,$out,$extra,$kind='DynamicallyLinkedLibrary'){
@@ -71,3 +71,5 @@ $output12.Result | Set-Content "bin\mock-$MockLanguage.log";if($p.ExitCode -ne 0
  Get-Content "bin\mock-$MockLanguage.log"|Select-String 'PASS'
 }
 }finally{Pop-Location}
+
+

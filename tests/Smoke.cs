@@ -43,6 +43,12 @@ class Smoke {
      foreach(Control child in c.Controls)walk(child);
     };
     walk(f);
+    var ls=t.Assembly.GetType("LocalStats");
+    object stats=ls.GetMethod("From",fl|BindingFlags.Static).Invoke(null,new[]{t.GetField("dir",fl|BindingFlags.Static).GetValue(null)});
+    int guns=(int)ls.GetField("WeaponCount",fl).GetValue(stats),ammo=(int)ls.GetField("AmmoCount",fl).GetValue(stats);
+    var ores=(System.Collections.Generic.Dictionary<string,string>)ls.GetField("Ores",fl).GetValue(stats);
+    if(!ores.ContainsKey("titanite")||!ores["titanite"].Contains("MK")||guns<10||ammo<10)throw new Exception("Local stats");
+    Console.WriteLine("PASS live XML weapons "+guns+" ammo "+ammo+" ore "+ores["titanite"]);
     foreach(string build in new[]{"BuildDepot","Build11","Build12","BuildCenter","BuildOps102","BuildDesk102","BuildQuick10"}){Console.WriteLine(build);call(build,null);}
     foreach(string name in new[]{"depot","hub11","pilot12","center","ops","desk10","quick10"}){
      if(t.GetField(name,fl)==null)throw new Exception(name);
@@ -80,6 +86,7 @@ class Smoke {
   }
  }
 }
+
 
 
 
