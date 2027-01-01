@@ -1,0 +1,1667 @@
+返艇	Return
+破口	Breach
+火情	Fire
+积水	Flooding
+低氧	Low O2
+昏迷	Unconscious
+缺氧	Hypoxia
+对方阵营潜艇	Rival submarine
+艇内发现敌对人员	Hostile aboard
+遗迹	Ruins
+沉船	Wreck
+散放	Loose
+艇内	Aboard
+离艇	Away
+物品栏	Inventory
+可交互	Interactable
+操作中	In use
+人物	Character
+生物	Creature
+已死亡	Dead
+活动中	Active
+航行	Sailing
+舱外	Outside
+舱室未知	Unknown room
+未命名舱	Unnamed room
+玩家	Player
+队友	Ally
+艇外	Off boat
+完成	Complete
+失败	Failed
+进行中	Active mission
+舱氧	Room O2
+外壳破口	Hull breach
+随身	Carried
+未执行	Not applied
+已取消，暂停或停止自动分工	Cancelled, paused or disabled
+已取消，指令过期、停止或角色变化	Cancelled, stale order, stop or crew change
+缺指令	order missing
+保持	keep
+未撤回	not recalled
+已撤回	recalled
+未接收	not accepted
+跳过	skipped
+灭火	Fight fires
+堵漏	Seal leaks
+救治	Treat
+抗敌	Defend
+维修巡检	Repair systems
+待命	Standby
+撤回	Recall
+暂缓派工	Deferred
+人  ·	bots  ·
+已变更	Changed
+人  ·  保留已有岗位	bots  ·  kept
+人	bots
+没有可调度的空闲船员或可撤回的本轮指令	No eligible bots or orders to recall
+调度中断，请在船员面板核对已接收的指令	Interrupted. Check current orders.
+等待新的战役数据后再导出	Wait for fresh campaign data
+文本报告|*.txt	Text report|*.txt
+航行报告-	Voyage-
+航行记录  /	Log  /
+待处理	Pending
+物资变化包含交易、生成和转移，不能用来推算真实利润。	Stock includes trades, spawns and transfers. It cannot measure profit.
+设置保存失败，请检查配置目录	Could not save preferences
+舰桥工作台	Bridge
+潜航助手 13.0    /    舰桥工作台	EuropaMate 13.0   /   Bridge
+离线预览	Offline
+航行诊断	Diagnostics
+物资与套装	Loadouts
+船员健康	Crew health
+已开启	Active
+驾驶调校	Helm
+模组体检	Mod check
+图解学堂	Lessons
+航行中心	Voyage
+智能副舰长	Co-pilot
+航行设置	Options
+导出航行报告	Export report
+出航补给	Supplies
+查医疗手册	Med guide
+医疗	Medicine
+仅供游戏参考，医疗模组可能改变药品和伤病规则。	Game advice only. Medical mods may change treatment.
+仅列出当前持续生效的功能。停止不会撤回已执行的单次操作。	Active effects only. Stopping them cannot undo one-time actions.
+关闭选中项	Stop selected
+请先选择要停止的功能	Select an effect first
+操作尚未完成或状态已变化，请稍后再试	State changed or busy. Retry shortly.
+全部关闭	Stop all
+重新扫描	Rescan
+查看模组中心	Mod manager
+广角倍率  %	Camera %
+开启「舰艇广角」后生效。100 为原倍率，关闭后恢复原始镜头。	Enable wide view. 100 is stock. Disable to restore.
+巡航水平限速  m/s	Cruise cap m/s
+巡航助推时限制水平速度，一键加速不会超过此值。	Limits horizontal boost and single acceleration.
+声呐倍率  %	Sonar %
+开启「远距声呐」后生效，部分自定义声呐可能不支持。	Enable long sonar. Custom sonar may differ.
+助推强度  × 0.1	Boost × 0.1
+10 是默认推进强度。与副舰长的推进设置同步。	10 is normal thrust. Shared with co-pilot.
+主面板缩放  %	UI scale %
+重启助手后生效。小屏可滚动查看。	Restart to apply. Scroll on small displays.
+主面板字号  %	UI text %
+重启助手后生效。	Restart to apply.
+诊断与船员字号	Report font
+调整航行诊断、船员健康、模组报告的文字大小。	Adjusts diagnostics, crew health and mod reports.
+按场景自动调整透视图层	Auto layers by scene
+自动叠加战斗、抢险和探索相关目标，回到正常航行后恢复手动图层。	Adds combat, repair or exploration markers, then restores manual layers.
+模组检查    /	Mod check /
+个包，配置启用	packs, enabled
+只读检查，版本差异不一定代表不兼容。不执行脚本，不调整加载顺序。	Read only. Version differences may be harmless. Scripts and order unchanged.
+声明游戏版本	Game target
+，请核对当前版本	, verify version
+舰心	Boat center
+已入艇	On board
+近距离	Close
+警戒	Alert
+共	Total
+个敌对目标	hostiles
+优先恢复供氧，检查面罩和气瓶	Restore air. Check mask and tank.
+出血部位用绷带或抗生素绷带止血	Use bandages or antibiotic ointment on bleeding limbs.
+止血后检查失血，考虑生理盐水或血袋	After bleeding stops check blood loss and consider saline or blood packs.
+烧伤可查绷带、抗生素绷带和塑料密封剂	For burns check bandages, antibiotic ointment or plastiseal.
+隔离并查询丘脑感染与卡利克斯抗生素	Isolate and look up husk infection and calyxanide.
+检查内伤，使用游戏内吗啡前核对供氧与过量风险	Check internal injuries, oxygen and overdose risk before in-game morphine.
+导航终端：先选航点。主动声呐能探测周围，也会暴露位置。	Choose a waypoint. Active sonar also reveals your position.
+先拿螺丝刀，确认两个接口的用途。电力线供电，信号线下指令。	Take a screwdriver. Power supplies devices, signals control them.
+继电器负责转接。核对输入、输出、开关状态和负载上限。	Check relay input, output, state and maximum load.
+水探测器检测积水。检查输出的 1 和 0，再查警报器或普通排水泵。	Check water detector 1/0 output before the alarm or drain pump.
+运动传感器可控制门。先核对感应方向、范围和目标类型。	For automatic doors check sensor direction, range and targets.
+潜望镜控制炮位。先检查弹箱和超级电容，再核对瞄准与开火信号。	Check ammo and supercapacitor before periscope aim and trigger signals.
+查看蓄电池剩余电量，核对充电速率、输出线路与负载。	Check battery charge, charging rate, output wires and demand.
+装弹器：检查弹药型号、余量和炮台所连超级电容。	Check loader type, ammo and turret capacitor.
+分解台可回收材料。核对物品和容器内容后再开始分解。	Check items and contents before recycling.
+加工台：先选配方，核对技能、材料和电力，再开始制作。	Select a recipe. Check skill, materials and power before crafting.
+单人战役已连接     /	Linked  /
+离线或等待同步    /    可以查阅图解、配置套装与驾驶参数	Offline or syncing. Lessons, loadouts and helm settings available.
+连接单人战役后自动分析舱室、设备和敌对目标。~^~^先开「图解学堂」学习抢修、航行与供电。	Connect a solo campaign for room, device and enemy reports.~^~^Open Lessons for repairs, navigation and power.
+等待战役船员数据	Waiting for crew data
+当前建议    /	Advice  /
+没有检测到原版堆内燃料棒。若全船失电，先确认反应堆类型、燃料和自动控制。	No vanilla fuel rod detected. Check reactor type, fuel and automatic control.
+有空装弹器。核对弹药规格、装填位置和超级电容电量。	Empty loader. Check ammo type, placement and capacitor.
+当前已对接。起航前核对气闸、船员和补给，再解除对接。	Docked. Check airlock, crew and supplies before leaving.
+有昏迷或低氧船员，请打开船员健康页核对位置，优先检查供氧。	Check unconscious or hypoxic crew in Crew health. Prioritize air.
+项	entries
+装弹器与补给	Loaders and supplies
+当前指向	Target
+生命	HP
+氧气	O2
+失血	Blood loss
+启动游戏前和运行中自动检查本地单人存档	Local saves checked before launch and in play
+副舰长  Ctrl+Alt+V	Co-pilot Ctrl+Alt+V
+航行中心与存档	Voyage & saves
+备份检查失败	Backup check failed
+正在备份，请在备份完成后启动。	Backup running. Wait before launch.
+未备份	No backup
+部分存档没有新备份，仍然启动游戏？	Some saves lack a fresh backup. Launch anyway?
+已取消启动。	Launch cancelled.
+正在检查本地单人存档…	Checking local saves…
+请先完全退出潜渊症。	Exit Barotrauma first.
+将恢复	Restore
+备份时间	Backup date
+当前版本会先备份。确认替换本地存档？	The current file will be backed up. Replace the local save?
+确认恢复	Confirm restore
+已核对并恢复	Verified and restored
+潜航助手 13.0    /    航行中心	EuropaMate 13.0   /   Voyage
+下一步	Next step
+物资盘点	Inventory
+故障诊断	Problems
+附近生物	Wildlife
+存档备份	Backups
+查询对应百科	Look up
+物品库	Items
+立即备份	Back up
+恢复所选	Restore
+打开备份目录	Folder
+本机单人战役    ·    自动检查已开启    ·    退出游戏后可恢复	Local saves · Auto checks on · Exit game to restore
+筛选存档	Filter saves
+筛选条目	Filter
+建议按险情、附近生物、任务和补给更新。Ctrl + Alt + H 开关悬浮助手。	Based on hazards, wildlife, missions and stock. Ctrl+Alt+H toggles HUD.
+缺 / 备为可用数与建议数。下方明细可搜名称、舱室、容器或标识符。不会自动生成物品。	Available / suggested. Search by name, room, container or ID. No spawning.
+仅检查主艇。外壳破口、火情、积水、低氧及耐久不足会列在这里。	Main boat only. Breaches, fire, flooding, low O2 and damage.
+仅列已加载的非人类目标，排除我方。游戏未标记敌意时请先观察。	Loaded nonhuman contacts excluding allies. Observe unknown contacts first.
+本地存档备份	Local backups
+助手打开时、启动游戏前和运行期间每 45 秒检查一次。只自动保存有变化的本地单人存档，每个存档达到 200 份后暂停自动新增。~^~^恢复前会校验所选备份，并保留当前版本。请先退出游戏。仅处理以下目录中的 .save 文件。	Checks on open, before launch and every 45 seconds. Only changed local saves are copied. Automatic copies stop at 200 per save.~^~^Exit the game first. Restore verifies the copy and preserves your current save. Only .save files here are covered.
+没有匹配结果	No matches
+等待航行数据	Waiting for data
+未发现所列异常	No listed faults
+附近未检测到生物	No creatures nearby
+暂无条目	No entries
+缩短关键词，或清空筛选框。	Shorten or clear the filter.
+从面板启动单机游戏，进入战役并等待角色物品栏出现。数据约每 1.3 秒更新。~^~^可先打开「存档备份」检查备份。	Launch via the panel. Enter a campaign and wait for inventory. Refreshes about every 1.3 seconds.~^~^Open Backups to check copies.
+若设备不工作，仍需检查供电、接线、开关和耗材。	Check power, wiring, switches and supplies.
+目标可能尚未加载或位于扫描范围外。	Target may be unloaded or out of range.
+等待单人战役	Waiting for campaign
+本局数据量过大，暂不显示	Too much data to display
+正在重试读取航行数据	Retrying scan
+数据已过期，等待更新	Stale data. Waiting for update.
+数据不完整，等待下次读取	Partial scan. Waiting for next scan.
+修补破口	Fix leaks
+救援	Rescue
+维修设备	Repairs
+抵御入侵	Repel intruders
+操作设备	Use device
+操作反应堆	Run reactor
+寻找潜水装备	Seek diving gear
+寻找安全地点	Seek safety
+移动或等待	Move or wait
+取物品	Fetch
+空闲	Idle
+跟随	Follow
+未读取到	Unknown
+昏迷，立即检查供氧和伤势	Unconscious. Check oxygen and injuries now.
+缺氧，检查气瓶和舱室	Low O2. Check tank and room.
+生命垂危，安排救援	Critical. Send help.
+严重失血，优先止血	Heavy bleeding. Stop it first.
+身处火场，检查撤离路线	Fire. Check escape route.
+你正在控制该角色。	You control this character.
+不在主艇舱内，不会自动派工。	Outside the main boat. Auto orders skipped.
+角色未激活。	Inactive character.
+已有独立指令，助手会保留岗位。	Independent orders preserved.
+没有指定岗位，可能在自主行动。	No orders. May act independently.
+没扫描到随身焊接工具，检查工具柜是否可达。	No welder seen. Check access to tools.
+检查焊接燃料和罐体余量。	Check welding fuel and tank level.
+维修需要相应工具，请核对扳手与螺丝刀。	Check for a wrench and screwdriver.
+未见随身灭火器，检查附近存放点。	No extinguisher seen. Check storage.
+检查空闲潜水服、耐压和可用气瓶。	Check spare suits, depth rating and oxygen.
+AI 正在避险，先处理舱室危险。	AI seeking safety. Secure the room first.
+同一舱室和动作已持续 45 秒以上。可能仍在作业，请核对进展、舱门和工具。	Same room and action for 45s. May still be working. Check progress, doors and tools.
+暂未发现明确阻碍。接单不等于已完成。	No obvious block. An order is not proof of completion.
+矿	Mining
+信标	Beacon
+猎杀	Hunt
+运输	Cargo
+m  ·  核对声呐方向，接近前减速	m · Check sonar and slow down
+·  已离艇，留意气瓶和气闸方向	· Away. Watch oxygen and airlock direction
+猎	Hunt
+先检查空装弹器，安排炮手并留出撤退路线	Check loaders, assign gunners and plan an escape
+任务	Mission
+阶段编号	Stage
+最近声呐目标	Nearest sonar target
+距你	Distance
+未见声呐标记	No sonar marker
+下一步建议	Suggested next step
+阶段编号来自游戏，不代表完成百分比。建议结合距离和任务类别推断，请核对日志。	Stage IDs are not percentages. Verify distance and mission hints in your log.
+无指定指令	No orders
+接到的指令	Assigned
+/   助手分配	/ Assistant
+当前 AI 动作	AI action
+排查建议	Troubleshooting
+关键随身装备	Key gear
+未扫描到	None seen
+只统计部分有耐久的工具。找工具、移动与安全行为都有可能打断指令。	Only some usable tools are scanned. Movement, safety or tool searches can interrupt orders.
+船员	Crew
+自动分工已暂停，已派任务保留。	Auto paused. Existing orders remain.
+角色或战役状态变化，自动分工已暂停。	Character or campaign changed. Auto paused.
+另	more
+当前没有可调度的空闲船员。请检查岗位、伤情和所在舱室。	No available bots. Check stations, injuries and location.
+低耐久	Worn
+可能供电路径	Possible power path
+电源端，检查燃料与自动控制。	Source. Check fuel and auto control.
+未追到已知电源，可能有自定义端口或数据不完整。	No known source. Custom ports or missing data possible.
+按连接推断，不能证明实际电流或继电器通断。	Links alone cannot prove actual current or relay state.
+设置未写入磁盘	Could not save settings
+补船	Hull
+修设备	Repair
+治疗	Heal
+排水	Drain
+等待单人战役或上一项操作完成	Wait for a campaign or the last action
+已请求	Requested
+潜航助手 13.0   /   航行设置	EuropaMate 13.0 / Options
+快速搜索、菜单实际按键与最近一次操作回执见「透视与反馈」	See Overlays for search, menu keys and receipts
+画面与性能	Display
+模组中心	Mods
+组合救援	Rescue kit
+航行记录与资料	Log & data
+透视与反馈	Overlays
+选择组合救援要执行的单次操作	Select one-time rescue actions
+修补主艇船体破口	Seal hull breaches
+修复主艇设备	Repair devices
+扑灭主艇火情	Extinguish fires
+治疗存活的同队人类船员	Heal living human allies
+排空主艇积水（包含压载舱，会影响浮力）	Drain boat including ballast. Buoyancy changes!
+游戏内快捷菜单选「组合救援」后再次确认。单次操作可能写入存档。	Confirm again in the quick menu. Changes may persist.
+立即组合救援	Rescue now
+请先连接单人战役。	Connect to a solo campaign.
+将执行	Apply
+，确认继续？	. Proceed?
+刷新记录	Refresh log
+存档时间轴	Save history
+武器对比	Weapons
+天赋培养	Talents
+培养路线	Career
+矿物指南	Minerals
+仅比较本次连接起点与当前数据，交易、生成、转移等都会改变统计结果。	Session delta includes trades, spawns and transfers.
+布局一 · 航行	1 · Sailing
+布局二 · 抢修	2 · Repair
+布局三 · 探索	3 · Explore
+低负载模式	Low load
+自动场景提示	Scene tips
+航行状态	Status
+物品提示	Item tips
+舱室地图	Room map
+组件缩放 %	Scale %
+不透明度 %	Opacity %
+重置当前布局	Reset layout
+拖动预览中的三个组件，设置自动保存。各图层可在游戏菜单中开关。低负载模式降低标记刷新频率。	Drag three panels to save. Toggle layers in game. Low load updates markers less often.
+等待单人战役，进入战役后自动记录本次起点。	Waiting for a campaign to record starting values.
+从	From
+到现在    资金净变化	to now, net funds
+物品可用数量变化（含随身、设备及库存）	Usable items including crew, machines and storage
+任务标示报酬（不等于实际入账）	Posted rewards, not actual income
+船员成长    技能依次为驾驶、武器、机械、电气、医疗	Skills in order: helm, weapons, mechanical, electrical, medical
+可用天赋	Talent pts
+经验	XP
+· 旧版	· Legacy
+宠物	Pet
+幼体	Young
+老练	Veteran
+被动	Passive
+无甲	Unarmored
+大型	Large
+任务变体	Mission variant
+特殊个体	Special
+巨型	Giant
+电磁	EMP
+感染变体	Infected
+潜伏者	Lurker
+外骨骼	Exoskeleton
+嵌合体	Chimera
+敌对	Hostile
+未标记敌对	No hostile flag
+距角色	Range
+m   距艇心	m   Boat center
+物种	Species
+变体来源	Variant of
+基础生命	Base HP
+未知	Unknown
+当前未扫描到该物种	No recent contact
+遇到它怎么办	What to do
+先核对敌对标记。变体沿用物种建议，实际行为可能不同。图片取自本机原版部位，部分变体共用母种图示，已遇记录按扫描结果跨航次保存。	Check hostility first. Variants may behave differently and share local sprites. Encounters persist between voyages.
+停堆控制	Shutdown
+熔毁警报	Meltdown alarm
+温度读数	Temperature
+发电读数	Output
+负载读数	Load
+瞄准输入	Aim in
+瞄准输出	Aim out
+电力输入	Power in
+电力输出	Power out
+电力总线	Power bus
+翻转开关	Toggle
+设定开关	Set state
+开关状态	State
+设定速度	Speed
+目标水位	Target level
+水平操舵	Horizontal
+垂直操舵	Vertical
+积水比例	Flood %
+水浸信号	Water
+开火信号	Trigger
+信号输入	Signal in
+信号输出	Signal out
+电压比	Voltage ratio
+本局主艇   /   自动跟随	Live boat / Auto
+儒艮级	Dugong
+原厂   /	Stock /
+照明灯	Light
+氧气罐架	O2 rack
+原厂	Stock
+原厂图 · 非本局	Stock plan · Offline
+本局主艇	Live boat
+· 部分数据	· Partial
+台设备	devices
+电力	Power
+信号	Signal
+输出	Out
+输入	In
+未见连接	No links
+检查耐久	Check condition
+耐久	Condition
+电压比为零，检查开关、上游电源和负载。	Zero voltage. Check switch, source and load.
+本机或直连设备耐久低，先定位维修。	Repair worn devices here or one link away.
+未见电源输入连接，检查是否另有供电。	No input link. Check alternate power.
+空接口可能是预留。连通不代表有电，信号方向按接口定义显示。这里只读主艇内部连接，不自动接线。	Spare pins are normal. Links do not prove power. Directions follow pin definitions. Read-only main boat view.
+没有可读的设备接口	No readable pins
+请等下一轮扫描，或切换儒艮原厂图了解走线。	Wait for a scan or view the stock Dugong.
+接线盒	Junction box
+此设备未找到直连目标	No direct links
+线路来源已变化，请重新选择	Source changed. Select again.
+线路已更新，请重新选择	Links changed. Select again.
+先认识接口|螺丝刀|电线|端口|拿好螺丝刀，选中电线，靠近设备打开接线界面。先选一端，再走到另一台设备选匹配接口。确认两端都有连接。原厂线先截图，别随手拆掉驾驶和供电线路。	First wire|Screwdriver|Wire|Pin|Equip both tools and open wiring near a device. Pick a pin, walk to the second device and connect the matching pin. Check both ends. Photograph stock wiring before touching it.
+电力与信号|POWER_OUT|接线盒 POWER|POWER_IN|电力负责供能，信号负责下指令。设备有电却不动，先查控制端和开关。只在备用设备练习，先确认负载与可用供电。	Power and signals|POWER_OUT|Junction POWER|POWER_IN|Power runs devices. Signals direct them. Check controls and switches if powered but idle. Practice on spare devices and check available power.
+引擎为什么不动|导航终端|VELOCITY_X_OUT|SET_SPEED|先排除仍对接、停电和损坏。核对水平输出到引擎速度输入的线路，可能经过中间元件。不要把速度线接到电力口。	Engine stalled|Helm|VELOCITY_X_OUT|SET_SPEED|Check docking, power and damage. Follow horizontal control through any components to engine speed, never a power pin.
+压载舱如何升降|导航终端|VELOCITY_Y_OUT|SET_TARGETLEVEL|检查导航终端垂直输出和压载水泵目标水位。压载舱正常工作时会有水，不要把它改成常开排水。	Ballast|Helm|VELOCITY_Y_OUT|SET_TARGETLEVEL|Trace vertical commands to pump target level. Ballast holds water normally. Do not force constant draining.
+水浸报警器|水探测器|SIGNAL_OUT|SET_STATE|探测器遇水输出 1，干燥时设为 0。将信号接到警报器开关端，检查设备供电。手动验证湿和干两种状态。	Flood alarm|Water detector|SIGNAL_OUT|SET_STATE|Set wet to 1 and dry to 0. Wire to the powered alarm and test both states.
+自动排水|水探测器|SET_STATE|普通排水泵|先确认是普通舱。手动把水泵调成排水，再以探测器的 1 和 0 控制启停。压载水泵不要照搬。	Auto drain|Water detector|SET_STATE|Drain pump|Use a dry room, never ballast. Set pump to drain manually, then let detector values 1 and 0 switch it.
+门与按钮|按钮|SIGNAL_OUT|TOGGLE_STATE|按钮发一次脉冲翻转门的开关。持续状态接 SET_STATE。自动门可用运动传感器持续输出 1 或 0，先在内部普通门练习。	Doors|Button|SIGNAL_OUT|TOGGLE_STATE|One pulse toggles the door. Send sustained states to SET_STATE. Test motion sensor values on an interior door.
+逻辑门|两个输入|AND / OR|SIGNAL_OUT|AND 要求两个条件同时成立，OR 任一成立即可。NOT 反转信号。检查假值是否输出 0，空输出和持续的 0 有区别。	Logic gates|Two inputs|AND / OR|SIGNAL_OUT|AND needs both true. OR needs either. NOT inverts. Check false output. Silence differs from a steady zero.
+备用电源|蓄电池|继电器|优先设备|先查看原船电池充放电路径，确认继电器状态、功率上限和负载，再检查关键设备供电。避免将输出回接到自己的充电端。	Reserve power|Battery|Relay|Essential load|Trace charging and output paths. Check relay state, limits and demand. Avoid feeding output into its own charger.
+低氧提醒|氧气检测器|比较器|警报器|把阈值送入大于元件的第一个输入，当前读数送入第二个。阈值高于读数时输出 1，否则 0，连接警报器 SET_STATE，测试两种结果。	Oxygen alarm|O2 detector|Comparator|Alarm|Put threshold on greater-than input one and sensor on two. Send 1 when below threshold, otherwise 0, to alarm SET_STATE. Test both.
+炮塔不工作|潜望镜|控制线路|炮塔|把瞄准与开火信号分开检查，再核对超级电容充电和装弹器。装弹器的关联与实际信号线是两件事。	Turret fault|Periscope|Control|Turret|Check aim and trigger separately. Check capacitor and loader. Loader association is separate from signal wires.
+按图排查|故障设备|直连设备|电源或控制端|到电路追踪页搜索设备，按编号区分同名设备。沿线路跳转可以选择另一端。先查设备耐久和电源，再逐个检查控制端。	Trace faults|Device|Neighbor|Source|Search by ID, then follow a link to its other end. Check condition and power before control pins.
+这是原理示意。实际名称和可接端口以设备面板为准。	Concept only. Verify actual pin names on the device.
+等待主艇数据	Waiting for boat
+进入单人战役后，按舱室查看积水、氧气、接线设备与物资。搜索物品名可筛选相关舱室。	Enter a solo campaign for water, O2, devices and gear by room. Search by item.
+儒艮级入门	Dugong basics
+% 水	% water
+%    火源	%   Fires
+有破口	Breach detected
+未见破口	No breach
+接线设备	Wired devices
+物品及位置	Items and locations
+同名舱室的清单合并显示。亮框为所选舱室，按艇内相对位置绘制，非通行路线。	Same-name rooms share a list. Highlights show relative positions, not routes.
+准备燃料、扳手、螺丝刀和焊接工具。接近站点后先清威胁，修破口和供电，检查声呐与任务状态。	Bring fuel, wrench, screwdriver and welder. Clear threats, fix leaks and power, check sonar and mission status.
+带切割器和备用氧气。按任务标记找到矿脉，留意背包空间，采集后核对任务计数。	Bring a cutter and spare oxygen. Locate ore, leave inventory space and verify count.
+打捞	Salvage
+备好切割器、照明和氧气。稳住主艇，清理外围，再按目标找物品，原路返艇并确认任务状态。	Bring cutter, light and oxygen. Secure the boat, clear threats, recover the target and retrace your route. Verify progress.
+准备氧气、武器与照明。记录入口和岔路，检查任务要求，保留返程余量。	Bring air, weapons and light. Mark turns and save air for the return.
+巢	Nest
+击杀	Kill
+消灭	Destroy
+先查装弹器并安排炮手。保持射界，按目标确认击杀或巢穴情况，结束后排查破口。	Check loaders, assign gunners and keep firing arcs clear. Verify kills or nests. Check leaks.
+运	Cargo
+护送	Escort
+核对目的地与任务货物或人员。避免分解任务物品，途中检查货舱和氧气，到站后确认交付。	Confirm destination and cargo or passengers. Never recycle cargo. Check hold, air and delivery.
+先看任务日志和声呐标记。按任务原文核对目标与交付方式，必要时返艇补给。	Check log, sonar waypoints and delivery terms. Resupply if needed.
+按任务名推荐，实际步骤以游戏任务栏为准。	Based on title. Verify in game.
+驾驶	Helm
+炮台	Turret
+机械抢修	Mechanical
+电气维修	Electrical
+技能	Skills
+分工建议	Suggested roles
+按已读取技能逐项推荐，若同一人重复入选，驾驶和堵漏优先。使用游戏内命令界面自行分配。缺少技能时到下一站优先补员。	Suggestions use skill levels. Prioritize helm and leaks if names repeat. Assign in game. Recruit missing skills at the next stop.
+可用天赋点	Free points
+天赋	Talent
+沉船打捞	Wreck salvage
+矿物采集	Mining trip
+运输与护送	Cargo and escort
+猎杀与巢穴	Hunt and nests
+信标站	Beacon station
+遗迹探索	Ruins dive
+教学  ·	Lesson ·
+随身检查	Gear check
+已穿服装，核对耐压	Clothed. Check depth rating.
+核对潜水服	Check suit
+携带有余量的氧气罐	Oxygen tank with reserve
+检查氧气罐	Check oxygen
+离线清单，进入战役后显示随身装备和库存差额。	Offline list. Enter campaign to see gear and shortages.
+出艇探索	Dive
+艇内抢修	Repairs
+新手出航	First trip
+建议清单    /    目标数与采购差额	Suggested targets and shortages
+缺	Need
+整备只填入待确认清单。正耐久物品含船员携带和已装备部分，不等于满罐，出艇前检查供氧、耐压和照明。	Staging only fills a list. Stock includes carried and equipped usable items. Check actual tank levels, light and depth rating.
+潜水服	Diving suit
+原版	Vanilla
+当前清单不含原版	Missing vanilla item
+替换正在编辑的清单？已保存的套装不受影响。	Replace the draft list? Saved kits stay intact.
+整备	Stage
+已载入整备清单，尚未生成。请核对后选择补齐或整套生成。	List staged. Nothing spawned yet. Check before filling or spawning a kit.
+建议保留	Keep
+注意爆炸风险	Explosion risk
+先核对任务	Check mission
+核对武器型号	Match weapon
+先查配方再出售	Check recipes before selling
+制作	Craft
+直接用途	Direct uses
+原版静态配方。标签替代品、变体和解锁条件请在加工台核对。	Stock recipes. Verify substitutes, variants and unlocks at the fabricator.
+01  认识儒艮|找到气闸、制氧机、反应堆、导航终端和水泵。|儒艮级入门	01 Meet the Dugong|Find the airlock, oxygen generator, reactor, helm and pumps.|Dugong basics
+02  驾驶与对接|先在近距离练习转向、减速和对接，再接运输任务。|驾驶	02 Pilot and dock|Practice turns, slowing and docking before a cargo run.|Helm
+03  破口抢修|准备焊接工具、燃料罐和潜水服，练习指派维修。|进水沉底	03 Stop leaks|Pack a welder, fuel and suit. Assign repairs.|Flooding
+04  供电排查|沿引擎电力端找接线盒，分别确认供电和操舵信号。|接线盒	04 Power|Trace engine power to a junction. Check control separately.|Junction box
+05  出艇训练|到整备页准备气瓶和照明，短距离离艇并找到回程气闸。|出艇	05 Dive|Pack oxygen and light. Leave briefly and find your airlock.|Dive
+06  防守与炮位|摸清本艇射界盲区，认识炮台弹药，安排炮手和维修员。|炮台	06 Defense|Find blind spots, match ammo and assign gunners and repairers.|Turret
+07  医疗和分工|检查每名船员的健康、技能和天赋，确定替补岗位。|医疗	07 Crew|Review health, skills and talents. Pick substitutes.|Medicine
+08  采矿和制造|按配方收集一套材料，练习加工与分解。|矿物	08 Mining|Collect one recipe and practice making and recycling.|Minerals
+09  换艇评估|按艇员数、炮位、加工台、航线深度比较潜艇，换船前清点个人物品。|换船	09 New boat|Compare crew, guns, fabrication and depth. Pack belongings.|Switch boat
+10  深海远航|核对下一段深度、船壳升级、备用电源、燃料和撤离路线。|深渊	10 Deep dive|Check route depth, hull, backup power, fuel and escape routes.|Abyss
+已完成	Done
+/ 10。按右下按钮手动记录，进度保存在本机，不读取或修改任务完成标记。	/ 10. Mark manually below. Local only, no mission flags changed.
+选择直连设备	Select neighbor
+查看下方接口	See pins below
+连接示意   /   先查设备端口，再对照下方步骤	Check pins, then follow the steps below
+直连示意   /   最多展示两端，完整列表及方向见下方	Up to two neighbors shown. See all pins and directions below.
+已遭遇	Seen
+尚未记录	Unseen
+原版单人战役	Solo campaign
+选择左侧条目阅读，滚动下方正文查看更多。	Select an entry and scroll to read.
+攻击	Attack
+侦察	Scout
+舱区	Rooms
+造	Fab
+拆	Dec
+医	Med
+未读取到原版艇文件，请检查游戏安装目录。	No stock boats found. Check installation.
+原版潜艇	Stock boats
+换艇笔记	Boat notes
+· 换艇笔记	· Boat notes
+野獾级第一趟	First trip
+选艇与换船   /   原版舱室图	Compare boats / Stock rooms
+现艇	Current
+人数	Crew size
+购艇预算 MK	Budget MK
+全部艇型	All classes
+全部等级	All tiers
+重置筛选	Reset
+换船攻略	Boat guide
+换船流程	Switch boat
+人数与预算填 0 表示不限。按建议最低人数筛选，预算请先扣除补给费。造 / 拆 / 医 表示加工台、解构仪、医疗加工台。	Zero means unlimited. Uses minimum crew. Reserve funds for supplies. Fab / Dec / Med are crafting, recycling and medical stations.
+候选艇	Candidate
+等级 / 型	Tier / class
+建议人数	Crew
+基础价 MK	Price MK
+造 拆 医	Fab Dec Med
+原装火炮	Stock guns
+空位	Free
+服柜	Suits
+点选舱室	Pick room
+导航终端	Helm console
+反应堆	Reactor
+制氧机	O2 generator
+潜水服柜	Suit locker
+水泵	Pump
+潜望镜	Periscope
+加工台	Fabricator
+医疗加工台	Med fabricator
+解构仪	Deconstructor
+梯子	Ladder
+看本艇攻略	Boat guide
+参数卡	Stats
+示意图按原版舱区坐标绘制，左为艇尾。点击色块查主要设备。只统计主文件，不含改装和附艇。以船商实际报价和库存为准。	Stock coordinates, stern left. Click a room for devices. Refits and shuttles excluded. Check dealer prices.
+没有符合条件的主艇。试试降低目标等级或放宽预算，人数填 0 可查看全表。	No match. Lower tier, raise budget or set crew to zero.
+当前为现艇。选择上表另一行，对照两艘艇的设备。	Current boat. Select another to compare.
+基础价差	Price gap
+MK（按整艇报价备款）    服柜	MK (budget full price)   Suit lockers
+工位	Stations
+超过建议人数，复查装备数量。	Over suggested crew. Check gear.
+请另留弹药和燃料预算。	Reserve ammo and fuel funds.
+个舱区     ·	rooms  ·
+点击舱室或右侧选择设备	Click a room or choose a device
+匹配	Matches
+个舱区	rooms
+点图上的舱室查看主要设备。窄舱可用右上角设备列表定位。	Click rooms for devices. Use the list for narrow rooms.
+主艇舱区内未匹配到	No main boat match
+，请核对原装配置或附艇。	. Check stock layout or shuttle.
+舱内设备	Devices
+高亮所有匹配舱区，下方显示首个舱区	All matches highlighted. First room below.
+未记录主要设备	No key devices recorded
+第一次驾驶儒艮	First time at the helm
+引擎	Engine
+先确认反应堆有燃料并在供电，再看接线盒是否冒烟。到驾驶室打开导航终端，选任务标记，解开对接后低速出发。	Check fuel, reactor output and smoking junctions. Select your waypoint at the helm. Undock slowly.
+艇不动时先排除仍在对接、引擎损坏和供电不足。能转向却无法上浮时改查压载舱。	Check docking, engine and power. If unable to surface check ballast.
+破口与排水	Flood control
+穿戴	Suit up
+隔离	Isolate
+焊接	Weld
+先把氧气瓶装进潜水服。关闭通往完好舱室的门，装上焊接燃料，沿外壳裂口移动焊接工具。	Fit an oxygen tank. Close doors to intact rooms, load welding fuel and sweep along the crack.
+积水仍在上升时检查另一侧外壳和舱门。修好外壳后确认水泵通电且正在排出。不要把正常压载水当成漏水。	Check the opposite wall and doors if water rises. Restore pump power and outflow. Normal ballast is wet.
+进水沉底	Flooding
+全艇停电	Blackout
+堆芯	Core
+主干线	Main line
+支路	Branch
+设备	Device
+从反应堆向外检查供电。若整艇断电，先核对燃料和反应堆输出。只有单舱断电时，查该舱上游接线盒。	Work outward from reactor fuel and output for total loss. Trace local faults to the room junction.
+派电工处理烧坏的接线盒。不要为了排查故障随意拆线。恢复供电后先确认氧气和水泵。	Send an electrician to burnt boxes. Leave wires intact. Check air and pumps after power returns.
+舰炮打不响	Gun silent
+瞄准	Aim
+装弹器	Loader
+电容	Capacitor
+炮塔	Gun
+使用正确的潜望镜。把匹配弹药箱放到对应装弹器里，再看超级电容是否有电。	Choose the right periscope. Insert matching ammo into its loader. Check capacitor charge.
+换弹后依然没有反应时，检查供电、装弹器连接和射界。炮塔转不动与没有弹药是两种不同问题。	If reloading fails, check power, loader link and firing arc. Separate aim problems from ammo faults.
+超级电容	Supercapacitor
+出舱与回收	Exit and return
+供氧	Air
+气闸	Airlock
+装好氧气瓶，检查备用瓶、推进器和电池。记住气闸在艇的哪一侧。每次开外门前先关内门。	Load oxygen, check spares, scooter and battery. Note the airlock side. Close inner door before outer.
+返艇箭头指向艇心，沿艇壳寻找原来的入口。氧气读数是角色状态，不能替代瓶内余量。	Return arrow points to boat center. Follow hull to entrance. Character oxygen is not tank level.
+战斗中分工	Battle roles
+声呐	Sonar
+炮手	Gunner
+维修	Repair
+先判断威胁在哪一侧。分配船员到有射界的炮塔，留一名机械师修补，一名船员盯设备。	Identify threat direction. Staff guns with coverage. Reserve a welder and a technician.
+怪物进入艇内时关闭舱门隔离，处理贴身威胁再抢修。检查失血和缺氧，最后补弹和复查外壳。	Isolate intruders. Handle close threats before repairing. Check bleeding, oxygen, ammo and hull.
+作战策略	Combat
+换船前检查	Before switching
+航区	Route
+补给	Stores
+试航	Sea trial
+比较下一航区需求与新艇耐压、炮位和可用人手。船越大，抢修的路程可能越长。先在选艇换船页核对舱室布局。	Compare depth rating, guns and available crew. Large boats take longer to cross. Review the layout first.
+换船后检查气闸、应急电源、弹药型号和储物柜。先短途试航，再挑战复杂任务。	Check airlocks, reserve power, ammo and storage after switching. Take a short trial trip.
+换船指南	Switching boats
+制作与缺料	Crafting shortages
+配方	Recipe
+库存	Stock
+加工	Make
+先确认需要的是加工台还是医疗加工台。对照直接配方核对每种材料，查看技能条件和机器电力。	Choose a regular or medical fabricator. Check direct ingredients, skill and power.
+盘点包括船员身上与设备里的物资，工作台可能拿不到。将材料转移至加工台再开始，别拆掉仍在使用的关键物品。	Stock may be worn or stored elsewhere. Transfer items first. Do not recycle essential gear.
+制造回收	Recycling
+压载舱排查	Ballast check
+水位	Level
+接线	Wiring
+保持潜艇稳定，观察上浮指令是否让压载舱的水位下降。水位不动时检查水泵损坏和电力。	Stabilize and watch water level on ascent. Check pump condition and power if unchanged.
+手动操作能排水但自动不排时，检查导航终端到水泵的控制信号。先记下原接线再修改。	If manual drain works but auto fails, note the wiring and check helm signals.
+补给优先级	Stock priority
+呼吸	Breathing
+武器	Weapons
+在物资与套装页多选氧气瓶、焊接工具和焊接燃料，设定最低保有量，保存到一个套装。	Select oxygen tanks, welders and fuel in Loadouts. Set minimum quantities and save.
+下一次载入套装，先看库存再补缺口。数量充足不代表工具已装好电池或燃料。	Load the kit and check stock before filling. Check actual battery and fuel levels.
+物品与配方	Item recipes
+在百科中查看	View guide
+电	Power
+线	Wire
+反应	React
+堆	Core
+水	Water
+泵	Pump
+氧	Air
+穿	Wear
+服	Suit
+修	Fix
+焊	Weld
+炮	Gun
+导航	Nav
+航	Sail
+常用功能	Home
+船员管理	Crew
+物资管理	Supplies
+游戏百科	Library
+新手陪玩|危险提示、设备用途和任务指导|查看	First trip|Learn about hazards and missions|Open
+智能船员|随险情变化分派空闲船员|自动分工	Crew AI|Dispatch by hazard|Auto
+画面标记|生物、故障和物资位置|开关	Markers|Wildlife, faults and stock|Toggle
+出航整备|检查随身装备和全艇库存|查看清单	Preflight|Inspect equipment and inventory|Review
+组合救援|确认后执行已选救援项目|确认救援	Rescue|Confirm one-time actions|Review
+角色与主艇|管理保护、维修、升级等开关|全部功能	Ship and crew|Protection, repairs and upgrades|Expert
+自动分工|进入战役后手动开启，按险情调整|开关	Auto orders|Match available crew to hazards|Toggle
+岗位预设|防御入侵、抢修、救治或待命|选择方案	Presets|Defense, repair, medical or standby|Choose
+按险情分工|单次派工，保留你的手动安排|立即分工	Dispatch|Assign once, preserve manual orders|Assign now
+原地待命|暂停助手分工，可能中止抢修|待命	Standby|May interrupt repairs|Hold
+撤回助手指令|仅撤销本次助手管理的独立任务|撤回	Recall|Withdraw eligible assistant orders|Recall
+船员工作台|查看当前动作、危险与排查建议|查看详情	Crew log|Actions, risk and tools|Details
+出航采购|检查装备和采购缺口|出航检查	Preflight|Check gear and stock|Check
+物品库|搜索物品、调整品质与投放位置|打开	Items|Choose quality and destination|Open
+补给套装|批量生成、库存补齐和多物品追踪|管理	Loadouts|Fill shortages or track gear|Manage
+原版物资|查用途、制作配方和所在位置|查询	Crafting|Recipes and locations|Look up
+艇内定位|按舱室查设备、物资与积水|查地图	Locator|Find gear and water by room|Map
+模组体检|查看来源、重复标识与缺失文件|检查	Mod check|Review sources and duplicates|Scan
+当前任务|看任务阶段、声呐目标与下一步|看任务	Missions|Stage, sonar and advice|Open
+怪物图鉴|识别已遇物种，查阅战斗建议|查看	Creatures|Known species and tactics|Atlas
+电路追踪|追查上游电源、低压与设备损坏|查线路	Wiring|Trace power and damage|Trace
+接线入门|从电力与信号开始学习|学习	Circuits|Power and signals|Learn
+战役成长|从第一次离港到换艇和深海航行|看进度	Campaign|Progress from dock to abyss|Progress
+完整百科|物品、潜艇、天赋和图文攻略|打开	Handbook|Items, boats, talents and tutorials|Open
+单人战役	Solo campaign
+高级面板	Expert
+设置与热键	Settings
+启动单机游戏	Launch game
+收起	Hide
+新手	Coach
+休闲	Quiet
+专家	Expert
+全部停止    Ctrl + Shift + F11	Stop all    Ctrl + Shift + F11
+陪玩  /	Coach /
+单人战役已暂停	Paused
+单人战役已连接	Linked
+船员调度   /	Orders /
+自动	Auto
+手动	Manual
+第一次出航，先认识你的潜艇	Meet your boat before departure
+船员分工保留手动岗位	Manual stations stay assigned
+清点物资后再决定是否补给	Check stock before adding supplies
+不进游戏也能查阅原版资料	Browse stock data offline
+打开船员管理查看状态。先让危险区域的船员撤离，再安排救治和抢修。	Open Crew. Evacuate danger, then treat casualties and repair.
+从左下角启动单机游戏。进入战役后，这里会提醒你处理危险，并给出下一步建议。	Launch the game below. Enter a solo campaign for alerts and advice.
+连接后选择岗位预设，或开启自动分工。自动分工不会接管手动指派的船员。	Choose a preset or auto orders after linking. Manual stations stay assigned.
+先看出航检查。整备方案只会填入清单，生成前还会请你确认。	Start with preflight. Staging fills a list. Spawning requires confirmation.
+电路追踪可查看儒艮等原版潜艇的出厂接线。进入战役后可查当前主艇。	Trace stock boats such as Dugong offline, or inspect your current boat in a campaign.
+已开启  ●	ON  ●
+已关闭  ○	OFF  ○
+自动分工中，手动调度会暂停	Manual orders pause automation
+根据当前险情安排空闲船员	Assign available crew by hazard
+手动调度会暂停自动分工。撤回只影响助手独立派出的指令。	Manual dispatch pauses auto. Recall only affects eligible assistant orders.
+新手显示详细指导，休闲只提醒险情。专家可打开完整修改面板。	Coach gives detailed tips. Quiet focuses on danger. Expert opens all options.
+Ctrl+Alt+D  分工    ·    Ctrl+Alt+J  查目标    ·    Ctrl+Alt+T  标记	Ctrl+Alt+D Assign   ·   +J Inspect   ·   +T Markers
+原版单人战役    /    高级面板保留全部功能	Solo campaign    /    Expert opens all controls
+执行后无法撤回。排水会影响浮力，确定执行？	Irreversible. Draining changes buoyancy. Continue?
+战斗防御	Defense
+抢修优先	Repair first
+医疗优先	Medical first
+原地待命	Hold position
+生物与血条	Creatures & HP
+同队船员	Crewmates
+故障与破口	Faults & leaks
+地标、任务和矿物	Sites, missions & ore
+指向物品提示	Item tips
+舱室小地图	Mini map
+追踪当前物品	Track target
+追踪氧气罐	Track O2 tanks
+追踪焊接燃料	Track welding fuel
+取消物品追踪	Clear tracking
+修补船体破口	Fix hull
+排水（含压载舱）	Drain including ballast
+全员治疗	Heal crew
+补满已装弹药箱	Refill installed ammo
+扑灭主艇火源	Extinguish fires
+生成出舱套装	Spawn dive kit
+生成医疗包	Spawn medical kit
+生成抢修包	Spawn repair kit
+角色无敌	God mode
+拉远镜头	Zoom out
+巡航助推	Cruise boost
+停止持续修改	Stop effects
+快速搜索	Quick search
+切换布局	Next layout
+收藏与常用追踪（不切窗口）	Favorites & tracking (in game)
+切换透视密度	Marker density
+当前设置仅本次生效	Session only
+隐藏	Hide HUD
+菜单	Menu
+上一项	Previous
+下一项	Next
+确认	Confirm
+翻页	Page
+搜索	Search
+空格	Space
+键均被占用	keys busy
+改用	Use
+Ctrl+Alt 热键冲突  ·	Ctrl+Alt conflict ·
+潜航助手	EuropaMate
+不可用	Unavailable
+本次未检测到冲突	No conflict detected
+已清除追踪	Tracking cleared
+主艇追踪  ·	Boat tracking ·
+透视密度  ·	Density ·
+极简	Minimal
+标准	Normal
+详细	Detailed
+布局	Layout
+已请求停止持续修改	Stop requested
+先指向物品，等待名称出现	Point to an item until its name appears
+氧气罐	Oxygen tank
+焊接燃料	Welding fuel
+等待最新单人战役数据	Waiting for campaign data
+物品清单准备中，请稍后重试	Items loading. Retry shortly.
+队列忙或缺少本局物品	Queue busy or item missing
+生成请求未提交	Spawn not sent
+请看物品生成回执	Check spawn receipt
+请等上一项操作完成	Wait for last action
+已请求  ·	Requested ·
+在船员与医疗页查看状态	See crew health
+画面空间不足，请缩小悬浮组件	Reduce overlay size to fit
+需启用热键	Enable hotkeys
+翻页键被占用	Page key busy
+收藏与常用追踪	Favorites & tracking
+潜航助手   /   快捷菜单	EuropaMate / Menu
+● 开	● On
+◇ 自动	◇ Auto
+○ 关	○ Off
+开	On
+关	Off
+再次按 Ctrl+Alt+	Press Ctrl+Alt+
+确认，修改可能写入存档	again. Changes may persist.
+收起菜单   ·   游戏不会自动暂停	Hide menu · Game stays live
+悬浮窗调整	Overlay
+✥   拖动这里移动悬浮窗	✥   Drag to move
+预览   ·   保存后，鼠标可穿透悬浮窗	Preview · Click-through after save
+不透明度	Opacity
+%       透明度	%    Transparency
+恢复默认	Defaults
+取消	Cancel
+保存	Save
+设置保存失败	Save failed
+主艇无敌	Hull shield
+完全治疗	Heal self
+维护设备	Fix systems
+充足氧气	Room O2
+战役资金	Funds
+一键排水	Drain
+潜水气瓶	Dive tanks
+便携电池	Batteries
+反应堆燃料	Reactor fuel
+全员保护	Crew shield
+新手预设	Starter kit
+舱壁透视	See through
+全亮夜视	Night vision
+舰艇广角	Wide view
+稳定镜头	Steady cam
+远距声呐	Long sonar
+自动灭火	Auto fire aid
+主艇蓄电	Ship charge
+压载防护	Ballast guard
+自主供氧	Self O2
+清晰视野	Clear view
+快速醒神	Clear stun
+维持血量	Blood level
+碰撞保护	Impact guard
+近景放大	Zoom in
+角色经验	XP
+天赋点数	Talent points
+一键加速	Speed up
+水平制动	Brake
+角色升一级	Level up
+船壳升级	Hull upgrade
+引擎升级	Engine boost
+水泵升级	Pump upgrade
+加工升级	Craft speed
+跟随当前操控角色	Follows controlled character
+保护主艇船体	Protects main hull
+清除当前角色伤病	Remove personal afflictions
+修复主艇墙体	Repair main hull walls
+主艇可维修设备满耐久	Restore repairable devices
+主艇舱室，不含气瓶	Rooms only, not tanks
+每次 +10,000	+10,000 each time
+含压载舱，会使艇上浮	Includes ballast, boat rises
+随身及潜水装备内	Carried and in dive gear
+随身及焊接工具内	Carried and in welders
+随身及工具内的电池	Portable and in tools
+主艇原版堆内燃料棒	Stock main reactor rods
+存活人类船员，含自己	Living humans including you
+清除存活船员伤病	Heal surviving crew
+增加六项保护和补给	Six protections and supplies
+停止所有持续功能	Stop sustained effects
+取消视线遮挡	Remove sight obstruction
+关闭暗光渲染	Disable dim lighting
+在舰桥调节广角倍率	Adjust zoom at Bridge
+取消相机震动	Remove camera shake
+在舰桥调节声呐范围	Set range at Bridge
+清除主艇舱室火源	Clear fires on main boat
+蓄电池和超级电容充电	Batteries and capacitors
+预防新压载舱菌群侵染	Prevent new ballast flora
+持续补充当前角色氧气	Maintain personal oxygen
+减弱模糊、扭曲和色差	Reduce blur and distortion
+持续清理击晕值	Continuously clear stun
+清零失血值，伤口仍在	Reset blood loss, wounds stay
+降低撞击伤害风险	Reduce impact injury risk
+提高滚轮放大上限	Increase zoom limit
+基础 +500，可受加成	Base +500 before bonuses
+额外 +1，上限 100	+1 up to 100
+顺向推进，按舰桥设置限速	Forward boost with cap
+航行中水平速度加一档	Increase horizontal speed
+关闭助推并清零水平速度	Stop boost and horizontal travel
+当前角色到下一级经验线	Reach next XP threshold
+耐久强化排入一级	Queue one durability tier
+最大推力排入一级	Queue one thrust tier
+最大流量排入一级	Queue one flow tier
+加工速度排入一级	Queue one crafting tier
+仅面板	Panel
+Ctrl+小键盘	Ctrl+Num
+已断开，等待本次操作反馈	Disconnected, awaiting result
+请先正常退出已运行的游戏，再从这里启动。	Close the game and launch here.
+请先打开 Steam 并登录。	Sign in to Steam.
+请将 DiveBridge.dll 与助手放在同一目录。	Keep DiveBridge.dll beside the app.
+请使用与助手同版本的 DiveBridge.dll。	Use matching DiveBridge.dll.
+游戏版本变化，需要更新助手。	Unsupported game version.
+正在停止修改，请稍候	Stopping effects…
+操作队列已满，未提交	Queue full. Not sent.
+游戏已暂停  ·	Paused ·
+战役已连接  ·	Linked ·
+读档中，等待进入游戏	Loading save
+等待角色就绪	Waiting for character
+面板重连中	Reconnecting
+等待游戏响应	Awaiting game
+模块异常，请重启	Restart required
+模块已载入	Module ready
+未连接游戏	Offline
+游戏启动中	Starting
+Ctrl + Alt + Home  面板	Ctrl+Alt+Home Panel
+双击托盘图标打开	Double-click tray
+Ctrl + Alt + G  手册	Ctrl+Alt+G Guide
+点「游戏百科」查攻略	Open Library
+快捷菜单	Quick menu
+Ctrl+Alt+F 搜索	Ctrl+Alt+F Find
+已执行	Applied
+执行一次	Apply once
+暂停 · 待恢复	Paused
+全员保护中	Crew protected
+已开 ·	On ·
+件	pcs
+台	units
+无目标或已满	Full or absent
+已排队 +1	Queued +1
+需在艇内离港	Undock aboard
+暂不可升级	Unavailable now
+已达上限	Limit reached
+查推力或速度	Check speed
+成就标记已禁用	Achievements disabled
+未见禁用标记，成就未保证	No flag, not guaranteed
+成就状态待连接	Achievements unknown
+·  升级可写入存档  ·  排水影响浮力	· Upgrades persist · Drain affects lift
+角色暂不可控，持续功能暂停。切回角色后自动恢复，可到「补给船员」点「全部关闭」。	Control lost. Effects paused until control returns. Use Stop all in Supplies.
+存活船员  {0}     昏迷  {1}     已开启  {2} 项	Alive {0}   Down {1}   Active {2}
+等待进入单人战役，连接后可在「补给船员」开启新手预设。	Enter campaign. Starter kit is under Supplies.
+先点左下角「启动单机游戏」进入单人战役，连接后可在「补给船员」开启新手预设。	Launch game below. Enter campaign for starter kit under Supplies.
+航行提示   ·   连接单人战役后监测进水、火情、缺氧和失血	Voyage alerts · Link campaign to monitor water, fire, oxygen and bleeding
+未发现明显险情	No obvious danger
+喘不上气	Cannot breathe
+角色缺氧，检查面罩与气罐，撤到有氧舱	Low oxygen. Check mask and tank. Find air.
+角色失血，先止血，再检查是否需要补血	Bleeding. Stop it, then check blood loss.
+失火	On fire
+发现火情，先撤人隔离，带灭火器靠近	Fire. Evacuate, isolate and bring an extinguisher.
+积水超过四分之一，穿防护服，查破口和水泵	Over 25% flooded. Suit up. Check leaks and pumps.
+有人昏迷	Crew down
+船员昏迷，先移到安全处检查呼吸	Move unconscious crew to safety and check breathing.
+舱氧不足，查制氧机供电和通风	Low room O2. Check generator power and ventilation.
+积水 {0}  火情 {1}  低氧 {2}   ·   {3}	Flood {0} Fire {1} Low O2 {2} · {3}
+潜航助手 · 航行提示	EuropaMate · Alerts
+。点击查看攻略。	. Click for guide.
+航行提示	Alerts
+驾驶救援	Helm
+补给船员	Supplies
+视野舰艇	View
+角色成长	Growth
+加速升级	Upgrades
+窗口置顶	Pin
+可永久改变战役进度。	may permanently affect progress.
+本次将免费排入一级，由游戏结算。	One free tier queued for game processing.
+将修改当前角色经验。	Changes character XP.
+全部关闭不会撤销。确认继续？	Stop all cannot undo this. Continue?
+确认升级	Confirm upgrade
+成就未验证  ·  关闭不会撤销加钱、经验等修改  ·  排水影响浮力	Achievements unverified · Funds and XP persist · Drain affects lift
+启用游戏内热键	Game hotkeys
+查攻略	Guide
+险情通知	Alerts
+潜航助手 · 双击显示或隐藏	EuropaMate · Double-click to toggle
+显示 / 隐藏	Show / hide
+打开手册	Handbook
+退出助手	Exit
+航行设置与模组	Options & mods
+新手陪玩与电路图	Coach & wiring
+潜航助手已经运行，请双击系统托盘图标。	Already running. Double-click tray icon.
+大型炮塔安装点	Heavy hardpoint
+标签	Tag
+见游戏	See game
+（最低状态	(min condition
+（最高状态	(max condition
+〔按耐久消耗〕	[uses durability]
+加工设备	Station
+材料	Ingredients
+见加工台	Check station
+基础耗时	Base time
+秒	sec
+需先解锁配方	Recipe unlock required
+使用帮助	Help
+图鉴加载异常	Atlas error
+~~【加工配方】~	~~[Recipe]~
+~~或使用以下配方~	~~Alternative~
+~~【可能的分解产物】~	~~[Possible salvage]~
+~~【资料来源】~本机原版物品文件	~~[Source]~Local stock items
+物品标识	Item ID
+仅列直接定义的资料。变体、解锁、品质和随机产物请以游戏界面为准。	Direct definitions only. Check variants, unlocks, quality and random output in game.
+物品说明	Item details
+学徒 ·	Apprentice ·
+第	Tier
+层	level
+职业天赋树	Job talents
+~互斥分支	~Exclusive branches
+~同一层列出可选项。解锁数量和前置条件请看角色面板。搜索「	~Choices per level. Check requirements in game. Search for
+路线」看搭配思路。~本机原版 TalentTrees.xml	builds. ~Local TalentTrees.xml
+生物资料	Creature data
+基础生命值	Base health
+~流血机制	~Bleeding
+不流血	Immune
+会流血	Can bleed
+未单列	Unspecified
+~只列原版文件直接定义的数据。装甲、命中部位、变体与难度会影响实战。切到「怪物应对」查打法。~	~Stock values. Armor, hit location, variants and difficulty matter. See Creature tactics.~
+附属无人艇	Drone
+穿梭艇	Shuttle
+建议	Suggested
+人~基础价格	crew~Base price
+MK~部分原装设备与挂点~	MK~Stock devices and mounts~
+~空挂点需要另装武器。这里按原始艇文件统计，不反映当前改装、库存和商店折扣。~	~Empty mounts need weapons. Stock files exclude refits, current inventory and discounts.~
+无法读取记录	History unavailable
+本次有效，目录不可写	Read only. Session only.
+我的收藏	Favorites
+★ 已收藏	★ Saved
+☆ 收藏	☆ Save
+物品库未完整载入	Incomplete item data
+请检查原版安装目录。~	Check vanilla installation.~
+潜渊症百科 13.0   /   单人战役	EuropaMate 13.0 / Handbook
+全部分类	All topics
+最近阅读	Recent
+清空	Clear
+置顶	Pin
+选艇换船	Boats
+Ctrl + F  搜索名称或正文    ·    空格分词    ·    回车读首条    ·    Ctrl + Enter  查询选中文字    ·    Esc  返回	Ctrl+F Search · Space separates terms · Enter opens first · Ctrl+Enter searches selection · Esc back
+氧气瓶	O2 tank
+儒艮级别	Dugong class
+儒艮号	Dugong sub
+儒艮級	Dugong-class
+儒良级	Dugon
+儒艮级别的	The Dugong
+声纳	SONAR
+焊枪	Welder
+焊接工具	Welding tool
+潜水衣	Dive suit
+雷达	Radar
+物品	Item
+找到	Found
+条   /   共	/
+条	results
+没有匹配条目	No matches
+打开条目后点右上角收藏。	Open an entry and click Save.
+点击列表条目或在搜索框回车，记录最近 40 条。	Select or press Enter. Last 40 entries saved.
+试试「清空」，然后搜 进水、声呐、氧气罐 或 断电。	Clear and try flood, sonar, oxygen tank or power.
+已关闭	Off
+操作	Actions
+工具	Tools
+副舰长	Co-pilot
+返回首页	Home
+功能	Effect
+说明	Details
+快捷键	Keys
+状态 / 操作	State / action
+目标百科	Inspect
+调整悬浮窗	Edit HUD
+全部关闭    Ctrl + Shift + F11	Stop all   Ctrl+Shift+F11
+[状态未知]	[Unknown]
+[配置已启用]	[Enabled]
+[已安装]	[Installed]
+无法读取游戏配置，启用状态未知。	Config unavailable. State unknown.
+不能读取	Cannot read
+本机另有版本	Other local version
+外部引用或缺失	External or missing
+潜艇文件	Boat file
+生物定义	Creature
+简体	English
+包内重复标识符	Duplicate ID in package
+无法解析	Parse error
+清单读取失败	Manifest failed
+重复标识符	Duplicate ID
+筛选名称、物品或文件名。启用状态取自本机配置。	Filter by name, item or file. States from local config.
+没有匹配的模组。	No matching mods.
+工坊 ID	Workshop ID
+只读清单。实际可生成的物品以本局清单为准。	Read only. Check live list for spawn availability.
+偏挤	Crowded
+潜航助手 13.0   /   智能副舰长	EuropaMate 13.0 / Co-pilot
+战术图	Tactical
+船员与医疗	Crew health
+出航与任务	Departure
+装备工坊	Workshop
+应急操作	Emergency
+方案与热键	Kits & keys
+舱室模式	Room view
+红 火灾 / 破口    蓝 积水    黄 低氧    绿 正常	Red fire / leak   Blue flood   Yellow low O2   Green normal
+医疗百科	Med guide
+船员培养	Crew skills
+切换船员悬浮栏	Crew HUD
+仅游戏前台显示 · 再点关闭	Only while game focused · toggle off
+返回任务	Mission
+定位物资	Locate
+战役路线	Route
+前期  ·  T1 起	Early · T1
+中期  ·  T2 起	Mid · T2
+后期  ·  T3	Late · T3
+按资金和人数选艇	Match crew and funds
+单次操作    /    完成后无法用「全部关闭」撤销	One-time actions cannot be undone with Stop all
+治疗全体船员	Heal crew now
+水平加速	Accelerate
+水平刹车	Brake now
+关闭持续修改	Stop effects
+助推增量倍率	Boost factor
+影响巡航和单次加速的水平增量，保留原安全速度上限。	Changes horizontal increments for both boosts. Speed cap unchanged.
+补弹只恢复主艇原版电磁炮、连射炮、破片炮和脉冲激光装弹器内匹配的弹药箱耐久。^空槽和轨道炮需到物品库取弹，手动装入。排水会改变浮力，先检查上方空间。	Refills matching stock coilgun, chaingun, flak and pulse laser boxes in loaders. ^Load empty slots and railguns manually. Draining changes lift. Check overhead.
+等待单人战役就绪，或等上一条操作结束。	Wait for campaign or previous action.
+已请求操作，等待游戏回执。	Requested. Awaiting result.
+请连接单人战役后再按当前资金选艇。	Link a campaign to use current funds.
+预算	Budget
+MK    同队	MK    Crew
+人~^静态基础价，不含折扣、声望和哨站供应限制。	people~^Base prices exclude discounts, reputation and availability.
+当前条件没有匹配。考虑增加船员或资金。	No matches. Recruit or save more.
+换艇前确认深度、武器、物资转移和人员岗位。	Check depth, weapons, transfer and roles before switching.
+先撤至有氧处，检查氧源和呼吸，必要时急救复苏	Move to air. Check breathing and use in-game CPR if needed.
+定位出血肢体，先用绷带止血	Locate bleeding limbs and bandage.
+止血后检查失血，按游戏提示补生理盐水或血袋	Check blood loss after bleeding stops. See in-game saline or blood packs.
+处理烧伤，查看抗生素软膏说明	Treat burns. Read antibiotic ointment notes.
+隔离并检查感染阶段，查萼形虫净	Isolate, check infection stage and look up calyxanide.
+检查受伤部位，核对吗啡适用性及过量风险	Check injury, morphine suitability and overdose.
+先稳住医疗技能，兼顾远征急救	Prioritize medicine and field care.
+优先电气维修和供电管理	Electrical repairs and power
+机	Mechanic
+机械维修、制造和打捞	Repair, crafting and salvage
+安全	Security
+安保	Guard
+炮术与登艇防御	Gunnery and defense
+长	Captain
+驾驶、指挥与船员增益	Piloting, command and buffs
+补齐缺员岗位，先练维修和急救	Cover gaps. Train repairs and first aid.
+① 备切割器、氧气和收纳箱~^② 稳艇后按标记出舱，确认矿种再切割~^③ 带回要求数量并检查任务计数	1 Pack cutter, oxygen and storage.~^2 Stabilize. Follow marker and identify ore.~^3 Return with enough and check count.
+① 备潜水服、备用氧和武器~^② 停在外围留人看艇，标记入口再探索~^③ 按目标取回物资或记录，清点后返航	1 Pack suit, air and weapons.~^2 Leave a guard and mark entry.~^3 Retrieve objectives. Count supplies before return.
+① 携燃料棒和维修工具登站~^② 修复破损、供电与声呐，确认信标启动~^③ 留意来袭生物，撤离时保持站点运作	1 Bring a rod and tools.~^2 Fix damage, power and sonar. Verify activation.~^3 Watch for enemies. Leave station running.
+杀	Slay
+① 检查弹药与电容，安排修理手~^② 让目标进入交叉火力，保持距离~^③ 核实击杀或巢穴目标再撤离	1 Check ammo and charge. Assign repairs.~^2 Keep range and overlapping arcs.~^3 Verify kills or nests before leaving.
+① 核对乘客和货物位置~^② 保持舱氧，保护货舱，避免拆封~^③ 到任务指定地点对接并查看结算	1 Locate passengers and cargo.~^2 Maintain air and protect sealed cargo.~^3 Dock at destination. Check payout.
+① 核对任务说明、地图和目的地~^② 检查潜水服、供电和武器，再解除对接~^③ 完成后核对任务状态再进站	1 Read mission, map and destination.~^2 Check suits, power and weapons before undocking.~^3 Verify status before arrival.
+等待单人战役数据。	Waiting for campaign data.
+艇心为原点   上 0°   右 90°~^红点 敌对   黄点 生物   青点 资源 / 地标	Origin at boat center. Up 0°, right 90°~^Red hostile, gold wildlife, cyan resource / site
+未检出明显状态	No obvious issue
+岗位建议	Roles
+未检测到原版堆内燃料棒	No vanilla fuel rod detected
+堆内燃料	Core fuel
+请核对位置	Check location
+出航检查	Preflight
+项待确认	to verify
+人工确认    人员到齐、氧瓶充足、反应堆供电、装弹与电容。	Verify crew aboard, oxygen, power, ammo and capacitors.
+等待	Wait
+任务提示	Mission tips
+按任务文字匹配，请以游戏目标为准。	Title match. Verify game objectives.
+数字为积水比例   灰色为湿舱	Numbers show water %. Gray means wet room.
+外圈	Outer ring
+新手陪玩	Coach
+怪物图鉴	Creatures
+电路追踪	Wiring map
+接线入门	Circuits
+艇内定位	Locator
+任务船员	Missions
+整备采购	Preflight list
+原版物资	Stock gear
+战役成长	Campaign
+关闭讲解	Off
+仅险情	Urgent
+普通	Normal tips
+新手详解	Full coach
+未能保存陪玩设置	Coach preferences not saved
+先检查供氧与伤势，船员管理可查具体原因	Check oxygen and injuries. See Crew for details.
+先处理险情，再继续任务。舰桥工作台可查故障位置	Handle danger first. Bridge shows locations.
+先对付贴艇目标，确认无威胁再出艇	Clear contacts near the hull before diving.
+对接中  ·  清点燃料、维修工具和氧气，再离港	Docked · Check fuel, tools and O2 before departure.
+按 Ctrl+Alt+J 查指向目标，先看清航路再加速	Ctrl+Alt+J inspects. Check route before speeding up.
+缺氧！检查气瓶与面罩，先撤到干燥有氧舱	Low O2! Check mask and tank. Find dry air.
+入艇	Inside
+船员昏迷或缺氧，先检查所在舱室和供氧	Crew down or hypoxic. Check room and air.
+暂无紧急提示	No urgent tips
+离艇中  ·  检查气瓶余量与返艇方向，别追进盲区	Away · Check air and route back. Avoid blind turns.
+未发现可用原版堆芯燃料，核对反应堆与供电	No usable stock fuel detected. Check reactor and power.
+发现空装弹器，先核对炮型和匹配弹药	Empty loader. Match turret and ammo.
+先核对声呐航点，低速接近目标，留出制动距离	Check waypoint. Approach slowly. Leave braking room.
+按 Ctrl+Alt+J 查看百科	Ctrl+Alt+J for guide
+只调度主艇内空闲 NPC，保留手动岗位。按一次分工一次，待命可能中断助手刚派出的抢修。	Available bots aboard only. Manual stations kept. One dispatch per click. Hold may interrupt repairs.
+正在停止自动分工，随后执行手动指令	Auto stopping. Manual order next.
+请等待单人战役和当前角色同步	Wait for campaign and actor sync
+上次指令尚未回执，请稍候	Awaiting previous response
+指令已提交，等待船员回执	Sent. Waiting for crew.
+战役或角色已变化，请检查船员当前任务	Campaign or actor changed. Check jobs.
+指令超时，请核对游戏内岗位	Timed out. Verify stations.
+角色变化或等待超时，手动指令已取消	Actor changed or timed out. Manual order cancelled.
+已取消	Cancelled
+未收到有效回执	Invalid response
+回执仅代表岗位变化，完成情况请看实际险情。	Order changes only. Check actual progress.
+等待单人战役同步。分工只处理空闲船员和助手岗位。	Waiting for campaign. Idle bots and assistant roles only.
+等待单人战役同步	Syncing campaign
+已连接。按一次分工一次，待命将替换助手刚派出的任务。	Linked. Dispatch once per click. Hold replaces assistant jobs.
+离线教学	Offline guide
+/   原版便携物品	/ Stock items
+·   左上可筛选	· Filter above
+潜航助手 13.0    /    木卫二领航员	EuropaMate 13.0 / Coach
+木卫二领航员	Voyage coach
+按险情分工   Ctrl+Alt+D	Assign   Ctrl+Alt+D
+原地待命   Ctrl+Alt+W	Hold   Ctrl+Alt+W
+撤回助手指令   Ctrl+Alt+X	Recall   Ctrl+Alt+X
+查询百科	Guide
+刷新本页	Refresh
+先做什么	First steps
+从儒艮级开始，先弄清反应堆、导航终端和气闸的位置。进入单人战役后，这里会自动列出当前险情。	Start with Dugong. Locate reactor, helm and airlock. Enter a campaign for live risks.
+右上按钮轮换详解、关闭、仅险情、普通。详解会把下一步写到游戏状态栏，鼠标指向物品时显示用途。Ctrl+Alt+T 隐藏整个标记层，Ctrl+Alt+J 查目标百科。旧 H 卡片开启时优先显示旧卡。~^~^陪玩提供提示，自动分工需要另外开启。左栏上方可搜索当前页。	Top right cycles full, off, urgent and normal. Full mode adds steps and item tips. Ctrl+Alt+T hides markers. Ctrl+Alt+J inspects. Old H card takes priority.~^~^Enable automatic orders separately. Search at top left.
+出航体检	Ship checks
+/   原版	/ Vanilla
+种    已遇	species   Seen
+只看已遇	Seen only
+沿线路跳转	Follow link
+切换潜艇 / 本局	Stock / Live
+/   只调度空闲船员和本助手已接管的岗位	/ Only available bots and assistant jobs
+/   连接单人战役后可下达指令	/ Connect to send orders
+整备到清单	Stage kit
+打开补给清单	Loadouts
+/  原版便携物品	/ Portable gear
+追踪此物	Track item
+完成 / 撤销	Mark / undo
+资料未能读取	Unable to load
+·    左上可筛选	· Search above
+已遇	Seen before
+没有匹配项，清空左上搜索框再试。	No match. Clear search.
+按险情分工依次考虑灭火、防御入侵、救治、堵漏，剩余船员巡检。待命会替换本助手的任务。仅撤回本次连接中仍由助手独立管理的指令。无法接收指令时检查耳机和通信距离。	Fire, defense, rescue, leaks, then repairs. Hold replaces assistant jobs. Recall only affects independent orders from this session. Check headsets and range.
+查看全部	All
+等待本局原版清单，请先打开舰桥物资页	Waiting for vanilla items. Open Bridge supplies.
+已追踪	Tracking
+同名模组包含同一物品，请在模组中心核对来源。	Duplicate mod item. Verify source in Mods.
+基础价格	Base price
+暂未在盘点中找到	Not in stock scan
+没有匹配物品	No item found
+清单已变化，请重新选择物品。	List changed. Select again.
+潜航助手 13.0  /  快速搜索	EuropaMate / Search
+输入名称、标识符或模组名    ·    Enter 追踪    Esc 返回	Name, ID or mod · Enter tracks · Esc returns
+追踪位置	Track
+收藏 / 取消	Star / unstar
+收藏仅在本次会话生效	Saved for session only
+已收藏	Starred
+已取消收藏	Removed star
+生成所选	Spawn
+返回游戏	Return
+搜索结果	Results
+物品详情	Details
+数量	Qty
+正在读取本局清单	Reading items
+件本局物品    ·	items ·
+容量限制，未列出	Capacity omitted
+生成沿用物品库的品质、耐久和投放位置	Uses item quality, condition and location settings
+请等待本局清单并选择物品	Wait for list and select an item
+未就绪或队列忙，请稍候	Not ready or busy
+生成后可能写入存档，确认继续？	May persist in save. Proceed?
+快速生成	Quick spawn
+战役或物品清单已变化，请重选	Campaign or list changed. Select again.
+请求未提交，请检查当前角色和队列。	Not sent. Check actor and queue.
+设置未写入磁盘。	Could not save.
+持续修改方案	Effect presets
+方案一	Preset 1
+方案二	Preset 2
+方案三	Preset 3
+将替换当前持续开关，不含巡航、单次修改或物品。	Replaces continuous effects except boost. Excludes items and one-time actions.
+保存当前开关	Save effects
+请连接单人战役。	Link campaign.
+应用所选方案	Apply preset
+请等待单人战役连接或上一条操作完成。	Wait for link or previous action.
+游戏热键互换    /    保留紧急停止 Ctrl + Shift + F11	Swap keys / Ctrl+Shift+F11 stays fixed
+交换	Swap
+停止键固定。	Stop key fixed.
+还原热键	Reset keys
+悬浮助手外观	HUD style
+青绿	Teal
+琥珀	Amber
+浅蓝	Blue
+正文 10 号	Body 10
+正文 9 号	Body 9
+正文 11 号	Body 11
+隐藏随身物资	Hide gear
+保存外观	Save style
+Ctrl + Alt + M 可调整位置和透明度。较大字号可能省略长提示。	Ctrl+Alt+M moves HUD and adjusts opacity. Large type can truncate tips.
+船员状态	Crew status
+人   ·   优先显示 8 人	crew · Top 8 shown
+有状态	Affected
+扳手	Wrench
+原版配方 · 只补一批直接材料 · 双击材料名称可搜索	Stock recipes · One direct batch only · Double-click material to search
+查存放位置	Locate
+查看攻略	Guide
+刷新库存	Refresh
+生成缺少的材料	Fill missing
+全套探险装备	Dive package
+方案	Plan
+没有直接制造配方。	No direct recipe.
+成品 ×	Output ×
+请人工核对	Verify
+标签、耐久或数量限制	Tag, condition or count limit
+有余量	Spare
+库存未连接	No live stock
+缩进为下级首个配方的单批参考。库存含主艇设备及离艇船员，未核对加工台可达性和技能。	Indented values show one batch of the first subrecipe. Stock includes equipment and away crew. Check reach and skills.
+当前不能自动补料，需有效战役及明确的材料要求。	Needs live campaign and exact ingredients.
+直接材料已齐。	Direct materials ready.
+直接材料缺	Direct shortage
+件。	items.
+需要新鲜的单人战役数据、空闲队列和 1 至 20 件物品。	Requires fresh data, free queue and 1–20 items.
+等待本局物品清单加载，或有物品不受支持。请检查后重试。	List loading or unsupported item. Verify and retry.
+按物品库当前品质、耐久和投放位置生成以下物品？	Spawn with current quality, condition and placement?
+确认补给	Confirm stock
+战役或队列已变化，请重试。	Campaign or queue changed. Retry.
+库存已变化，请重新核对材料。	Stock changed. Verify materials.
+物品未提交，检查清单、角色与数量后重试。	Not sent. Check list, actor and quantity.
+加入清单	Add
+追踪所选	Track
+套装 1    /    切换	Kit 1 / Change
+套装	Kit
+/    切换	/ Change
+点击载入读取此槽位，保存将写入当前清单	Load reads this slot. Save writes current list.
+请先加入物品	Add items first
+已保存到套装	Saved kit
+载入	Load
+目标  /  可用  /  缺少       ·       补给清单	Target / Stock / Need · Supply list
+来源不符	Wrong source
+目标数量	Target qty
+移除	Remove
+追踪清单	Track kit
+最近提交	Last request
+本次还没有提交记录	No requests yet
+查百科	Guide lookup
+左侧按 Ctrl 或 Shift 多选，数字为每种加入数量。按本局可用库存补差额，包含主艇设备和船员携带的物品。每批最多 20 件。	Ctrl or Shift selects multiple rows. Set quantity per item. Shortage counts gear aboard and on crew. Max 20 per batch.
+可以离线编辑清单。进战役后再生成。	Edit offline. Spawn in campaign.
+整套生成	Spawn kit
+一键补齐缺口	Fill gaps
+按名称、标识符、模组名搜索。	Search name, ID or mod.
+没有匹配的物品，请更换关键词。	No match. Change keywords.
+同一标识符有多个来源，请只选其中一个	Multiple sources per ID. Select one.
+检查选择、物品来源或总数（最多 20 件）	Check sources and total (max 20).
+清单合计	Total
+当前槽位没有套装	Empty slot
+套装数据异常，未替换清单	Invalid kit. List unchanged.
+已载入套装	Loaded kit
+[来源不符]	[Source mismatch]
+需要新鲜战役数据、匹配来源的清单和空闲队列	Need live data, matching sources and free queue.
+当前库存已满足清单	Stock sufficient
+可能写入存档，确认生成？	May persist. Spawn?
+物资确认	Confirm kit
+库存、角色或清单已变，请重新确认	Stock, actor or list changed. Review again.
+已提交	Sent
+请在当前战役选择 1 至 8 种物品	Select 1–8 live items
+标识符过长，请减少追踪种类	IDs too long. Track fewer items.
+正在追踪	Tracking now
+种物品	types
+低氧返艇	Low O2. Return
+探索	Explore
+抢险	Damage control
+战斗	Battle
+炮位	Gun station
+停靠	Docked
+查看返艇方向	Check return bearing
+距艇心	Boat center
+角色缺氧，先检查供氧并撤离	Low O2. Check air and retreat.
+检查气瓶余量和返程路线	Check tank and route back
+敌对目标	Hostiles
+Ctrl+Alt+F 查配方和物资位置	Ctrl+Alt+F for recipes and locations
+核对补给、燃料和船员，确认后离站	Check fuel, gear and crew before leaving
+km/h    氧	km/h    O2
+故障	Faults
+缺货	Shortfall
+同步中	Syncing
+面板未启用热键	Hotkeys disabled
+追踪	Track
+处	spots
+物品收藏.txt	favorites.txt
+出舱勘探	Expedition
+医疗补给	Medicine kit
+抢修破口	Hull repair
+逻辑接线	Logic
+加工原料	Materials
+电磁炮补给	Coilgun ammo
+近身防卫	Defense
+深海出舱	Deep dive
+画面标记开关   Ctrl+Alt+T	Markers   Ctrl+Alt+T
+副舰长   Ctrl+Alt+V	Co-pilot   Ctrl+Alt+V
+调整悬浮窗   Ctrl+Alt+M	Edit HUD   Ctrl+Alt+M
+物品库   Ctrl+Alt+I	Items   Ctrl+Alt+I
+悬浮助手   Ctrl+Alt+H	HUD   Ctrl+Alt+H
+目标百科   Ctrl+Alt+J	Inspect   Ctrl+Alt+J
+快捷键冲突	Key conflict
+部分组合键不可用，请用面板底部按钮。	Some keys busy. Use panel buttons.
+离线预览  ·  通过助手启动并进入单人战役后可生成	Offline · Launch here and enter a campaign to spawn
+潜航助手   /   物品库     Ctrl + Alt + I	EuropaMate / Items   Ctrl+Alt+I
+潜水与穿戴	Dive gear
+炮弹与弹药	Ammo
+接线与模块	Circuits
+资源材料	Resources
+工具与能源	Tools & power
+输入中文名、标识符或模组名   ·   空格分词	Name, ID or mod · Space separates terms
+收藏	Star
+品质	Quality
+耐久 %	Condition %
+放置	Place
+良好	Good
+优秀	Excellent
+杰作	Masterwork
+优先背包	Bag first
+角色脚下	At feet
+生成所选物品	Spawn items
+补给套装	Kits
+生成一套	Spawn kit
+取消排队	Cancel queue
+套装沿用品质、耐久和放置设置。无品质的物品忽略品质。^背包放不下的会落在脚下。生成会随战役保存，建议先备份。	Kits use current settings. Quality may not apply.^Overflow drops at feet. Back up first. Items persist.
+本局	Live
+原版预览	Stock preview
+未选中物品	No selection
+取消收藏	Unstar
+试试缩短关键词，或切回全部分类。	Shorten filter or select all.
+·  支持品质	· Variable quality
+·  固定品质	· Fixed quality
+缺少	Missing
+本批标识符过长，请分批生成	IDs too long. Split batch.
+正在取消剩余请求…	Cancelling remaining requests…
+暂停中	Paused now
+请切回游戏，点「回到游戏」继续	Return to game and resume
+正在生成	Spawning
+已生成	Spawned
+件    ·    背包	items · Bag
+·    脚下	· Dropped
+面板连接中断	Disconnected
+游戏场景变化	Scene changed
+角色或生成器变化	Actor or spawner changed
+已全部关闭	Stopped all
+，已确认	, confirmed
+。重试前请清点	. Count before retry
+请求过期、清单或角色已变化，请重选	Expired or changed. Select again.
+生成中断，确认	Interrupted. Confirmed
+，未确认	, unconfirmed
+件。请先清点	items. Count first.
+已连接单人战役    ·    每批最多 20 件	Linked · 20 items per batch
+本局无可识别的可携带物品	No portable items identified
+物品清单读取失败	Item scan failed
+正在读取本局物品清单…	Loading live items…
+正在等待可控制的角色	Waiting for actor
+未读取到可生成的物品	No spawnable items
+·  容量限制，未列出	· Omitted by limit
+关闭悬浮   Ctrl+Alt+H	Hide HUD   Ctrl+Alt+H
+等待目标	Awaiting target
+Ctrl+Alt   ·   J 查百科    H 隐藏    M 调整	Ctrl+Alt · J Guide   H Hide   M Move
+先装氧气罐，穿好后查看剩余氧气和耐压深度。另带备用罐，再开气闸。	Insert O2. Check tank and depth rating. Bring spare air before cycling lock.
+放进潜水服或面罩的气瓶槽。空罐放回通电的制氧机补充。	Fits suit or mask. Refill in powered oxygen generator.
+装进焊接工具。不要装在呼吸装备里。	For welders only. Keep out of breathing gear.
+装焊接燃料，瞄准破口持续使用，沿裂缝移动。检查相邻舱段是否还在进水。	Load fuel. Hold on crack and sweep. Check adjacent rooms.
+需要氧气罐。切开外壳前穿潜水服，确认另一侧有无水压和队友。	Uses oxygen. Suit up and check pressure and allies beyond the cut.
+装电池后朝目标方向推进。返程留电，记住气闸在艇的哪一侧。	Insert battery. Save charge for return and note airlock side.
+靠近损坏的水泵或引擎，选择维修。电气设备通常用螺丝刀。	Repair pumps or engines nearby. Use a screwdriver for electrical gear.
+用于电器维修和接线。先检查设备供电，接线前记下原端口。	Electrical repairs and wiring. Check power and record pins.
+用螺丝刀打开接线面板，拿电线连接输出和输入。先核对信号端口与电源端口。	Open wiring with screwdriver. Join compatible pins. Keep power and signals distinct.
+先检查燃料棒和自动控制，再看输出是否跟上负载。温度过高时不要盲目加棒。	Check fuel, automatic control and load. Avoid adding rods while hot.
+先用自动驾驶保持位置，观察声呐和地形。靠站时对齐对接口再缓慢接近。	Hold position. Check sonar and terrain. Align ports before closing slowly.
+先看电源、损坏和流向。排水仍追不上时查船壳破口，压载舱正常会有水。	Check power, wear and flow. Look for leaks. Wet ballast is normal.
+搬到对应炮塔的装弹器。炮不响时再查超级电容、装弹器和潜望镜。	Carry to matching loader. Check capacitor, loader and scope.
+核对武器口径和弹药槽。把兼容弹药放进武器，留一组备用。	Match ammo and slot. Load and keep a spare.
+装进兼容的便携设备，没电后取出放进通电的充电器。	Insert into compatible gear. Recharge in powered charger.
+按 H 打开健康面板，选流血部位使用。止血后再检查失血程度。	Open health with H. Treat bleeding limb and check blood loss.
+用于补充血容量。先控制出血，再按健康面板检查失血状态。	Replaces blood volume. Control bleeding first and check health.
+先打开角色健康面板，查看伤情与物品说明，再选择对应部位。	Read condition and item notes. Select affected limb.
+在加工台查看配方，也可在百科查材料来源和拆解产物。	Check fabricator recipe and guide for sources and salvage.
+可按 Ctrl+Alt+J 查询相关条目。模组物品可能没有本地攻略。	Ctrl+Alt+J for reference. Mods may lack entries.
+赚钱	Money
+为潜艇获取物资	Acquire supplies
+在哨站找带对话标记的人接任务。离站前检查燃料棒、焊接燃料和弹药。	Talk to marked clients. Check fuel rods, welding fuel and ammo before departure.
+在目标附近悬停，带切割器和备用氧气，留人守艇。取回任务指定物品后核对进度。	Hold near target. Bring cutter and spare air. Leave a guard. Verify recovery.
+货	Cargo
+查任务要求和目的地，保护货箱，避免拆解或消耗任务物资。	Verify destination. Protect cargo from use and recycling.
+采矿	Mine
+矿石	Ore
+带切割器、备用氧气和收纳箱。确认矿种和所需数量，返艇后核对任务进度。	Pack cutter, spare air and storage. Check ore type and count, then verify on return.
+检查装弹器和超级电容，安排炮手，尽量让目标保持在炮塔射界内。	Check loaders and capacitors. Assign gunners and maintain firing arcs.
+悬停背包物品或靠近可交互目标查看用法。出舱前检查气瓶、耐压与返程路线。	Hover over inventory or a nearby target. Check air, depth rating and route before leaving.
+先与目标拉开距离，关门隔离。查看百科了解常见威胁，避免误伤队友。	Keep distance and close doors. See tactics. Avoid friendly fire.
+先看人物状态和阵营。需要救援时移到安全的有氧舱，再检查伤情。	Check health and faction. Move casualties to safe air before examination.
+未读取到任务或引导目标	No mission or guidance target
+任务  ·	Mission ·
+已暂停  ·  显示暂停前的目标。点「回到游戏」继续	Paused · Showing last target. Resume in game.
+目标已死亡。先检查附近其他生物，再决定是否靠近。	Dead target. Check other contacts before approaching.
+随身有余量  ·  氧气罐	Usable gear · O2 tanks
+状态	Status
+未检测到常规氧气罐，出舱前请检查。	No standard tank seen. Check before departure.
+读档或角色切换中，等待游戏画面和物品栏出现后再生成	Loading or switching. Wait for inventory before spawning.
+离线预览  ·  等待单人战役连接	Offline · Waiting for solo campaign
+标签设置保存失败	Marker preferences not saved
+透视标签	Markers
+当前：	Current
+·    点击切换	· Click to cycle
+极简和标准会合并邻近的同名物资。指向标签或目标点，在底部看详情。	Minimal and normal merge nearby matching items. Hover marker or point for details.
+每页最多显示（4 至 24）	Per page (4–24)
+显示距离（米，0 为不限）	Range m (0 unlimited)
+标签字号（80% 至 135%）	Font (80–135%)
+标记层不透明度（35% 至 100%）	Opacity (35–100%)
+距离限制作用于所有目标。追踪优先显示，超过每页上限时可翻页。^^透明度同时影响快捷菜单，状态栏和地图在「画面与性能」单独设置。	Range affects all targets. Tracked first. Page through overflow.^^Opacity also affects menu. Adjust status and map under Display.
+游戏内菜单   Ctrl+Alt+	Menu Ctrl+Alt+
+搜索   Ctrl+Alt+	Find Ctrl+Alt+
+翻页   Ctrl+Alt+	Page Ctrl+Alt+
+热键未启用	Keys off
+游戏在前台时检测快捷键，以上为默认按键。	Default keys checked with game focused.
+等待本次操作反馈	Waiting for receipt
+友	Ally
+请求过期或已取消，未执行	Expired or cancelled. Not applied.
+已切换角色，忽略上一角色的回执	Actor switched. Old receipt ignored.
+修复船体	Hull fixed
+段	sections
+修复设备	Devices fixed
+伤病减少	Afflictions reduced
+排空	Drained
+舱	rooms
+角色保护标记	Actor protection
+主艇保护标记	Hull protection
+保护标记	Protection
+补满弹药箱	Ammo refilled
+升级已排队，等待游戏结算	Upgrade queued. Await settlement.
+请在艇内离港后重试	Retry aboard after undocking
+当前不可升级	Upgrade unavailable
+请检查推进方向和航速	Check direction and speed
+本次操作未完成	Not completed
+没有有效角色或已达到上限	No actor or at cap
+已应用方案	Preset applied
+游戏已响应  ·	Game replied ·
+已收到游戏响应	Response received
+搜索前游戏已暂停，保留原状态	Previously paused. State kept.
+游戏已暂停，请在游戏内选择继续	Paused. Resume in game.
+切回失败，请手动切回游戏或再次点返回	Focus failed. Switch manually or retry.
+请松开按键后再返回游戏	Release keys before returning.
+正在读取物品，请稍后再试	Loading items. Retry shortly.
+没有可追踪的收藏或常用品	No trackable favorites
+物品清单已变化，请重新打开	List changed. Reopen.
+跳过链接文件	Skipped linked file
+存档超过 256 MB	Save exceeds 256 MB
+存档头不正确	Invalid header
+存档不完整	Incomplete save
+存档不完整或版本不匹配	Incomplete or incompatible save
+备份写入校验失败	Backup verification failed
+备份路径不能为链接	Linked backup path rejected
+已达 200 份，请整理备份目录	200 copies reached. Review backups.
+未找到本地单人存档目录	Local save folder missing
+检查通过	Verified
+个存档，新增	saves, added
+份	copies
+请完全退出游戏后再恢复。	Exit game before restoring.
+未找到该备份，请刷新列表。	Backup missing. Refresh.
+备份校验失败，原档未改动。	Verification failed. Save unchanged.
+存档目录不存在。	Save folder missing.
+恢复前	Before restore
+游戏已启动或存档有变化，已停止恢复。	Game running or save changed. Restore stopped.
+恢复后校验失败，请检查恢复前备份。	Verification failed. Check pre-restore copy.
+先核对阵营和敌对标记，友方宠物不要开火。查看饲养需求，远离危险舱室。	Check faction. Spare friendly pets. Check food and avoid danger.
+无甲泥偶迅猛龙	Unarmored Mudraptor
+不要按有甲变体绕射。维持距离，优先处理进入舱室的威胁。	No armor flank needed. Keep distance and deal with boarders first.
+泥偶迅猛龙	Mudraptor
+丘脑感染	Husk infection
+保持距离，避免近身撕咬。受伤后检查感染症状，优先撤回气闸隔离处理。	Avoid bites. Check symptoms and return to the lock for isolation.
+丘脑	Husk
+避开正面硬甲，让炮手从侧后方集火。入舱后关门分隔，撤出近战范围。	Avoid frontal armor. Flank and focus fire. Isolate boarders and back off.
+爬行者	Crawler
+防成群绕到炮塔盲区。先清理贴壳个体，封住进水舱，确认安全再出舱。	Watch blind spots and swarms. Clear hull, seal flooded rooms and check before diving.
+摩螺克	Moloch
+不要持续射击硬壳。改变艇位，让炮塔从下方命中柔软组织，留出转向空间。	Avoid shell. Reposition to fire from below. Leave turning room.
+锤头煞	Hammerhead
+预留避让距离，撞击前横移。集火冲锋路径，撞击后检查外壳与进水。	Leave room to dodge sideways. Focus along charge path and check hull after impact.
+锤头	Hammer
+棘虫	Spineling
+利用射程先清掉远处射刺的个体。不要站在无掩护的舱外，受伤后检查出血。	Engage ranged attackers first. Use cover and check bleeding.
+骨尾煞	Bonethresher
+虎尾煞	Tiger Thresher
+别下水追逐。让目标经过炮塔交叉射界，防止高速绕到艇尾或盲区。	Do not pursue on foot. Use crossing arcs and protect stern.
+捕钩兽	Latcher
+留意拖拽和深度变化。集中火力打断拖拽，设法脱离深渊，安排专人堵漏。	Watch dragging and depth. Focus fire to break free. Leave abyss and assign repairs.
+末日蠕虫	Endworm
+卡律布狄斯	Charybdis
+优先撤离深渊，避免直线硬碰。重炮抓住接近窗口，留人处理连续破口。	Exit abyss. Avoid head-on attacks. Fire heavy weapons on approach and reserve repair crew.
+机械单位	Machine
+先判断阵营，观察周围其他机械单位。敌对时利用掩体，避免在狭窄入口交战。	Check faction and nearby machines. Use cover and avoid narrow entrances.
+近身威胁	Close threat
+拉开距离，关门隔开近身目标。受伤后退回有氧舱，检查出血。	Back away behind doors. Return to air and check bleeding.
+大型目标	Large contact
+先确认撤退路线，保持舱内抢修人手，避免在开放水域单独交战。	Plan retreat. Keep repair crew aboard. Avoid solo open-water combat.
+深渊	Abyss
+遗迹守卫	Fractal Guardian
+利用遗迹通道转角做掩护，确认退路和氧气余量。远距离处理，别孤身深入。	Use ruin corners for cover. Watch exit and air. Fight at range with support.
+独目哨兵	Watcher
+留意周围其他生物。先确保炮塔覆盖和撤离路线，避免盲目追击。	Watch for other creatures. Check gun coverage and escape route. Avoid pursuit.
+暂缺该物种的专属战术。先确认是否有敌意，留在掩体后观察，别误伤友方。	No specific tactics. Check hostility from cover and spare allies.
+撤人并隔离起火舱。带灭火器靠近，灭火后检查过热设备和供电。	Evacuate and isolate. Approach with extinguisher. Check hot devices and power afterward.
+先撤到有氧舱或戴好接有氧气罐的面罩。检查制氧机供电、通风口和积水。	Move to air or wear a mask with oxygen. Check generator, vents and water.
+穿好带氧气的潜水服，用装有焊接燃料的焊接工具沿裂缝修补。确认相邻舱室也已止水。	Suit up with air. Load welding fuel and sweep cracks. Check neighboring rooms.
+先看外壳和相邻舱门有无漏水。止水后检查水泵供电、损坏和流向。	Check hull and doors for leaks, then pump power, condition and flow.
+确认温度安全，检查燃料棒、自动控制和负载。用维修交互检查所需工具，留意失电。	Check temperature, rods, auto control and load. Verify repair tool. Expect power loss.
+带扳手靠近，选择维修或派机械师。修好后核对电力与控制信号。	Repair with wrench or assign mechanic. Check power and controls afterward.
+安排电工携带螺丝刀维修，检查上游过载与供电，避免盲目重新接线。	Use electrician and screwdriver. Check supply and overload before rewiring.
+先备好呼吸装备，维修制氧设备，再检查供电和各舱通风口。	Prepare breathing gear. Repair oxygen system. Check power and vents.
+按设备交互面板提示带上对应工具，选择维修或派人处理。修复后复查电力、输入信号与耗材。	Check tool prompt. Repair or assign help. Recheck power, input and supplies.
+反应堆燃料棒	Reactor rod
+燃料棒	Fuel rod
+留一根备用，别把所有棒同时塞入反应堆。	Keep a spare. Never insert all rods together.
+焊接工具要配燃料罐，空罐不算储备。	Pack welding fuel. Empty tanks are not reserves.
+呼吸气罐	Oxygen supply
+用通电的制氧机给空罐补气。出舱时另带备用。	Refill in powered oxygen generator. Carry spares.
+指定修理人员并装入焊接燃料。	Assign repair crew and load welding fuel.
+电池	Battery
+空电池放入充电器，出发前给推进器和手电装好。	Charge cells and equip scooter and flashlight.
+止血用品	Bleeding control
+绷带	Bandage
+医疗柜与出舱小队都应留有止血用品。	Keep dressings in med bay and on divers.
+按船员人数准备，检查耐压和氧气。	Match crew count. Check rating and air.
+安排机械师携带，方便抢修水泵和引擎。	Equip mechanic for pump and engine repairs.
+螺丝刀	Screwdriver
+安排电工携带，方便维修接线盒。	Equip electrician for junction repairs.
+可用 /	Available /
+件    平均	items   mean
+备	Stock
+主艇可用	Usable aboard
+件    船员随身	items   Carried
+件~^建议至少	items~^Suggested minimum
+还差	Short by
+达到建议值	Target reached
+有余量即计一件，包含设备内耗材和离艇船员随身物品。仅匹配常见原版标识符。	Counts partly used items, installed gear and crew away. Common vanilla IDs only.
+轨道炮弹	Railgun shell
+连射炮弹药箱	Chaingun box
+破片弹箱	Flak box
+脉冲激光燃料盒	Pulse laser box
+电磁炮弹药箱	Coilgun box
+空	Empty
+装	Loaded
+当前检测到有余量的装载物	Loaded ammo with charge
+搬运对应弹药到装弹器，再检查超级电容和炮塔供电。	Bring matching ammo. Check capacitor and turret power.
+装载数量不等于可发射次数。再检查炮塔供电和电容。	Counts are not shot counts. Check power and capacitor.
+同类物资位置（含已装填）	Locations including loaded
+标识符	ID
+开口	Gap
+设备耐久低于 80% 列入检查，不代表已停机。积水和低氧不统计湿舱。	Below 80% condition triggers inspection. Wet rooms excluded for water and oxygen.
+距艇心约	From center about
+米	m
+距角色约	From you about
+游戏标记为敌对	Flagged hostile
+敌意未确认	Hostility unknown
+扫描范围为主艇中心约 120 米或你周围约 60 米，另含艇内与指向目标。距离为直线估计，可能隔墙。	Approx. 120 m from center or 60 m from you, plus onboard and pointed targets. Direct distance through walls.
+先处理险情	Handle dangers first
+航行中补给不足	Supplies low underway
+先到物资盘点查船员和容器。把冗余耗材集中到岗位附近，在下一站补足。不要为了补给盲目离艇。	Check crew and containers. Stage spares near stations and restock next port. Avoid unnecessary dives.
+航行中建议检查	Check underway
+，先查随身与柜内余量。	. Check packs and lockers.
+在哨站接任务	Take jobs
+如果停在哨站，找带对话标记的委托人。优先接同方向货运，在地图核对目的地。若正在对接其他艇，先确认对接口情况。	At outposts speak to marked clients. Prefer cargo along one route. Verify destination. Check ports if docked to another boat.
+停靠中。找带对话标记的委托人，优先接同方向货运。	Docked. Find marked clients. Prefer same-route cargo.
+离站前补给	Restock
+在「物资盘点」查存放位置。先补燃料、氧气和堵漏工具，再检查武器对应的装弹器。	Check Inventory for locations. Prioritize fuel, oxygen and welders. Match guns and loaders.
+建议补给	Restock suggested
+项，优先检查	items. Check first
+检查船员并离站	Check crew and leave
+确认全员回艇、气闸关闭、反应堆正常，安排驾驶、修理和炮手。到导航终端打开地图，核对航线和任务后离站。	Count crew. Close lock. Check reactor. Assign helm, repair and guns. Verify route and jobs at helm.
+离站	Depart
+确认人员到齐和供电正常，到导航终端核对航线。	Count crew. Verify power and route at helm.
+航行与接近目标	Approach
+在导航终端确认目的地，前方不明时减速或保持位置。查看声呐与艇体下方，接近目标前检查炮塔和潜水装备。	Confirm destination. Slow down or hold when uncertain. Check sonar, floor, guns and suits.
+观察声呐和航线，接近目标前先减速，避免撞底。	Watch sonar. Slow before approach to avoid bottom impact.
+悬停	Hold
+查看任务说明和地图目标，准备对应装备，核对返航路线。	Read mission and map. Equip and plan return.
+获取物资	Get supplies
+先核对	Check first
+。在航行中心的物资盘点查容器和船员，缺少时去哨站补给。	. Use Voyage inventory to search. Restock at port.
+当前目标	Target
+昏迷。	unconscious.
+已对接	Docked now
+未对接	Undocked
+名船员   ·   建议补给	crew · Restock
+项   ·   待检查	items · Check
+项   ·   生物	items · Creatures
+【可用于制造】	[Used to craft]
+只列直接指定该材料的配方。	Direct ingredients only.
+参照船坞实际效果。	Check dockyard values.
+~【船坞资料】~基础最高等级	~[Dockyard]~Base cap
+见船坞	See dockyard
+起始基价	Base price
+等级上限	Level cap
+~等级	~Level
+全部	All
+~价格、材料替代及实际可升等级以当前船坞为准。资料取自本机 UpgradeModules.xml。	~Confirm prices, alternatives and caps at dockyard. Source: local UpgradeModules.xml.
+船坞升级	Dockyard
+百科首页	Guide home
+← 返回	← Back
+红色警报	Emergency
+潜渊症百科    /    单人战役	EuropaMate / Solo guide
+条资料    ·	entries  ·
+种物品    ·	items  ·
+艘主艇	boats
+从主题进入，或在上方输入名称。正文下方可点击关联条目，Alt + ← 返回上一页。	Choose a topic or search above. Follow related entries below. Alt+Left returns.
+开局路线,操作速查,儒艮级入门	First steps,Controls,Dugong basics
+驾驶声呐,原版潜艇,换船指南	Piloting,Stock boats,Switching boats
+船坞升级,选艇升级,换艇笔记	Dockyard,Boat upgrades,Boat notes
+物品说明,物品与配方,制造回收	Item details,Item recipes,Recycling
+武器选择,作战策略,工具装备	Weapons,Combat,Gear
+怪物应对,生物资料,外勤路线	Creature tactics,Creature data,Field trips
+医疗分诊,医疗常识,红色警报	Triage,Medicine,Emergency
+职业路线,职业天赋树,经营赚钱	Careers,Job talents,Economy
+接线实训,电力维修,任务探索	Wiring practice,Power repair,Missions
+加速升级,练习与助手,我的收藏	Upgrades,Practice,Favorites
+01   第一次出航	01   First voyage
+02   驾驶与潜艇	02   Piloting
+03   船坞与改装	03   Upgrades
+04   物品与制作	04   Crafting
+05   武器与战斗	05   Combat
+06   生物与探索	06   Exploring
+07   医疗与险情	07   Emergencies
+08   船员与经营	08   Crew & funds
+09   电路与任务	09   Circuits
+10   助手与成就	10   Assistant

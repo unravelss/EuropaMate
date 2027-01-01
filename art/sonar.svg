@@ -1,0 +1,26 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="title">
+<title id="title">EuropaMate — a single-player companion for Barotrauma</title>
+<defs>
+ <linearGradient id="sea" x2="1" y2=".4"><stop stop-color="#10151f"/><stop offset="1" stop-color="#193450"/></linearGradient>
+ <linearGradient id="hull" x2="0" y2="1"><stop stop-color="#5f839e"/><stop offset=".48" stop-color="#355571"/><stop offset=".5" stop-color="#182839"/><stop offset="1" stop-color="#0a1522"/></linearGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#a6cfee" opacity=".08"/></pattern>
+ <linearGradient id="beam"><stop stop-color="#ffda87" stop-opacity=".5"/><stop offset="1" stop-color="#ffda87" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1200" height="340" rx="16" fill="url(#sea)"/><path d="M495 0H1200V340H495Z" fill="url(#grid)"/>
+<g fill="none" stroke="#72adcf" opacity=".32">
+<circle cx="888" cy="178" r="108"/><circle cx="888" cy="178" r="155"/><circle cx="888" cy="178" r="202"/><circle cx="888" cy="178" r="250"/>
+<path d="M888 0V340M610 178H1180M888 178L1098 42" stroke-dasharray="4 7"/></g>
+<path fill="#0c1726" opacity=".8" d="M520 340L692 278 740 303 821 279 948 308 1052 282 1122 237 1200 226V340"/>
+<path fill="#09121e" d="M620 340L748 312 800 321 883 313 956 326 1094 290 1148 295 1200 258V340"/>
+<path d="M1030 178L1200 125V240Z" fill="url(#beam)"/>
+<g stroke-linejoin="round" stroke="#8aadca" stroke-width="2">
+<path d="M837 151L850 123H917L932 151Z" fill="#213b50"/><path d="M867 123V104H880M892 123V93" fill="none"/>
+<path d="M729 166L697 133H716L760 157 820 143H971Q1034 143 1034 179Q1034 214 964 214H814L747 195 708 221H694L727 187Z" fill="url(#hull)"/>
+<path d="M775 187H1001M789 160H976M838 143V210M934 144V212" opacity=".45"/>
+</g>
+<g fill="#ffbd52"><rect x="857" y="131" width="48" height="5"/><circle cx="892" cy="93" r="3"/><circle cx="1031" cy="178" r="5"/><circle cx="965" cy="170" r="4"/><circle cx="983" cy="170" r="4"/><circle cx="1001" cy="170" r="4"/><circle cx="1086" cy="50" r="4"/></g>
+<g fill="none" stroke="#98c7ee" opacity=".42"><path d="M705 170H605M697 180H647M691 190H629"/><circle cx="639" cy="150" r="4"/><circle cx="667" cy="161" r="3"/></g>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="61" y="78" font-size="16" fill="#ffbc54" letter-spacing="4" font-weight="bold">BAROTRAUMA  /  SOLO CAMPAIGN</text>
+<text x="54" y="173" fill="#f5f8fe" font-size="88" font-weight="bold" letter-spacing="-4">Europa<tspan fill="#ffbc54">Mate</tspan></text>
+<text x="61" y="227" font-size="26" fill="#dce8f4">A second pair of eyes under the ice.</text>
+<text x="62" y="289" font-family="Consolas,monospace" fill="#98b7cf" font-size="15" letter-spacing="2">13.0   /   WINDOWS   /   PREVIEW</text></g></svg>
