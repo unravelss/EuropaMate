@@ -35,7 +35,7 @@ partial class Dive{
  void BuildQuick10(){
   if(depot==null)BuildDepot();
   if(!scanned10)Scan10();
-  quick10=new Form{Text="潜航助手 13.0  /  快速搜索",TopMost=true,StartPosition=FormStartPosition.Manual,AutoScaleMode=AutoScaleMode.None,BackColor=Ink,ClientSize=new Size(724,444),ShowInTaskbar=false,KeyPreview=true,FormBorderStyle=FormBorderStyle.FixedToolWindow,Font=Font};
+  quick10=new Form{Text="潜航助手 13.1  /  快速搜索",TopMost=true,StartPosition=FormStartPosition.Manual,AutoScaleMode=AutoScaleMode.None,BackColor=Ink,ClientSize=new Size(724,444),ShowInTaskbar=false,KeyPreview=true,FormBorderStyle=FormBorderStyle.FixedToolWindow,Font=Font};
   Txt(quick10,"快速搜索",14,6,141,39,Mint,14,true);
   Txt(quick10,"输入名称、标识符或模组名    ·    Enter 追踪    Esc 返回",160,6,488,39,Gray,9);
   q10=Add80(quick10,new TextBox(),15,52,628,31);

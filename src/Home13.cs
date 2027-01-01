@@ -17,12 +17,12 @@ partial class Dive{
  void BuildHome13(){
   var page=simple13=new Panel{Bounds=new Rectangle(0,0,902,660),BackColor=Ink,Visible=false};Controls.Add(page);
   var rail=new Panel{Bounds=new Rectangle(0,0,182,660),BackColor=Color.FromArgb(18,19,23)};page.Controls.Add(rail);rail.Paint+=PaintSub11;
-  Txt(rail,"EuropaMate",13,8,122,35,Color.White,13,true);Txt(rail,"13.0",133,10,46,30,Mint,10,true);
+  Txt(rail,"EuropaMate",13,8,122,35,Color.White,13,true);Txt(rail,"13.1",137,10,42,30,Mint,10,true);
   Txt(rail,en?"Solo campaign":"单人战役",20,132,136,28,Muted,9);
   for(int i=0;i<4;i++){int j=i;var b=nav13[i]=(MarineButton)Action11(rail,tabs13[i],10,169+52*i,162,()=>Home13(j));b.Height=40;b.side=true;b.glyph=new[]{0,3,1,7}[i];b.Font=new Font(Font.FontFamily,11,FontStyle.Bold);}
   var more=(MarineButton)Action11(rail,en?"Expert":"高级面板",10,405,162,()=>Page(0));more.side=true;more.glyph=8;
   Action11(rail,en?"Settings":"设置与热键",14,459,154,Desk10);
-  launch13=Action11(rail,en?"Launch game":"启动单机游戏",14,568,154,Launch,true);launch13.Height=43;launch13.Font=new Font(Font.FontFamily,11,FontStyle.Bold);
+  Action11(rail,"船员成长",14,509,154,Open131);launch13=Action11(rail,en?"Launch game":"启动单机游戏",14,568,154,Launch,true);launch13.Height=43;launch13.Font=new Font(Font.FontFamily,11,FontStyle.Bold);
   Action11(rail,en?"Hide":"收起",14,617,154,Hide);
   title13=Txt(page,"常用功能",207,13,149,43,Color.White,17,true);
   connected13=Txt(page,"",362,14,186,41,Gray,9);connected13.AutoEllipsis=true;

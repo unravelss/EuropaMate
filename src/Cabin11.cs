@@ -90,7 +90,7 @@ partial class Dive{
  }
  void Build11(){
   if(depot==null||depot.IsDisposed)BuildDepot();lastBits11=-2;
-  hub11=new Form{Icon=Icon,Text="潜航助手 13.0    /    舰桥工作台",ClientSize=new Size(962,642),BackColor=Ink,Font=new Font("Microsoft YaHei UI",10),AutoScaleMode=AutoScaleMode.None,StartPosition=FormStartPosition.CenterScreen,FormBorderStyle=FormBorderStyle.FixedSingle,MaximizeBox=false};
+  hub11=new Form{Icon=Icon,Text="潜航助手 13.1    /    舰桥工作台",ClientSize=new Size(962,642),BackColor=Ink,Font=new Font("Microsoft YaHei UI",10),AutoScaleMode=AutoScaleMode.None,StartPosition=FormStartPosition.CenterScreen,FormBorderStyle=FormBorderStyle.FixedSingle,MaximizeBox=false};
   hub11.FormClosing+=(o,e)=>{if(e.CloseReason==CloseReason.UserClosing){e.Cancel=true;hub11.Hide();}};
   Txt(hub11,"舰桥工作台",22,9,195,46,Color.White,18,true);
   liveLabel11=Txt(hub11,"离线预览",226,11,700,40,Mint);

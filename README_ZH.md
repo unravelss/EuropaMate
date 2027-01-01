@@ -1,17 +1,23 @@
-<p align="center"><a href="README.md">English</a>　/　<strong>简体中文</strong>　 · 　<a href="docs/Setup.md">安装帮助</a>　 · 　<a href="https://github.com/unravelss/EuropaMate/issues">反馈问题</a></p>
+﻿<p align="center"><a href="README.md">English</a>　/　<strong>简体中文</strong>　 · 　<a href="docs/Setup.md">安装帮助</a>　 · 　<a href="https://github.com/unravelss/EuropaMate/issues">反馈问题</a></p>
 
 ![EuropaMate · Barotrauma](art/sonar.svg)
 
 <p align="center"><strong>《潜渊症》单人战役助手，帮你调度船员、排查电路、读懂险情。</strong></p>
 
 <p align="center">
-  <a href="https://github.com/unravelss/EuropaMate/releases/download/v13.0.0-beta.1/EuropaMate-13.0.0-beta.1-win-x64.zip"><img src="art/download-zh.svg" width="286" alt="下载 Windows 便携版"></a>
+  <a href="https://github.com/unravelss/EuropaMate/releases/download/v13.1.0/EuropaMate-13.1.0-win-x64.zip"><img src="art/download-zh.svg" width="286" alt="下载 Windows 便携版"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/unravelss/EuropaMate/releases/download/v13.0.0-beta.1/EuropaMate-13.0.0-beta.1-win-x64.zip">便携版 ZIP</a> · <a href="https://github.com/unravelss/EuropaMate/releases">Releases</a> · <a href="https://github.com/unravelss/EuropaMate/releases/download/v13.0.0-beta.1/SHA256SUMS.txt">SHA-256</a><br>
-  <strong>13.0.0-beta.1</strong>　·　Windows x64　·　Barotrauma 1.15.41.0　·　无需 DLC
+  <a href="https://github.com/unravelss/EuropaMate/releases/download/v13.1.0/EuropaMate-13.1.0-win-x64.zip">便携版 ZIP</a> · <a href="https://github.com/unravelss/EuropaMate/releases">Releases</a> · <a href="https://github.com/unravelss/EuropaMate/releases/download/v13.1.0/SHA256SUMS.txt">SHA-256</a><br>
+  <strong>13.1.0</strong>　·　Windows x64　·　Barotrauma 1.15.41.0　·　无需 DLC
 </p>
+
+## 13.1 新增船员成长
+
+按姓名和编号选人，编辑五项技能，或为全队补到 100。经验倍率可设为 1 至 20 倍，支持查看无敌状态和恢复本次连接中的数值备份。[使用说明与恢复限制](docs/Crew131.md)
+
+![船员成长面板，模拟数据](art/zh-growth.png)
 
 ## 第一次出航
 
@@ -20,7 +26,7 @@
 3. 在助手中点 **启动单机游戏**，进入单人战役。想先看攻略？直接打开 `bin/Guide.exe`。
 
 > [!IMPORTANT]
-> 这是未签名的社区测试版。助手通过本地 .NET 启动钩子加载模块。生成物品或升级可能永久改变存档。请先阅读[工作原理与隐私说明](SECURITY.md)。
+> 这是未签名的社区版本。助手通过本地 .NET 启动钩子加载模块。生成物品或升级可能永久改变存档。请先阅读[工作原理与隐私说明](SECURITY.md)。
 
 ## 一个人开儒艮，先管哪件事？
 

@@ -26,7 +26,7 @@ namespace Items.Components{public class Powered{public float Voltage=0.5f;}
 }
 public class Camera{public Loc WorldToScreen(Loc p)=>new Loc{X=960+p.X*Zoom,Y=540-p.Y*Zoom};public float DefaultZoom{get;set;}=1;public float targetZoom=1;public void StopMovement(){targetZoom=Zoom;}public static bool DisableCameraShake;public float MinZoom{get;set;}=.4f;public float MaxZoom{get;set;}=2;public float Zoom{get;set;}=1;}
 public class FireSource{public void Remove(){Hull.HullList[0].FireSources.Remove(this);}}
-public class CharacterInfo{public int GetAvailableTalentPoints()=>3;public CharacterInfo Job;public Txt Name;public int GetExperienceRequiredToLevelUp()=>1000;public int ExperiencePoints=>xp; public void SetExperience(int n){xp=n;}public int AdditionalTalentPoints{get;set;}public int xp;public void GiveExperience(int x){xp+=x;}}
+public class FakeJob{public Prefab Prefab=new Prefab{Identifier=new Identifier("captain")};public Txt Name;public Dictionary<string,float> s=new Dictionary<string,float>();public float GetSkillLevel(Identifier id)=>s.TryGetValue(id.Value,out var x)?x:42.5f;}public class TalentPrefab:Prefab{public static Prefab[] TalentPrefabs={new Prefab{Identifier=new Identifier("testtalent")}};}public class CharacterInfo{public int GetAvailableTalentPoints()=>3;public FakeJob Job=new FakeJob();public List<Identifier> UnlockedTalents=new List<Identifier>();public int GetCurrentLevel()=>xp/1000;public void SetSkillLevel(Identifier id,float x,bool b){Job.s[id.Value]=x;}public Txt Name;public int GetExperienceRequiredToLevelUp()=>1000;public int ExperiencePoints=>xp; public void SetExperience(int n){xp=n;}public int AdditionalTalentPoints{get;set;}public int xp;public void GiveExperience(int x){xp+=x;}}
 public class GUI{public static bool DisableHUD;}public class GameMain{public static int GraphicsWidth=1920,GraphicsHeight=1080;public bool LoadingScreenOpen;public static GameMain Instance=new GameMain(); public bool Paused;public static Lights.LightManager LightManager=new Lights.LightManager();
 public static Thread MainThread=>Thread.CurrentThread;
 public static GameSession GameSession{get;}=new GameSession();
@@ -71,7 +71,7 @@ public class Order{
  public Order WithManualPriority(int priority)=>this;
  public Order GetDismissal()=>new Order(OrderPrefab.Prefabs[0],null,null,null){remove=this};
 }
-public class HumanAIController{public HumanAIController ObjectiveManager=>this;public object CurrentObjective=>this;}public class Character:Entity{public object AIController=new HumanAIController();
+public class HumanAIController{public HumanAIController ObjectiveManager=>this;public object CurrentObjective=>this;}public class Character:Entity{public void GiveTalent(Identifier id,bool b){Info.UnlockedTalents.Add(id);}public object AIController=new HumanAIController();
  public bool IsBot=true;public List<Order> CurrentOrders=new List<Order>();
  public void SetOrder(Order o,bool fresh,bool speak,bool force){if(o.remove==null)CurrentOrders.Add(o);else CurrentOrders.Remove(o.remove);}public bool HasEquippedItem(Item x)=>false;public float GetSkillLevel(Identifier id)=>50;public float Vitality=80,MaxVitality=100;public static List<Character> CharacterList=new List<Character>();public bool Enabled=true,IsOnPlayerTeam,IsHostileToPlayerTeam;public bool throwPut,full;public bool TryPutItemInAnySlot(Item i){if(throwPut)throw new Exception();return !full;}public Item FocusedItem,SelectedItem;public Character FocusedCharacter;public Hull CurrentHull;public Txt SpeciesName;public string Name="Me";public CharacterInfo Info{get;}=new CharacterInfo();
 public float Oxygen{get;set;}public float BlurStrength{get;set;}=1;public float DistortStrength{get;set;}=1;public float RadialDistortStrength{get;set;}=1;public float ChromaticAberrationStrength{get;set;}=1;
@@ -169,6 +169,56 @@ Console.WriteLine("PASS 21s paused callback, late cancelled callback, inventory 
  bag.children.AddRange(new[]{oxy,fuel,cell});Item.ItemList.Add(spare);
  var rod=new Item("fuelrod"){Container=new Item("reactor1")};Item.ItemList.Add(rod);
  var group=GameMain.GameSession.CrewManager;var mate=group.mate;
+ const int b131=5373952;int seq131=0;
+ void Grow(int op,int token,int slot,int val,int result,int delta=0){
+  Check(v.ReadInt32(b131)==0);
+  v.Write(b131+4,token);v.Write(b131+8,Environment.TickCount);v.Write(b131+12,slot);v.Write(b131+16,val);v.Write(b131+20,v.ReadInt32(b131+52)+delta);v.Write(b131+24,++seq131);Thread.MemoryBarrier();v.Write(b131,op);
+  if(!SpinWait.SpinUntil(()=>v.ReadInt32(b131)==0,3000)||v.ReadInt32(b131+32)!=seq131||v.ReadInt32(b131+36)!=result)
+    throw new Exception("growth op "+op+" expected "+result+" got "+v.ReadInt32(b131+36)+" failed "+v.ReadInt32(b131+56));
+ }
+ Check(v.ReadInt32(b131+44)==2);int bot=v.ReadInt32(b131+128);var h=new Identifier("helm");
+ Grow(1,bot,0,91,1);Check(mate.Info.Job.GetSkillLevel(h)==91&&me.Info.Job.GetSkillLevel(h)==42.5f);
+ Grow(1,bot,0,120,0);Grow(1,bot,0,11,-1,-1);Grow(1,999999,0,5,0);Check(mate.Info.Job.GetSkillLevel(h)==91);
+ Console.WriteLine("PASS target lock, same names, invalid stats and stale roster");
+ Grow(2,0,0,0,2);Check(me.Info.Job.s.Count==5&&mate.Info.Job.s.Count==5&&group.outsider.Info.Job.s.Count==0);
+ Grow(3,0,0,500,2);Grow(5,0,0,3,2);Check(mate.Info.xp==500&&mate.Info.AdditionalTalentPoints==3);
+ Grow(4,bot,0,0,1);Check(mate.Info.xp==1000);Grow(6,0,0,0,2);
+ Check(me.Info.Job.GetSkillLevel(h)==42.5f&&mate.Info.Job.GetSkillLevel(h)==42.5f&&mate.Info.xp==0&&mate.Info.AdditionalTalentPoints==0);
+ Console.WriteLine("PASS team skills XP talents level and exact restore");
+ Grow(8,0,0,201,-1);Grow(8,0,0,25,1);mate.Info.xp=10;Thread.Sleep(550);Check(mate.Info.xp==25);Thread.Sleep(320);Check(mate.Info.xp==25);
+ Grow(3,bot,0,5,1);Thread.Sleep(360);Check(mate.Info.xp==30);Press(31);Thread.Sleep(350);Check(me.Info.xp==500);me.Info.xp=0;
+ Press(16);Check(v.ReadInt32(b131+40)==10);mate.Info.xp+=10;Thread.Sleep(350);Check(mate.Info.xp==40);Grow(6,0,0,0,1);Check(mate.Info.xp==20);mate.Info.xp=10;
+ Console.WriteLine("PASS XP multiplier, no recursion, manual exclusion, stop");
+ Grow(7,0,0,0,-1);Grow(7,bot,0,0,1);Grow(7,bot,0,0,1);Check(mate.Info.UnlockedTalents.Count==1&&me.Info.UnlockedTalents.Count==0);
+ Console.WriteLine("PASS job talents limited to one target, no duplicates");
+ Press(13);Thread.Sleep(360);Check(v.ReadInt32(b131+144)==1&&mate.GodMode&&me.GodMode);Press(16);Thread.Sleep(360);Check(!mate.GodMode&&!me.GodMode&&v.ReadInt32(b131+144)==0);
+ Console.WriteLine("PASS real protection indicators");
+ Grow(8,0,0,15,1);mate.Info.xp++;Thread.Sleep(370);mate.Info.xp++;Thread.Sleep(420);Check(mate.Info.xp==13);
+ Grow(8,0,0,10,1);Grow(6,bot,0,0,1);mate.Info.xp=0;
+ Console.WriteLine("PASS fractional carry on small XP gains and reset");
+ Grow(5,bot,0,100,1);Grow(5,bot,0,1,0);Grow(6,bot,0,0,1);Check(mate.Info.AdditionalTalentPoints==0);
+ Grow(3,bot,0,20000,0);Grow(3,bot,0,-5,0);
+ Grow(2,0,0,0,2);Grow(6,bot,0,0,1);Check(me.Info.Job.GetSkillLevel(h)==100&&mate.Info.Job.GetSkillLevel(h)==42.5f);Grow(6,0,0,0,1);
+ Console.WriteLine("PASS XP and point limits, mixed individual and group restore");
+ mate.Info.Job.s["helm"]=114.5f;Grow(2,0,0,0,2);Check(mate.Info.Job.GetSkillLevel(h)==114.5f);
+ mate.Info.Job.s["helm"]=117;Grow(6,0,0,0,2);Check(mate.Info.Job.GetSkillLevel(h)==117);mate.Info.Job.s["helm"]=42.5f;
+ Grow(1,bot,0,0,1);Grow(1,bot,0,90,1);Grow(6,bot,0,0,1);Check(mate.Info.Job.GetSkillLevel(h)==42.5f);
+ Console.WriteLine("PASS above-cap skills untouched and decimal skill baseline");
+ Grow(1,bot,1,85,1);mate.Info.UnlockedTalents.Add(new Identifier("learned"));
+ Grow(5,bot,0,3,1);Grow(3,bot,0,10,1);mate.Info.UnlockedTalents[1]=new Identifier("other");
+ Grow(6,bot,0,0,0);Check(v.ReadInt32(b131+60)==1&&mate.Info.AdditionalTalentPoints==3&&mate.Info.xp==10);
+ mate.Info.UnlockedTalents[1]=new Identifier("learned");Grow(6,bot,0,0,1);Check(mate.Info.xp==0&&mate.Info.AdditionalTalentPoints==0);mate.Info.UnlockedTalents.RemoveAt(1);
+ Console.WriteLine("PASS exact talent snapshot, blocked point restore and retry");
+ Grow(8,0,0,20,1);mate.Info.xp+=20;Thread.Sleep(450);mate.Info.xp+=30;Thread.Sleep(460);
+ Check(mate.Info.xp==100);Grow(3,bot,0,40,1);Grow(6,bot,0,0,1);Check(mate.Info.xp==50);
+ Grow(8,0,0,10,1);mate.Info.xp=0;Thread.Sleep(340);
+ Grow(8,0,0,15,1);mate.Info.xp++;Thread.Sleep(340);Grow(8,0,0,15,1);mate.Info.xp++;Thread.Sleep(340);
+ Check(mate.Info.xp==3);Grow(6,bot,0,0,1);Check(mate.Info.xp==2);Grow(8,0,0,10,1);mate.Info.xp=0;
+ Console.WriteLine("PASS natural XP retained, repeated multiplier preserves fractions");
+ var oldJob=mate.Info.Job;mate.Info.Job=new FakeJob();Thread.Sleep(450);Grow(1,bot,0,88,0);Check(mate.Info.Job.GetSkillLevel(h)==42.5f);mate.Info.Job=oldJob;Thread.Sleep(450);
+ Console.WriteLine("PASS replaced job rejects stale target token");
+
+
 void Dispatch12(int a,int delta=0){
  v.Write(5310076,v.ReadInt32(156)+delta);v.Write(5310080,Environment.TickCount);v.Write(5310072,a);
  for(int j=0;j<70&&v.ReadInt32(5310072)!=0;j++)Thread.Sleep(40);

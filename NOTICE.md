@@ -11,4 +11,4 @@ EuropaMate is an independent community project. It is not affiliated with or end
 
 The MIT license covers project material only to the extent the contributors are entitled to license it. Game assets, trademarks, content packs and other third-party materials remain with their respective owners. No game binaries, original localization files, gameplay textures or audio are bundled in this snapshot. Users supply their own installation.
 
-当前版本不打包官方程序集、游戏原始语言文件、游戏贴图或音频。MIT 仅覆盖贡献者有权许可的材料。游戏名称、商标与第三方内容的权利归相应权利人。早期私有提交含静态数据表，公开仓库前应另行检查历史及署名。
+当前版本不打包官方程序集、游戏原始语言文件、游戏贴图或音频。MIT 仅覆盖贡献者有权许可的材料。游戏名称、商标与第三方内容的权利归相应权利人。早期提交含静态数值表，本版改为从用户本机读取。

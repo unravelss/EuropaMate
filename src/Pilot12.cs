@@ -119,7 +119,7 @@ partial class Dive{
  void Build12(){
   if(depot==null||depot.IsDisposed)BuildDepot();
   if(book12==null)Atlas12();
-  var p=pilot12=new Form{Text="潜航助手 13.0    /    木卫二领航员",Icon=Icon,Font=new Font("Microsoft YaHei UI",10),BackColor=Ink,ClientSize=new Size(968,650),StartPosition=FormStartPosition.CenterScreen,FormBorderStyle=FormBorderStyle.FixedSingle,MaximizeBox=false,AutoScaleMode=AutoScaleMode.None};
+  var p=pilot12=new Form{Text="潜航助手 13.1    /    木卫二领航员",Icon=Icon,Font=new Font("Microsoft YaHei UI",10),BackColor=Ink,ClientSize=new Size(968,650),StartPosition=FormStartPosition.CenterScreen,FormBorderStyle=FormBorderStyle.FixedSingle,MaximizeBox=false,AutoScaleMode=AutoScaleMode.None};
   p.FormClosing+=(o,e)=>{if(e.CloseReason==CloseReason.UserClosing){e.Cancel=true;p.Hide();}};
   Txt(p,"木卫二领航员",20,9,233,44,Color.White,17,true);
   state12=Txt(p,"",258,10,489,40,Gray,9);state12.AutoEllipsis=true;

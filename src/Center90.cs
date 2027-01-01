@@ -72,7 +72,7 @@ partial class Dive {
   center.WindowState=FormWindowState.Normal;center.Show();center.Activate();Populate70();
  }
  void BuildCenter(){
-  center=new Form{Text="潜航助手 13.0    /    航行中心",ClientSize=new Size(882,574),FormBorderStyle=FormBorderStyle.FixedSingle,StartPosition=FormStartPosition.CenterScreen,MaximizeBox=false,BackColor=Ink,Font=new Font("Microsoft YaHei UI",10),AutoScaleMode=AutoScaleMode.None,KeyPreview=true};
+  center=new Form{Text="潜航助手 13.1    /    航行中心",ClientSize=new Size(882,574),FormBorderStyle=FormBorderStyle.FixedSingle,StartPosition=FormStartPosition.CenterScreen,MaximizeBox=false,BackColor=Ink,Font=new Font("Microsoft YaHei UI",10),AutoScaleMode=AutoScaleMode.None,KeyPreview=true};
   center.FormClosing+=(s,e)=>{if(e.CloseReason==CloseReason.UserClosing){e.Cancel=true;center.Hide();}};
   center.KeyDown+=(s,e)=>{if(e.KeyCode==Keys.Escape)center.Hide();};
   Txt(center,"航行中心",22,12,155,47,Mint,18,true);

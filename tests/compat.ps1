@@ -39,7 +39,7 @@ try {
  foreach($lang in 'zh','en'){
   foreach($module in 'EuropaMate.exe','Guide.exe','DiveBridge.dll'){
    $path=(Resolve-Path "bin\$lang\$module").Path
-   if([Reflection.AssemblyName]::GetAssemblyName($path).Version.ToString() -ne '13.0.0.0'){throw $module}
+   if([Reflection.AssemblyName]::GetAssemblyName($path).Version.ToString() -ne '13.1.0.0'){throw $module}
   }
   "PASS $lang module versions"
  }

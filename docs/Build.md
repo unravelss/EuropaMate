@@ -1,4 +1,4 @@
-# 构建与检查 / Build and checks
+﻿# 构建与检查 / Build and checks
 
 [中文首页](../README_ZH.md) · [English](../README.md)
 
@@ -40,5 +40,3 @@ Use --en or --zh to override the default UI language. Keep both language folders
 Smoke constructs the main form without launching the game, checks titles, row widths and offline locks, and renders dashboard and lesson screenshots under bin. Mock compiles a simulation from tests/Fake90.cs. It uses a local copy of BarotraumaCore.dll under bin/mock. Never distribute the build directory.
 
 模拟测试将本地依赖复制到 bin/mock。不要分享 bin 文件夹。便携版保留启动器和 bin/en、bin/zh 两套主程序、Guide.exe 与同语言 DiveBridge.dll。主程序与个人版请分开运行。
-
-

@@ -8,7 +8,7 @@ using System.Xml.Linq;
 using System.Runtime.InteropServices;
 using System.Text;
 
-[assembly:System.Reflection.AssemblyVersion("13.0.0.0")]
+[assembly:System.Reflection.AssemblyVersion("13.1.0.0")]
 partial class Dive : Form {
  static string[] names={"角色无敌","主艇无敌","完全治疗","修补破口","维护设备","充足氧气","战役资金","一键排水","潜水气瓶","焊接燃料","便携电池","反应堆燃料","全员保护","全员治疗","新手预设","全部关闭","舱壁透视","全亮夜视","舰艇广角","稳定镜头","远距声呐","自动灭火","主艇蓄电","压载防护","自主供氧","清晰视野","快速醒神","维持血量","碰撞保护","近景放大","角色经验","天赋点数","巡航助推","一键加速","水平制动","角色升一级","船壳升级","引擎升级","水泵升级","加工升级"};
  static string[] tips={"跟随当前操控角色","保护主艇船体","清除当前角色伤病","修复主艇墙体","主艇可维修设备满耐久","主艇舱室，不含气瓶","每次 +10,000","含压载舱，会使艇上浮","随身及潜水装备内","随身及焊接工具内","随身及工具内的电池","主艇原版堆内燃料棒","存活人类船员，含自己","清除存活船员伤病","增加六项保护和补给","停止所有持续功能","取消视线遮挡","关闭暗光渲染","在舰桥调节广角倍率","取消相机震动","在舰桥调节声呐范围","清除主艇舱室火源","蓄电池和超级电容充电","预防新压载舱菌群侵染","持续补充当前角色氧气","减弱模糊、扭曲和色差","持续清理击晕值","清零失血值，伤口仍在","降低撞击伤害风险","提高滚轮放大上限","基础 +500，可受加成","额外 +1，上限 100","顺向推进，按舰桥设置限速","航行中水平速度加一档","关闭助推并清零水平速度","当前角色到下一级经验线","耐久强化排入一级","最大推力排入一级","最大流量排入一级","加工速度排入一级"};
@@ -41,11 +41,11 @@ partial class Dive : Form {
   if(Process.GetProcessesByName("steam").Length==0)throw new Exception(Install.English?"Open Steam and sign in first.":"请先打开 Steam 并登录。");
   string dll=Path.Combine(Application.StartupPath,"DiveBridge.dll");
   if(!File.Exists(dll))throw new Exception(Install.English?"Keep DiveBridge.dll next to EuropaMate.exe.":"请将 DiveBridge.dll 与助手放在同一目录。");
-  if(System.Reflection.AssemblyName.GetAssemblyName(dll).Version.ToString()!="13.0.0.0")throw new Exception(Install.English?"Use the matching build of DiveBridge.dll.":"请使用与助手同版本的 DiveBridge.dll。");
+  if(System.Reflection.AssemblyName.GetAssemblyName(dll).Version.ToString()!="13.1.0.0")throw new Exception(Install.English?"Use the matching build of DiveBridge.dll.":"请使用与助手同版本的 DiveBridge.dll。");
   if(System.Reflection.AssemblyName.GetAssemblyName(Path.Combine(dir,"Barotrauma.dll")).Version.ToString()!="1.15.41.0")throw new Exception(Install.English?"Game version changed. A compatible build is required.":"游戏版本变化，需要更新助手。");
   BeforeLaunch();Disconnect();
   string id="Local\\Dive_"+Guid.NewGuid().ToString("N");
-  map=MemoryMappedFile.CreateNew(id,5373952);v=map.CreateViewAccessor();
+  map=MemoryMappedFile.CreateNew(id,5439488);v=map.CreateViewAccessor();
   var start=new ProcessStartInfo(Path.Combine(dir,"Barotrauma.exe")){UseShellExecute=false,WorkingDirectory=dir};
   string prev=Environment.GetEnvironmentVariable("DOTNET_STARTUP_HOOKS");
   if(!String.IsNullOrEmpty(prev))start.EnvironmentVariables["DIVE_PREVIOUS"]=prev;
@@ -190,7 +190,7 @@ partial class Dive : Form {
   }
   if(m.Msg==0x312 && m.WParam.ToInt32()==17)Toggle();if(m.Msg==0x312&&m.WParam.ToInt32()==18)ToggleBook();if(m.Msg==0x312)ToolKey(m.WParam.ToInt32());base.WndProc(ref m);}
  Dive(){Load90();Load80();Load10();
-  Text="EuropaMate 13.0  /  Barotrauma";Font=new Font("Microsoft YaHei UI",10);BackColor=Ink;
+  Text="EuropaMate 13.1  /  Barotrauma";Font=new Font("Microsoft YaHei UI",10);BackColor=Ink;
   AutoScaleMode=AutoScaleMode.None;ClientSize=new Size(680,712);StartPosition=FormStartPosition.CenterScreen;FormBorderStyle=FormBorderStyle.FixedSingle;MaximizeBox=false;
   Icon=new Icon(typeof(Dive).Assembly.GetManifestResourceStream("dive.ico"));
   Txt(this,"潜航助手",24,13,172,43,Mint,20,true);

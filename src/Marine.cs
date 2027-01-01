@@ -41,7 +41,7 @@ partial class Dive{
   var rail=new Panel{Bounds=new Rectangle(0,0,182,660),BackColor=Sea};Controls.Add(rail);
   rail.BackColor=Color.FromArgb(18,19,23);rail.Paint+=PaintSub11;
   var brand=Controls.OfType<Label>().First(c=>c.Text=="潜航助手");rail.Controls.Add(brand);brand.SetBounds(17,8,118,35);brand.Font=new Font(Font.FontFamily,16,FontStyle.Bold);brand.ForeColor=Color.White;
-  Txt(rail,"13.0",136,10,44,30,Mint,10,true);
+  Txt(rail,"13.1",136,10,44,30,Mint,10,true);
   Txt(rail,"操作",19,124,140,22,Muted,9,true);Txt(rail,"工具",19,354,140,22,Muted,9,true);
   var nav=new[]{tab1,tab2,tab3,tab4,tab5};
   for(int i=0;i<5;i++){var b=(MarineButton)nav[i];rail.Controls.Add(b);b.side=true;b.glyph=i;b.SetBounds(10,149+40*i,162,37);b.Font=new Font(Font.FontFamily,11,FontStyle.Bold);}

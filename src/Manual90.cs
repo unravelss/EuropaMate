@@ -166,7 +166,7 @@ partial class Manual : Form {
   Put(b,x,16,w,33);b.Click+=delegate{action();};return b;
  }
  public Manual(string dir){Icon=new Icon(typeof(Manual).Assembly.GetManifestResourceStream("dive.ico"));
-  Text="潜渊症百科 13.0   /   单人战役";Font=new Font("Microsoft YaHei UI",10);BackColor=ink;
+  Text="潜渊症百科 13.1   /   单人战役";Font=new Font("Microsoft YaHei UI",10);BackColor=ink;
   StartPosition=FormStartPosition.CenterScreen;AutoScaleMode=AutoScaleMode.None;
   ClientSize=new Size(912,623);MinimumSize=new Size(930,615);KeyPreview=true;
   Read(dir);foreach(var lesson in Guide11.Lessons)Add("图解学堂",lesson[0],string.Join("  →  ",lesson.Skip(1).Take(4))+"~~"+lesson[5]+"~~"+lesson[6]);ReadMarks();

@@ -1,4 +1,4 @@
-param([string]$GameDir=$env:BAROTRAUMA_DIR,[switch]$Mock,[ValidateSet("zh","en")][string]$MockLanguage="zh")
+﻿param([string]$GameDir=$env:BAROTRAUMA_DIR,[switch]$Mock,[ValidateSet("zh","en")][string]$MockLanguage="zh")
 $ErrorActionPreference='Stop'
 if(!$IsWindows -or $PSVersionTable.PSVersion.Major -lt 7){throw 'Windows + PowerShell 7 required'}
 Push-Location $PSScriptRoot
@@ -45,6 +45,8 @@ Build-DiveModule 'DiveBridge' 'src\Bridge90.cs' 'bin\zh\DiveBridge.dll' @('Barot
 Build-DiveModule 'DiveBridge' 'bin\translated\Bridge90.cs' 'bin\en\DiveBridge.dll' @('Barotrauma','BarotraumaCore','netstandard','XNATypes','System.Collections.Immutable','MonoGame.Framework.Windows.NetStandard','Farseer.NetStandard')
 if($Mock){
 New-Item -ItemType Directory bin\mock -Force | Out-Null
+New-Item -ItemType Directory bin/mock/Content/Talents -Force | Out-Null
+'<TalentTrees><TalentTree jobidentifier="captain"><TalentOption identifier="testtalent"/></TalentTree></TalentTrees>' | Set-Content bin/mock/Content/Talents/TalentTrees.xml
 $core=Join-Path $g 'BarotraumaCore.dll'
 $dep='bin\mock\BarotraumaCore.dll'
 if(!(Test-Path $dep) -or (Get-FileHash $core).Hash -ne (Get-FileHash $dep).Hash){Copy-Item -LiteralPath $core -Destination $dep -Force}
@@ -58,7 +60,7 @@ if($MockLanguage -eq 'en'){
 Build-DiveModule 'Barotrauma' $fake 'bin\mock\Barotrauma.dll' @('BarotraumaCore') 'ConsoleApplication'
 '{"runtimeOptions":{"tfm":"net10.0","framework":{"name":"Microsoft.NETCore.App","version":"10.0.0"}}}' | Set-Content bin\mock\Barotrauma.runtimeconfig.json
 $id="Local\Dive_"+[guid]::NewGuid().ToString('N')
-$map=[IO.MemoryMappedFiles.MemoryMappedFile]::CreateNew($id,5373952)
+$map=[IO.MemoryMappedFiles.MemoryMappedFile]::CreateNew($id,5439488)
 try{
 $info=[Diagnostics.ProcessStartInfo]::new('dotnet',"bin\mock\Barotrauma.dll $id")
 $info.WorkingDirectory=$PSScriptRoot;$info.UseShellExecute=$false

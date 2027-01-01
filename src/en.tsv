@@ -1,4 +1,4 @@
-返艇	Return
+﻿返艇	Return
 破口	Breach
 火情	Fire
 积水	Flooding
@@ -63,7 +63,7 @@
 物资变化包含交易、生成和转移，不能用来推算真实利润。	Stock includes trades, spawns and transfers. It cannot measure profit.
 设置保存失败，请检查配置目录	Could not save preferences
 舰桥工作台	Bridge
-潜航助手 13.0    /    舰桥工作台	EuropaMate 13.0   /   Bridge
+潜航助手 13.1    /    舰桥工作台	EuropaMate 13.1   /   Bridge
 离线预览	Offline
 航行诊断	Diagnostics
 物资与套装	Loadouts
@@ -160,7 +160,7 @@
 当前版本会先备份。确认替换本地存档？	The current file will be backed up. Replace the local save?
 确认恢复	Confirm restore
 已核对并恢复	Verified and restored
-潜航助手 13.0    /    航行中心	EuropaMate 13.0   /   Voyage
+潜航助手 13.1    /    航行中心	EuropaMate 13.1   /   Voyage
 下一步	Next step
 物资盘点	Inventory
 故障诊断	Problems
@@ -265,7 +265,7 @@ m  ·  核对声呐方向，接近前减速	m · Check sonar and slow down
 排水	Drain
 等待单人战役或上一项操作完成	Wait for a campaign or the last action
 已请求	Requested
-潜航助手 13.0   /   航行设置	EuropaMate 13.0 / Options
+潜航助手 13.1   /   航行设置	EuropaMate 13.1 / Options
 快速搜索、菜单实际按键与最近一次操作回执见「透视与反馈」	See Overlays for search, menu keys and receipts
 画面与性能	Display
 模组中心	Mods
@@ -976,7 +976,7 @@ MK~部分原装设备与挂点~	MK~Stock devices and mounts~
 ☆ 收藏	☆ Save
 物品库未完整载入	Incomplete item data
 请检查原版安装目录。~	Check vanilla installation.~
-潜渊症百科 13.0   /   单人战役	EuropaMate 13.0 / Handbook
+潜渊症百科 13.1   /   单人战役	EuropaMate 13.1 / Handbook
 全部分类	All topics
 最近阅读	Recent
 清空	Clear
@@ -1033,7 +1033,7 @@ Ctrl + F  搜索名称或正文    ·    空格分词    ·    回车读首条  
 工坊 ID	Workshop ID
 只读清单。实际可生成的物品以本局清单为准。	Read only. Check live list for spawn availability.
 偏挤	Crowded
-潜航助手 13.0   /   智能副舰长	EuropaMate 13.0 / Co-pilot
+潜航助手 13.1   /   智能副舰长	EuropaMate 13.1 / Co-pilot
 战术图	Tactical
 船员与医疗	Crew health
 出航与任务	Departure
@@ -1152,7 +1152,7 @@ MK    同队	MK    Crew
 离线教学	Offline guide
 /   原版便携物品	/ Stock items
 ·   左上可筛选	· Filter above
-潜航助手 13.0    /    木卫二领航员	EuropaMate 13.0 / Coach
+潜航助手 13.1    /    木卫二领航员	EuropaMate 13.1 / Coach
 木卫二领航员	Voyage coach
 按险情分工   Ctrl+Alt+D	Assign   Ctrl+Alt+D
 原地待命   Ctrl+Alt+W	Hold   Ctrl+Alt+W
@@ -1188,7 +1188,7 @@ MK    同队	MK    Crew
 暂未在盘点中找到	Not in stock scan
 没有匹配物品	No item found
 清单已变化，请重新选择物品。	List changed. Select again.
-潜航助手 13.0  /  快速搜索	EuropaMate / Search
+潜航助手 13.1  /  快速搜索	EuropaMate / Search
 输入名称、标识符或模组名    ·    Enter 追踪    Esc 返回	Name, ID or mod · Enter tracks · Esc returns
 追踪位置	Track
 收藏 / 取消	Star / unstar
@@ -1670,3 +1670,56 @@ Ctrl+Alt   ·   J 查百科    H 隐藏    M 调整	Ctrl+Alt · J Guide   H Hide
 弹药效果	Projectile effects
 理论射速	Theoretical firing rate
 本机基础价格与分解物，实际交易和产量以游戏为准。	Local base prices and salvage. Verify actual prices and yields in game.
+EuropaMate   /   船员成长	EuropaMate   /   Crew stats
+船员成长	Crew stats
+机械	Mechanical
+电气	Electrical
+应用	Apply
+个人五项 100	Max skills
+恢复个人数值	Restore stats
+解锁此人职业天赋…	Unlock job talents…
+数值首次修改前自动备份，仅本次连接有效。	First edit saves stats for this session only.
+成长奖励	Rewards
+选中船员	Selected
+全队	Entire team
+加经验	+ XP
+加天赋点	+ Points
+升一级	Level up
+直接升级	Next level
+设置倍率	Set rate
+回到 1×	Reset 1×
+只补发新获得的经验，手动加点不翻倍。	Only new XP gains count. Manual XP is excluded.
+全员五项 100	Max team skills
+恢复全队数值	Restore team
+全部停止	Stop all
+停止不会恢复已修改的数值。	Stopping does not restore edited stats.
+连接单人战役后可编辑。请先备份游戏存档。	Join a solo campaign to edit. Back up your save first.
+天赋点	Points
+未连接单人战役	Waiting for solo campaign
+◆ 无敌生效	◆ Protected
+↶ 数值备份	↶ Backups
+全队经验倍率	Team XP
+关闭全员保护	Shield off
+开启全员保护	Shield on
+请求过期或队伍已变动，请重试。	Expired or crew changed. Try again.
+没有可恢复的数值或目标已离队。	No backup or target unavailable.
+成功	Done
+请核对数值上限、天赋或存档。	Check limits, talents or save.
+未收到回执，先核对数值再重试。	No receipt. Verify stats before retrying.
+设置技能	Set skill
+五项技能提升至 100	Raise five skills to 100
+增加经验	Add XP
+增加天赋点	Add talent points
+恢复数值	Restore stats
+解锁原版职业全部天赋	Unlock all vanilla job talents
+设置经验倍率	Set XP multiplier
+无法撤销。会同时解锁互斥天赋，可能触发永久效果或影响可用点数。请先备份存档。	Irreversible. Conflicting talents may trigger permanent effects or affect available points. Back up your save first.
+恢复首次修改前的数值，之后的成长可能丢失。无法撤销已解锁的天赋。	Restore pre-edit values. Later gains may be lost. Unlocked talents cannot be undone.
+可能影响战役存档，请先备份。	Changes may persist. Back up your save first.
+状态已变化，请重新确认。	State changed. Review and retry.
+正在等待游戏回执…	Waiting for game…
+左侧只修改选中船员。右侧全队操作会影响你自己和同队存活的人类船员。	Left controls affect the selected crew member. Team actions include you and living human crewmates.
+已恢复	Restored
+人未完整恢复。天赋已变化，经验和点数保留。	incomplete. Talents changed. XP and points were kept.
+请选择船员	Select crew member
+原船员已离队或职业已变，请重新选择。	Crew member left or changed jobs. Select again.

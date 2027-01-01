@@ -1,4 +1,4 @@
-﻿# 第一次出航 / First voyage
+﻿﻿# 第一次出航 / First voyage
 
 [中文首页](../README_ZH.md) · [English](../README.md)
 

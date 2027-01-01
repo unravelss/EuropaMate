@@ -1,4 +1,4 @@
-﻿# 安装与常见问题
+﻿﻿# 安装与常见问题
 [English](Setup_EN.md) · [返回首页](../README_ZH.md)
 
 ### 便携版

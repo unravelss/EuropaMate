@@ -1,17 +1,23 @@
-<p align="center"><strong>English</strong>　/　<a href="README_ZH.md">简体中文</a>　 · 　<a href="docs/Setup_EN.md">Installation</a>　 · 　<a href="https://github.com/unravelss/EuropaMate/issues">Report a bug</a></p>
+﻿<p align="center"><strong>English</strong>　/　<a href="README_ZH.md">简体中文</a>　 · 　<a href="docs/Setup_EN.md">Installation</a>　 · 　<a href="https://github.com/unravelss/EuropaMate/issues">Report a bug</a></p>
 
 ![EuropaMate · Barotrauma](art/sonar.svg)
 
 <p align="center"><strong>A Barotrauma companion for solo captains. Dispatch crew, trace wiring and understand alarms.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/unravelss/EuropaMate/releases/download/v13.0.0-beta.1/EuropaMate-13.0.0-beta.1-win-x64.zip"><img src="art/download-en.svg" width="286" alt="Download for Windows"></a>
+  <a href="https://github.com/unravelss/EuropaMate/releases/download/v13.1.0/EuropaMate-13.1.0-win-x64.zip"><img src="art/download-en.svg" width="286" alt="Download for Windows"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/unravelss/EuropaMate/releases/download/v13.0.0-beta.1/EuropaMate-13.0.0-beta.1-win-x64.zip">Portable ZIP</a> · <a href="https://github.com/unravelss/EuropaMate/releases">Releases</a> · <a href="https://github.com/unravelss/EuropaMate/releases/download/v13.0.0-beta.1/SHA256SUMS.txt">SHA-256</a><br>
-  <strong>13.0.0-beta.1</strong>　·　Windows x64　·　Barotrauma 1.15.41.0　·　No DLC required
+  <a href="https://github.com/unravelss/EuropaMate/releases/download/v13.1.0/EuropaMate-13.1.0-win-x64.zip">Portable ZIP</a> · <a href="https://github.com/unravelss/EuropaMate/releases">Releases</a> · <a href="https://github.com/unravelss/EuropaMate/releases/download/v13.1.0/SHA256SUMS.txt">SHA-256</a><br>
+  <strong>13.1.0</strong>　·　Windows x64　·　Barotrauma 1.15.41.0　·　No DLC required
 </p>
+
+## New in 13.1 · Crew stats
+
+Pick a crew member by name and ID to edit five skills, or bring the team up to 100. Set XP gains from 1× to 20×. Check the shield indicator and restore backed-up stats during the session. [Limits and recovery](docs/Crew131.md)
+
+![Crew stats with simulated data](art/en-growth.png)
 
 ## First launch
 
@@ -20,14 +26,14 @@
 3. Select **Launch game** in EuropaMate and enter a solo campaign. To read the handbook without launching the game, open `bin/Guide.exe`.
 
 > [!IMPORTANT]
-> This unsigned community beta loads a local .NET startup hook. Optional changes such as item spawning and upgrades can persist in your save. Read [how it works](SECURITY.md) before playing.
+> This unsigned community build loads a local .NET startup hook. Optional changes such as item spawning and upgrades can persist in your save. Read [how it works](SECURITY.md) before playing.
 
 ## Your first dive in a Dugong
 
 | What’s happening? | What to try |
 | --- | --- |
 | The hull is leaking and you need the gunner on station | Give the gunner a manual turret order in game. Enable **Crew → Auto orders** and check whether the mechanic has actually started welding. |
-| You don’t recognize a device | Open **Coach**, point at the device and press `Ctrl + Alt + J` (details may appear in Chinese). Toggle markers with `Ctrl + Alt + T`. |
+| You don’t recognize a device | Open **Coach**, point at the device and press `Ctrl + Alt + J`. Toggle markers with `Ctrl + Alt + T`. |
 | The engine won’t turn | Open the wiring guide. Trace the control signal from the helm, then check the power supply separately. A connected wire doesn’t guarantee power. |
 
 ![English crew dashboard shown offline](art/en1.png)

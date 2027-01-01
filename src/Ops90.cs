@@ -29,7 +29,7 @@ partial class Dive{
  }
  void Open80(){
   if(ops!=null&&!ops.IsDisposed){if(ops.Visible&&ops.WindowState!=FormWindowState.Minimized)ops.Hide();else{ops.Show();ops.WindowState=FormWindowState.Normal;ops.Activate();Refresh80();}return;}
-  BuildOps102();ops.Show();Refresh80();} void BuildOps102(){ops=new Form{Text="潜航助手 13.0   /   智能副舰长",ClientSize=new Size(914,586),Font=Font,AutoScaleMode=AutoScaleMode.None,BackColor=Ink,FormBorderStyle=FormBorderStyle.FixedSingle,StartPosition=FormStartPosition.CenterScreen,MaximizeBox=false};
+  BuildOps102();ops.Show();Refresh80();} void BuildOps102(){ops=new Form{Text="潜航助手 13.1   /   智能副舰长",ClientSize=new Size(914,586),Font=Font,AutoScaleMode=AutoScaleMode.None,BackColor=Ink,FormBorderStyle=FormBorderStyle.FixedSingle,StartPosition=FormStartPosition.CenterScreen,MaximizeBox=false};
   ops.FormClosing+=(o,e)=>{if(e.CloseReason==CloseReason.UserClosing){e.Cancel=true;ops.Hide();}};
   Txt(ops,"副舰长",18,7,126,51,Mint,18,true);line80=Txt(ops,"",148,9,658,47,Gray,9);line80.AutoEllipsis=true;
   var pin=Add80(ops,new CheckBox{Text="置顶"},813,16,80,30);pin.CheckedChanged+=delegate{ops.TopMost=pin.Checked;};

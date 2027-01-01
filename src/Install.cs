@@ -12,7 +12,7 @@ static class Install {
    return args.Contains("--en") || (!args.Contains("--zh") && System.Globalization.CultureInfo.CurrentUICulture.TwoLetterISOLanguageName!="zh");
   }
  }
- internal static string Data {get{string path=AppDomain.CurrentDomain.GetData("EuropaMate.TestRoot") as string ?? Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"EuropaMate");try{Directory.CreateDirectory(path);}catch(UnauthorizedAccessException){}catch(IOException){}return path;}}
+ internal static string Data {get{string path=AppDomain.CurrentDomain.GetData("EuropaMate.TestRoot") as string ?? Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"EuropaMate-13.1");try{Directory.CreateDirectory(path);}catch(UnauthorizedAccessException){}catch(IOException){}return path;}}
  internal static string Library(string path){return Path.Combine(path,"steamapps","common","Barotrauma");}
  internal static string Find(){
   var env=Environment.GetEnvironmentVariable("BAROTRAUMA_DIR");

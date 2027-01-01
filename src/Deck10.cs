@@ -38,7 +38,7 @@ partial class Dive{
  }
  void Desk10(){
   if(desk10!=null&&!desk10.IsDisposed){desk10.Show();desk10.WindowState=FormWindowState.Normal;desk10.Activate();return;}
-  BuildDesk102();desk10.Show();} void BuildDesk102(){desk10=new Form{Text="潜航助手 13.0   /   航行设置",ClientSize=new Size(896,584),AutoScaleMode=AutoScaleMode.None,Font=Font,BackColor=Ink,StartPosition=FormStartPosition.CenterScreen,FormBorderStyle=FormBorderStyle.FixedSingle,MaximizeBox=false};
+  BuildDesk102();desk10.Show();} void BuildDesk102(){desk10=new Form{Text="潜航助手 13.1   /   航行设置",ClientSize=new Size(896,584),AutoScaleMode=AutoScaleMode.None,Font=Font,BackColor=Ink,StartPosition=FormStartPosition.CenterScreen,FormBorderStyle=FormBorderStyle.FixedSingle,MaximizeBox=false};
   Txt(desk10,"航行设置",20,9,172,48,Mint,17,true);Txt(desk10,"快速搜索、菜单实际按键与最近一次操作回执见「透视与反馈」",235,12,627,40,Gray);
   var tabs=Add80(desk10,new TabControl{SizeMode=TabSizeMode.Fixed,ItemSize=new Size(168,36)},18,62,860,508);
   foreach(var title in new[]{"画面与性能","模组中心","组合救援","航行记录与资料","透视与反馈"})tabs.TabPages.Add(new TabPage(title){BackColor=Ink,ForeColor=Color.White});

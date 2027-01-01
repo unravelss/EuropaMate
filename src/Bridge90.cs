@@ -4,7 +4,7 @@ using System.Threading;
 using System.Linq;
 using Barotrauma;using Barotrauma.Items.Components;
 
-[assembly:System.Reflection.AssemblyVersion("13.0.0.0")]
+[assembly:System.Reflection.AssemblyVersion("13.1.0.0")]
 public class StartupHook {
  public static void Initialize(){
   var channel=Environment.GetEnvironmentVariable("DIVE_PANEL_ID");
@@ -25,6 +25,140 @@ public class StartupHook {
    }
   }catch{}
  }
+ // Dedicated 64 KiB page after the 13.0 map. Only the game thread mutates characters.
+ const int G=5373952;
+ static readonly Identifier[] jobs131=new[]{"helm","weapons","mechanical","electrical","medical"}.Select(x=>new Identifier(x)).ToArray();
+ class Record131 {
+  public CharacterInfo info; public object job; public int token,previous,mask,xp,points;
+  public Identifier[] spent;
+  public bool Blocked => (mask&96)!=0 && (spent==null || spent.Length!=info.UnlockedTalents.Count() || !spent.All(id=>info.UnlockedTalents.Contains(id))); public float[] skill=new float[5];public int remainder;
+  public void Save(int bits){
+   for(int i=0;i<5;i++)if((bits&1<<i)!=0&&(mask&1<<i)==0)skill[i]=info.Job.GetSkillLevel(jobs131[i]);
+   if((bits&32)!=0&&(mask&32)==0)xp=info.ExperiencePoints;
+   if((bits&64)!=0&&(mask&64)==0)points=info.AdditionalTalentPoints;
+   if((bits&96)!=0&&(mask&96)==0)spent=info.UnlockedTalents.ToArray();
+   mask|=bits;
+  }
+  public bool Restore(){
+   if(mask==0)return false;
+   for(int i=0;i<5;i++)if((mask&1<<i)!=0){info.SetSkillLevel(jobs131[i],skill[i],false);if(Math.Abs(info.Job.GetSkillLevel(jobs131[i])-skill[i])<.01f)mask&=~(1<<i);}
+   if(Blocked)return false;
+   if((mask&32)!=0){info.SetExperience(xp);if(info.ExperiencePoints==xp)mask&=~32;}
+   if((mask&64)!=0){info.AdditionalTalentPoints=points;if(info.AdditionalTalentPoints==points)mask&=~64;}
+   remainder=0;return mask==0;
+  }
+ }
+ static readonly System.Collections.Generic.Dictionary<Character,Record131> records131=new System.Collections.Generic.Dictionary<Character,Record131>();
+ static int serial131,rate131=10,epoch131;static Character[] roster131=new Character[0];
+ static void Clear131(MemoryMappedViewAccessor v){
+  records131.Clear();roster131=new Character[0];rate131=10;epoch131++;
+  if(v.Capacity<G+65536)return;
+  v.Write(G+44,0);v.Write(G+40,10);v.Write(G+52,epoch131);v.Write(G+36,-1);v.Write(G+32,v.ReadInt32(G+24));v.Write(G,0);
+ }
+ static bool Edit131(Character ch,Record131 r,int op,int slot,int val){
+  var ci=r.info;
+  if(op==1||op==2){
+   if(op==1&&(slot<0||slot>4||val<0||val>100))return false;
+   int bits=op==1?1<<slot:31;
+   for(int i=0;i<5;i++)if((bits&1<<i)!=0){
+    float now=ci.Job.GetSkillLevel(jobs131[i]);
+    if(!float.IsFinite(now)||now<0)return false;
+    if(op==2?now>=100:now==val)bits&=~(1<<i);
+   }
+   if(bits==0)return true;
+   r.Save(bits);
+   bool ok=true;
+   for(int i=0;i<5;i++)if((bits&1<<i)!=0){
+    float next=op==1?val:Math.Max(100,ci.Job.GetSkillLevel(jobs131[i]));
+    ci.SetSkillLevel(jobs131[i],next,false);ok&=Math.Abs(ci.Job.GetSkillLevel(jobs131[i])-next)<.01f;
+   }
+   return ok;
+  }
+  if(op==3||op==4){
+   int next=op==3?checked(ci.ExperiencePoints+val):ci.GetExperienceRequiredToLevelUp();
+   if(next<=ci.ExperiencePoints||next>1000000||op==3&&(val<1||val>10000))return false;
+   r.Save(32);ci.SetExperience(next);return ci.ExperiencePoints==next;
+  }
+  if(op==5){
+   if(val<1||val>100||ci.AdditionalTalentPoints>100-val)return false;
+   r.Save(64);int n=ci.AdditionalTalentPoints+val;ci.AdditionalTalentPoints=n;return ci.AdditionalTalentPoints==n;
+  }
+  if(op==6)return r.Restore();
+  if(op==7){
+   string path=System.IO.Path.Combine(AppContext.BaseDirectory,"Content","Talents","TalentTrees.xml");
+   var tree=System.Xml.Linq.XDocument.Load(path).Root.Elements("TalentTree").SingleOrDefault(x=>string.Equals((string)x.Attribute("jobidentifier"),ci.Job.Prefab.Identifier.Value,StringComparison.OrdinalIgnoreCase));
+   if(tree==null)return false;
+   var ids=tree.Descendants("TalentOption").Select(x=>new Identifier((string)x.Attribute("identifier"))).Distinct().ToArray();
+   if(ids.Any(id=>!TalentPrefab.TalentPrefabs.Any(p=>p.Identifier==id)))return false;
+   if(ids.Length==0||ids.Length>200)return false;
+   foreach(var id in ids)if(!ci.UnlockedTalents.Contains(id))ch.GiveTalent(id,false);
+   return ids.All(id=>ci.UnlockedTalents.Contains(id));
+  }
+  return false;
+ }
+ static void Grow131(MemoryMappedViewAccessor v,Character[] crew,int key){
+  if(v.Capacity<G+65536)return;
+  int op=v.ReadInt32(G);Thread.MemoryBarrier();
+  int ticket=v.ReadInt32(G+24),result=-1,failed=0,blocked=0;
+  try{
+   var list=crew.Where(x=>x.IsHuman&&!x.IsDead&&!x.Removed&&x.Info?.Job!=null).ToArray();
+   if(list.Length>320)throw new InvalidOperationException();
+   if(!roster131.SequenceEqual(list)){
+    foreach(var old in records131.Keys.ToArray())if(!list.Contains(old))records131.Remove(old);
+    epoch131++;roster131=list;
+   }
+   if(key==16)rate131=10;
+   foreach(var ch in list){
+    var ci=ch.Info;
+    if(!records131.TryGetValue(ch,out var r)||r.info!=ci||!object.ReferenceEquals(r.job,ci.Job)){
+     records131[ch]=r=new Record131{info=ci,job=ci.Job,token=++serial131,previous=ci.ExperiencePoints};epoch131++;
+    }
+    int delta=ci.ExperiencePoints-r.previous;
+    // Undo only assistant rewards. Retain observed game XP earned after the backup.
+    if((r.mask&32)!=0&&delta!=0)r.xp=(int)Math.Clamp((long)r.xp+delta,0L,1000000L);
+    if(delta<0||rate131==10)r.remainder=0;
+    if(rate131>10&&key!=16&&delta>0&&delta<=100000&&ci.ExperiencePoints<1000000){
+     int extra=delta*(rate131-10)+r.remainder;
+     if(extra>=10){
+      r.Save(32);
+      int wanted=Math.Min(1000000,ci.ExperiencePoints+extra/10);
+      try{ci.SetExperience(wanted);}finally{r.previous=ci.ExperiencePoints;}
+      if(ci.ExperiencePoints!=wanted)rate131=10;
+     }
+     r.remainder=extra%10;
+    }
+    r.previous=ci.ExperiencePoints;
+   }
+   if(op!=0&&key!=16&&v.ReadInt32(52)==0&&unchecked((uint)(Environment.TickCount-v.ReadInt32(G+8)))<2500&&v.ReadInt32(G+20)==epoch131){
+    int token=v.ReadInt32(G+4),slot=v.ReadInt32(G+12),val=v.ReadInt32(G+16);
+    if(op==8&&val>=10&&val<=200){if(rate131!=val)foreach(var r in records131.Values)r.remainder=0;rate131=val;result=1;}
+    else if(op>=1&&op<=7&&(token>0||token==0&&op!=1&&op!=7)){
+     result=0;
+     foreach(var ch in list){
+      var r=records131[ch];if(token!=0&&token!=r.token||op==6&&r.mask==0)continue;
+      try{if(Edit131(ch,r,op,slot,val))result++;else{failed++;if(op==6&&r.Blocked)blocked++;}}catch{failed++;}
+      r.previous=r.info.ExperiencePoints;
+     }
+    }
+   }
+   int seq=(v.ReadInt32(G+48)&~1)+1;v.Write(G+48,seq);Thread.MemoryBarrier();
+   int count=0;
+   foreach(var ch in list.Take(320)){
+    var r=records131[ch];var ci=r.info;int p=G+128+count*192;
+    v.Write(p,r.token);v.Write(p+4,ci.ExperiencePoints);v.Write(p+8,ci.GetAvailableTalentPoints());v.Write(p+12,r.mask);
+    v.Write(p+16,ch.GodMode?1:0);v.Write(p+20,ci.GetCurrentLevel());
+    for(int i=0;i<5;i++)v.Write(p+24+4*i,ci.Job.GetSkillLevel(jobs131[i]));
+    var bytes=System.Text.Encoding.UTF8.GetBytes(Clean(ch.Name,22)+" · "+Clean(ci.Job.Name?.Value??"",12)+" #"+ch.ID);
+    int n=Math.Min(139,bytes.Length);v.Write(p+44,n);v.WriteArray(p+48,bytes,0,n);count++;
+   }
+   v.Write(G+40,rate131);v.Write(G+44,count);v.Write(G+52,epoch131);Thread.MemoryBarrier();v.Write(G+48,seq+1);
+  }catch{v.Write(G+44,0);result=-1;rate131=10;epoch131++;v.Write(G+52,epoch131);}
+  finally{if(op!=0){v.Write(G+36,result);v.Write(G+56,failed);v.Write(G+60,blocked);v.Write(G+32,ticket);Thread.MemoryBarrier();v.Write(G,0);}}
+ }
+ // Keep manual XP changes out of the multiplier.
+ static void Sync131(Character c){if(records131.TryGetValue(c,out var r))r.previous=r.info.ExperiencePoints;}
+
+
  const int HudAt=5242880;
  class Pin90{
   public Entity e; public int type,quantity=1;public string text;public int hp;
@@ -132,7 +266,7 @@ public class StartupHook {
    if(quit){while(Volatile.Read(ref pending)!=0)Thread.Sleep(10);return;}
   }
  }
- static void Clear(MemoryMappedViewAccessor v,int state){if(v.Capacity>=5315000){v.Write(5310072,0);v.Write(5310084,0);}
+ static void Clear(MemoryMappedViewAccessor v,int state){Clear131(v);if(v.Capacity>=5315000){v.Write(5310072,0);v.Write(5310084,0);}
   CancelParcel(v,-2,state==6?1:2);v.Write(208,0);nextSweep=0;v.Write(136,0);v.Write(156,0);v.Write(128,0);available=null;v.Write(100,0);v.Write(0,state);v.Write(8,0);v.Write(12,0);v.Write(20,0);v.Write(52,0);v.Write(56,0);
  }
  static bool On(int key){return (flags&(1<<(key-1)))!=0;}
@@ -664,7 +798,12 @@ public class StartupHook {
    Reset();Clear(v,2);return;
   }
   if(c==null||c.Removed||c.IsDead||(!entered&&GUI.DisableHUD)){
-   if(key==16||v.ReadInt32(52)!=0)flags=0;
+   if(v.Capacity>=G+65536){
+    v.Write(G+44,0);v.Write(G+36,-1);v.Write(G+32,v.ReadInt32(G+24));v.Write(G,0);
+    if(roster131.Length>0){epoch131++;v.Write(G+52,epoch131);roster131=new Character[0];}
+    foreach(var row in records131.Values){row.previous=row.info.ExperiencePoints;row.remainder=0;}
+   }
+   if(key==16||v.ReadInt32(52)!=0){flags=0;rate131=10;}
    if(v.Capacity>=5315000){v.Write(5310072,0);v.Write(5310084,0);}CancelParcel(v,-2,3);v.Write(208,0);nextSweep=0;v.Write(136,0);v.Write(156,0);cruise=null;v.Write(100,0);ReleasePerson();ReleaseShip();UndoExtras();v.Write(8,0);v.Write(20,0);v.Write(56,0);if(v.ReadInt32(52)!=0){flags=0;v.Write(52,0);}v.Write(12,flags);v.Write(0,5);return;
   }
   entered=true;int stamp=v.ReadInt32(60);
@@ -684,12 +823,12 @@ public class StartupHook {
    int Before()=>ch.CharacterHealth.GetAllAfflictions().Count(a=>a.Strength>1);
    int was=Before();ch.CharacterHealth.RemoveAllAfflictions();if(Before()<was)treated++;
   }
-  Crew12(v,c,sub,crew,key);Toolkit(v,c,key);try{Sweep(v,c,sub);}catch{v.Write(208,-1);}try{Assist(c,sub,s.Campaign,key,v);}catch{cruise=null;v.Write(100,0);v.Write(108,-3);}Observe(c,sub,v);Protect(c,crew);
+  Grow131(v,crew,key);Crew12(v,c,sub,crew,key);Toolkit(v,c,key);try{Sweep(v,c,sub);}catch{v.Write(208,-1);}try{Assist(c,sub,s.Campaign,key,v);}catch{cruise=null;v.Write(100,0);v.Write(108,-3);}if(key==36)Sync131(c);Observe(c,sub,v);Protect(c,crew);
   int rescue10=key==44?v.ReadInt32(248)&31:0;
   if((rescue10&4)!=0)foreach(var room10 in Hull.HullList.ToArray())if(!room10.Removed&&room10.Submarine==sub)foreach(var fire10 in room10.FireSources.ToArray())fire10.Remove();
   if(key==14||(rescue10&8)!=0)foreach(var ch in crew)Heal103(ch);
   v.Write(24,crew.Length);v.Write(28,crew.Count(ch=>ch.IsUnconscious));
-  Supplies(c,sub,v);Extra(c,sub,key,v);
+  Supplies(c,sub,v);Extra(c,sub,key,v);if(key==31)Sync131(c);
 
   if(ship!=sub||(flags&2)==0)ReleaseShip();
 
@@ -728,3 +867,4 @@ public class StartupHook {
   }
  }
 }
+
