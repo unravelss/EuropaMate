@@ -1,5 +1,5 @@
 # 本地复核 / Local verification
-[中文首页](../README.md) · [English](../README_EN.md)
+[中文首页](../README_ZH.md) · [English](../README.md)
 
 | 覆盖范围 / Scope | 本次结果 / Result |
 | --- | --- |

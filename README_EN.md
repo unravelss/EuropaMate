@@ -1,58 +1,63 @@
-![EuropaMate](art/sonar.svg)
+<p align="center"><strong>English</strong>　/　<a href="README_ZH.md">简体中文</a>　 · 　<a href="docs/Setup_EN.md">Installation</a>　 · 　<a href="https://github.com/unravelss/EuropaMate/issues">Report a bug</a></p>
 
-[简体中文](README.md)　/　**English**　 · 　[First voyage](docs/First-voyage.md)　 · 　[Build](docs/Build.md)　 · 　[Privacy](SECURITY.md)
+![EuropaMate · Barotrauma](art/sonar.svg)
 
-# EuropaMate
+<p align="center"><strong>A Barotrauma companion for solo captains. Dispatch crew, trace wiring and understand alarms.</strong></p>
 
-You are steering a Dugong when the hull springs a leak. Your mechanic has a repair order, yet the water keeps rising. Is the bot welding, looking for fuel, or trying to reach safety?
+<p align="center">
+  <a href="https://github.com/unravelss/EuropaMate/releases/download/v13.0.0-beta.1/EuropaMate-13.0.0-beta.1-win-x64.zip"><img src="art/download-en.svg" width="286" alt="Download for Windows"></a>
+</p>
 
-EuropaMate helps solo captains check what the crew is actually doing, keep a gunner on station and send available bots to emergencies.
+<p align="center">
+  <a href="https://github.com/unravelss/EuropaMate/releases/download/v13.0.0-beta.1/EuropaMate-13.0.0-beta.1-win-x64.zip">Portable ZIP</a> · <a href="https://github.com/unravelss/EuropaMate/releases">Releases</a> · <a href="https://github.com/unravelss/EuropaMate/releases/download/v13.0.0-beta.1/SHA256SUMS.txt">SHA-256</a><br>
+  <strong>13.0.0-beta.1</strong>　·　Windows x64　·　Barotrauma 1.15.41.0　·　No DLC required
+</p>
 
-**13.0.0-beta.1 pre-release**
+## First launch
 
-[Download the Windows portable ZIP and SHA-256 checksums](https://github.com/unravelss/EuropaMate/releases)
+1. **Back up your campaign save.** Sign in to Steam and close Barotrauma. You’ll need .NET Framework 4.x.
+2. **Extract the entire portable ZIP** and run `English.cmd`. For Simplified Chinese, run `中文.cmd`. Keep both language folders. No build tools are required.
+3. Select **Launch game** in EuropaMate and enter a solo campaign. To read the handbook without launching the game, open `bin/Guide.exe`.
 
-　Windows x64　·　Barotrauma 1.15.41.0　·　Vanilla solo campaign　·　No DLC required
+> [!IMPORTANT]
+> This unsigned community beta loads a local .NET startup hook. Optional changes such as item spawning and upgrades can persist in your save. Read [how it works](SECURITY.md) before playing.
 
-![Crew dashboard shown offline](art/en1.png)
+## Your first dive in a Dugong
 
-## Portable edition
+| What’s happening? | What to try |
+| --- | --- |
+| The hull is leaking and you need the gunner on station | Give the gunner a manual turret order in game. Enable **Crew → Auto orders** and check whether the mechanic has actually started welding. |
+| You don’t recognize a device | Open **Coach**, point at the device and press `Ctrl + Alt + J` (details may appear in Chinese). Toggle markers with `Ctrl + Alt + T`. |
+| The engine won’t turn | Open the wiring guide. Trace the control signal from the helm, then check the power supply separately. A connected wire doesn’t guarantee power. |
 
-Extract the whole archive, then double-click **English.cmd**. Keep both language folders intact. Back up your saves and launch the game through EuropaMate.
+![English crew dashboard shown offline](art/en1.png)
 
-[Installation and FAQ](docs/Setup_EN.md) · [Test notes](docs/Validation.md)
+### From the helm to the engine
 
-## Build from source
+![English wiring lesson shown offline](art/enCoach3.png)
 
-Use **PowerShell 7** from the repository root. You need a local installation of the supported game. Back up your saves independently before trying it.
+Each language includes 157 handbook articles covering creatures, equipment, crew and campaign tasks. Weapon, ammunition and mineral data come from your local installation. English articles are condensed adaptations. Live names and mod descriptions follow the source language.
+
+**Taking back control?** Press `Ctrl + Alt + X` to recall eligible orders issued by the assistant this session. Press `Ctrl + Shift + F11` to stop automation and continuous effects. Completed changes remain in place.
+
+[Controls and crew orders](docs/First-voyage.md) · [Troubleshooting](docs/Setup_EN.md) · [Contribute](CONTRIBUTING.md)
+
+## Testing and source
+
+Both languages passed offline interface checks and simulated campaign tests on one Windows PC. Live gameplay, bot pathfinding, achievements, mods and other computers remain unverified for this release. [Test notes](docs/Validation.md)
+
+<details>
+<summary>Build from source · PowerShell 7</summary>
+
+Install the supported game version first. Run these commands from the repository root to build against your local game assemblies.
 
 ```powershell
 .\build.ps1
 .\bin\EuropaMate.exe --en
 ```
 
-After building, double-click **English.cmd** to force English. Sign in to Steam, close any running game and choose **Launch game** in EuropaMate. Enter a single-player campaign. [Custom Steam library or failed check?](docs/Build.md)
+[Build instructions](docs/Build.md)
 
-## A first run in three steps
+</details>
 
-1. **Home → Coach** explains the controls. Home can display crew and hazard warnings in English. Use **Markers** or `Ctrl + Alt + T` to toggle overlays.
-2. Give a gunner a manual turret order in game. Open **Crew → Auto orders**. Eligible bots handle fire, intruders, casualties, leaks and routine repairs. Check their progress in game.
-3. **Recall** withdraws eligible orders issued in this session. **Stop all** stops continuous changes and automation. It cannot undo items, upgrades or completed actions.
-
-## Learn the boat
-
-![English wiring lesson](art/enCoach3.png)
-
-Follow the signal from the helm to the engine, then trace the power supply separately. The same coach includes a creature atlas, equipment list, crew diagnostics and a campaign checklist.
-
-Both language builds cover the main dashboard, expert panels, overlay tips, crew receipts and 157 handbook articles plus local weapon and mineral reference pages. The English articles are condensed adaptations. Live names, mod descriptions and game text follow the data supplied by the game. Installation errors may be bilingual.
-
-[How to contribute](CONTRIBUTING.md)
-
-## Scope and validation
-
-This unofficial project includes optional single-player changes such as spawning items, repairing a hull and upgrading systems. It loads a local .NET startup hook when you launch the game. Read [how it works](SECURITY.md) before running it.
-
-Built locally on one Windows machine. Both languages passed offline checks on four dashboard pages and nine coach tabs, alongside simulated campaign tests. Real gameplay, achievements, mods and other PCs remain unverified. This build includes no game files.
-
-[Controls and order rules](docs/First-voyage.md)　 · 　[License](LICENSE)　 · 　[Asset notes](NOTICE.md)
+Unofficial community project. No game files are bundled. [License](LICENSE) · [Credits and asset notes](NOTICE.md)

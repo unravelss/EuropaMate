@@ -1,64 +1,63 @@
-![EuropaMate · 潜航助手](art/sonar.svg)
+<p align="center"><strong>English</strong>　/　<a href="README_ZH.md">简体中文</a>　 · 　<a href="docs/Setup_EN.md">Installation</a>　 · 　<a href="https://github.com/unravelss/EuropaMate/issues">Report a bug</a></p>
 
-**简体中文**　/　[English](README_EN.md)　 · 　[首次出航](docs/First-voyage.md)　 · 　[构建与检查](docs/Build.md)　 · 　[隐私与边界](SECURITY.md)
+![EuropaMate · Barotrauma](art/sonar.svg)
 
-# 潜航助手 · 木卫二副舰长
+<p align="center"><strong>A Barotrauma companion for solo captains. Dispatch crew, trace wiring and understand alarms.</strong></p>
 
-> 因为一个人在木卫二航行太孤独，所以我决定给自己做一个副舰长。
+<p align="center">
+  <a href="https://github.com/unravelss/EuropaMate/releases/download/v13.0.0-beta.1/EuropaMate-13.0.0-beta.1-win-x64.zip"><img src="art/download-en.svg" width="286" alt="Download for Windows"></a>
+</p>
 
-第一次开着儒艮离港，警报突然响了。船在下沉，机械师却在找工具。你该接管他，还是先去找漏水点？
+<p align="center">
+  <a href="https://github.com/unravelss/EuropaMate/releases/download/v13.0.0-beta.1/EuropaMate-13.0.0-beta.1-win-x64.zip">Portable ZIP</a> · <a href="https://github.com/unravelss/EuropaMate/releases">Releases</a> · <a href="https://github.com/unravelss/EuropaMate/releases/download/v13.0.0-beta.1/SHA256SUMS.txt">SHA-256</a><br>
+  <strong>13.0.0-beta.1</strong>　·　Windows x64　·　Barotrauma 1.15.41.0　·　No DLC required
+</p>
 
-EuropaMate 把船员接到的指令、实际动作和身边的危险放在一起。你可以让助手分派空闲船员，自己留在驾驶台。想学会排查故障时，再沿着设备的接线找电源。
+## First launch
 
-**13.0.0-beta.1 预发布版**
+1. **Back up your campaign save.** Sign in to Steam and close Barotrauma. You’ll need .NET Framework 4.x.
+2. **Extract the entire portable ZIP** and run `English.cmd`. For Simplified Chinese, run `中文.cmd`. Keep both language folders. No build tools are required.
+3. Select **Launch game** in EuropaMate and enter a solo campaign. To read the handbook without launching the game, open `bin/Guide.exe`.
 
-[下载 Windows 便携包与 SHA-256 校验文件](https://github.com/unravelss/EuropaMate/releases)
+> [!IMPORTANT]
+> This unsigned community beta loads a local .NET startup hook. Optional changes such as item spawning and upgrades can persist in your save. Read [how it works](SECURITY.md) before playing.
 
-　Windows x64　·　Barotrauma 1.15.41.0　·　原版单人战役　·　无需 DLC
+## Your first dive in a Dugong
 
-![中文主面板，未连接游戏](art/zh0.png)
+| What’s happening? | What to try |
+| --- | --- |
+| The hull is leaking and you need the gunner on station | Give the gunner a manual turret order in game. Enable **Crew → Auto orders** and check whether the mechanic has actually started welding. |
+| You don’t recognize a device | Open **Coach**, point at the device and press `Ctrl + Alt + J` (details may appear in Chinese). Toggle markers with `Ctrl + Alt + T`. |
+| The engine won’t turn | Open the wiring guide. Trace the control signal from the helm, then check the power supply separately. A connected wire doesn’t guarantee power. |
 
-## 第一次出航，先做三件事
+![English crew dashboard shown offline](art/en1.png)
 
-| 你想做什么 | 从这里开始 | 留意什么 |
-| --- | --- | --- |
-| 留住炮手，让别人抢修 | 手动安排炮手，再开 **船员管理 → 自动分工** | 系统按险情调度。接单后还要看实际动作 |
-| 看懂报警 | 选 **新手**，指向设备按 `Ctrl + Alt + J` | 讲解由本地规则生成。独立物品卡可能遮挡提示 |
-| 查为什么没电 | **游戏百科 → 电路追踪**，搜索设备编号 | 先分清原厂图和当前主艇。接线存在不代表设备通电 |
+### From the helm to the engine
 
-## 解压即可运行
+![English wiring lesson shown offline](art/enCoach3.png)
 
-[安装与常见问题](docs/Setup.md)　 · 　[English setup](docs/Setup_EN.md)　 · 　[检查记录](docs/Validation.md)
+Each language includes 157 handbook articles covering creatures, equipment, crew and campaign tasks. Weapon, ammunition and mineral data come from your local installation. English articles are condensed adaptations. Live names and mod descriptions follow the source language.
 
-完整解压便携包，双击 **中文.cmd** 或 **English.cmd**。关闭其他版本及游戏，再从助手启动单人战役。程序会载入本地 .NET 交互模块。开启前请先备份存档。
+**Taking back control?** Press `Ctrl + Alt + X` to recall eligible orders issued by the assistant this session. Press `Ctrl + Shift + F11` to stop automation and continuous effects. Completed changes remain in place.
 
-### 电路入门 · 从水浸警报到压载控制
+[Controls and crew orders](docs/First-voyage.md) · [Troubleshooting](docs/Setup_EN.md) · [Contribute](CONTRIBUTING.md)
 
-![中文离线接线教学](art/zhCoach3.png)
+## Testing and source
 
-## 从源码开始
+Both languages passed offline interface checks and simulated campaign tests on one Windows PC. Live gameplay, bot pathfinding, achievements, mods and other computers remain unverified for this release. [Test notes](docs/Validation.md)
 
-安装游戏后，在仓库根目录用 **PowerShell 7** 运行以下命令。构建会读取你本机的游戏程序集。首次使用前请自行保留一份独立存档。
+<details>
+<summary>Build from source · PowerShell 7</summary>
+
+Install the supported game version first. Run these commands from the repository root to build against your local game assemblies.
 
 ```powershell
 .\build.ps1
-.\bin\EuropaMate.exe --zh
+.\bin\EuropaMate.exe --en
 ```
 
-登录 Steam，退出已打开的游戏，再从助手点 **启动单机游戏**。助手不会接管已经运行的游戏。找不到游戏、需要指定其他磁盘或使用英文？见 [构建说明](docs/Build.md)。
+[Build instructions](docs/Build.md)
 
-## 你可以把哪些工作交给它？
+</details>
 
-**船员调度**　火灾、舱内敌人、伤员、外部破口依次评估，剩余人员巡检设备。可单次派工、待命或撤回助手本次管理的独立岗位。炮塔需要你手动安排。
-
-**学习与探索**　查任务阶段和声呐距离，按已遇物种查图鉴，用艇内定位找工具。百科从本机游戏读取物品、原厂潜艇和生物资料。中英文各 157 篇攻略，另有从本机游戏生成的武器和矿物资料页。英文版按主题精简改写。
-
-**补给与单机修改**　支持物资清单、物品生成、船体维修、视野调整及升级。生成和升级可能永久影响战役。需要停用持续效果时按 `Ctrl + Shift + F11`，撤回可撤指令按 `Ctrl + Alt + X`。
-
-[查看英文调度界面](art/en1.png)　 · 　[快捷键与派工规则](docs/First-voyage.md)　 · 　[参与翻译](CONTRIBUTING.md)
-
-## 发布前验证
-
-已在一台 Windows 电脑完成本地构建、双语主界面与九个陪玩页离线检查和模拟战役测试。没有在本轮启动真实游戏。不同电脑、实际 AI 寻路、模组与 Steam 成就兼容性仍需验证。
-
-非官方社区项目，与游戏开发者或发行商无隶属关系。源码预览不附游戏文件。许可范围见 [LICENSE](LICENSE) 和 [资源说明](NOTICE.md)。
+Unofficial community project. No game files are bundled. [License](LICENSE) · [Credits and asset notes](NOTICE.md)

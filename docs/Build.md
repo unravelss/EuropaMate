@@ -1,6 +1,6 @@
 # 构建与检查 / Build and checks
 
-[中文首页](../README.md) · [English](../README_EN.md)
+[中文首页](../README_ZH.md) · [English](../README.md)
 
 ### 运行环境 / Requirements
 

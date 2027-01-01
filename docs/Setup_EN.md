@@ -1,5 +1,5 @@
 ﻿# Installation and FAQ
-[简体中文](Setup.md) · [Home](../README_EN.md)
+[简体中文](Setup.md) · [Home](../README.md)
 
 ### Portable build
 
